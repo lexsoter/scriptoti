@@ -10,6 +10,11 @@ try {
   await page.evaluate(source => DraftEditor.load(source), source);
   await page.locator('#viewFilterBtn').click();
   await criteria.getByRole('checkbox', { name: /^NINA\b/ }).check();
+  // The panel's own Clear filter button stays above the page counter.
+  assert.equal(await page.evaluate(() => {
+    const b = [...document.querySelectorAll('#viewFilterPanel button')].find(n => n.textContent.trim() === 'Clear filter'), r = b.getBoundingClientRect();
+    return document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2) === b;
+  }), true);
   await criteria.getByRole('button', { name: 'Close', exact: true }).click();
   assert.deepEqual(await refs.locator('span').allTextContents(), ['Scene 40', 'Page 1']);
   assert.equal(await clear.textContent(), 'Clear filter');
@@ -27,6 +32,7 @@ try {
   await switchTo('en');
   assert.equal(await clear.textContent(), 'Clear filter');
   assert.deepEqual(await refs.locator('span').allTextContents(), ['Scene 40', 'Page 1']);
+  assert.match(await page.locator('#currentPage').textContent(), /^Page \d+ of \d+$/);
   assert.equal(await t.src(), source);
   assert.equal(reloads, 0);
 

@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 const tests = ['t1_6', 't5', 't9_12', 't14_16', 't_round', 't_dual_margins', 't_stall', 't_reconnect', 't_rename', 't_029', 't_tab', 't_dictation', 't_updates', 't_ios', 't_tablet_zoom', 't_speed', 't_parenthetical', 't_locations', 't_cue_case', 't_lang', 't_phone', 't_share', 't_times', 't_completion_stay', 't_zoom_geometry', 't_paper_theme', 't_chat_drag', 't_share_refused'];
 const failed = [];
 tests.push('t_share_invite', 't_file_tabs', 't_share_speed', 't_cue_extension', 't_capital_punctuation', 't_view_filter');
-tests.push('t_recovery_space', 't_view_filter_en', 't_view_filter_panel', 't_view_filter_export');
+tests.push('t_recovery_space', 't_view_filter_en', 't_view_filter_panel', 't_view_filter_export', 't_guillemets');
 tests.push('t_share_latency');
 // The English texts inside index.html must match i18n/en-*.json.
 const i18n = spawnSync(process.execPath, ['../i18n/build.mjs', '--check'], { cwd: import.meta.dirname, stdio: 'inherit' });
