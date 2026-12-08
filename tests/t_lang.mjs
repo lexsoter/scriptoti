@@ -30,12 +30,15 @@ t.check('texts with a value in brackets are translated', composed.join(' | ') ==
 // Enter conventions still work: Italian transitions are understood.
 await t.caret((await t.src()).length); await t.type('cut to:'); await t.press('Enter');
 t.check('conventions unchanged in English', (await t.src()).includes('>CUT TO:'), JSON.stringify((await t.src()).slice(-30)));
-// Switch to Italian from the menu: the page reloads in Italian.
-t.page.on('dialog', d => d.accept()); // the unsaved draft asks before leaving, like any reload
-await Promise.all([t.page.waitForEvent('load'), t.page.evaluate(() => { const s = document.querySelector('#uiLanguage'); s.value = 'it'; s.dispatchEvent(new Event('change')); })]);
-await t.page.waitForTimeout(700);
-info = await t.page.evaluate(() => ({ lang: document.documentElement.lang, newDoc: document.querySelector('#newBtn')?.textContent.trim() }));
-t.check('switching to Italian reloads in Italian', info.lang === 'it' && info.newDoc === 'Nuovo documento', JSON.stringify(info));
+// Switch to Italian from the menu while the current document stays open.
+const beforeLanguageChange = await t.src();
+info = await t.page.evaluate(() => {
+  const editor = window.DraftEditor, select = document.querySelector('#uiLanguage');
+  select.value = 'it'; select.dispatchEvent(new Event('change'));
+  return { lang: document.documentElement.lang, newDoc: document.querySelector('#newBtn')?.textContent.trim(), sameEditor: editor === window.DraftEditor, manual: ScripTotiManual.sections[0].title };
+});
+t.check('switching to Italian translates the interface and manual without a reload', info.lang === 'it' && info.newDoc === 'Nuovo documento' && info.sameEditor && info.manual === 'Primi passi', JSON.stringify(info));
+t.check('switching language preserves the document', (await t.src()) === beforeLanguageChange);
 t.check('no page errors in English', !t.errors.length, JSON.stringify(t.errors));
 t.report(); await t.close();
 
