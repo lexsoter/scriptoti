@@ -32,7 +32,7 @@ This is what we built to get there:
 - **It writes straight to that file.** With Chrome or Edge, ScripToti opens and saves the file itself, with automatic saving. Keep it in a synced folder (Google Drive, Dropbox, OneDrive) and the sync service carries it to your other computers: in the evening you reopen it on the other machine and it is the latest version.
 - **It never overwrites blindly.** Before writing, ScripToti checks that the file was not changed elsewhere in the meantime: by another computer, another program or another window. If it was, it stops with **File conflict** instead of overwriting, shows you the two versions side by side and lets you choose. The version you set aside stays in Recovery.
 - **The production work travels with the script.** Comments, coloured revisions and locked page and scene numbers (12A, 4B…) are saved inside the `.fountain` file itself, in a hidden block that other programs ignore. You find everything on the other computer too.
-- **Several people, at the same time.** Share a script with a link and write together. In a local test of 50 alternating edits, changes arrived in 150 ms on average, with a maximum of 227 ms.
+- **Several people, at the same time.** Share a script with a link and write together: changes reach the others in less than a second, while the file in the shared folder remains the common copy.
 - **On the phone too.** On a phone the text fits the screen, with keys made for screenplays and voice dictation, to reread and draft away from the computer.
 
 ## What a screenplay is, and why it needs a dedicated program
@@ -148,7 +148,7 @@ Ecco cosa abbiamo costruito per arrivarci:
 - **Scrive direttamente su quel file.** Con Chrome o Edge ScripToti apre e salva il file stesso, con il salvataggio automatico. Tienilo in una cartella sincronizzata (Google Drive, Dropbox, OneDrive) e il servizio di sincronizzazione lo porta sugli altri computer: la sera lo riapri dall'altro computer ed è la versione più recente.
 - **Non sovrascrive mai alla cieca.** Prima di scrivere, ScripToti controlla che nel frattempo il file non sia stato cambiato altrove: da un altro computer, da un altro programma o da un'altra finestra. Se è successo, si ferma con **Conflitto sul file** invece di sovrascrivere, ti mostra le due versioni affiancate e ti fa scegliere. La versione che metti da parte resta in Recupero.
 - **Il lavoro di produzione viaggia con il copione.** Commenti, revisioni colorate e numeri di pagina e di scena bloccati (12A, 4B…) sono salvati dentro il file `.fountain`, in un blocco nascosto che gli altri programmi ignorano. Ritrovi tutto anche sull'altro computer.
-- **Più persone, nello stesso momento.** Condividi un copione con un link e scrivete insieme. In una prova locale con 50 modifiche alternate, le modifiche sono arrivate in media in 150 ms, con un massimo di 227 ms.
+- **Più persone, nello stesso momento.** Condividi un copione con un link e scrivete insieme: le modifiche arrivano agli altri in meno di un secondo, mentre il file nella cartella condivisa resta la copia comune.
 - **Anche sul telefono.** Sul telefono il testo si adatta allo schermo, con tasti pensati per la sceneggiatura e la dettatura vocale, per rileggere e scrivere bozze lontano dal computer.
 
 ## Che cos'è una sceneggiatura e perché serve un programma apposta
