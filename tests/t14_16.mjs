@@ -44,6 +44,7 @@ const toast = await page.evaluate(() => Array.from(document.querySelectorAll('.t
 t.check('14 eraser without a selection does nothing', JSON.stringify(await docState()) === before, toast);
 
 await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').click()); await page.waitForTimeout(300);
+await page.evaluate(() => [...document.querySelectorAll('dialog[open] button')].find(b => b.textContent === 'Tieni bloccata')?.click()); await page.waitForTimeout(300);
 d = await docState();
 t.check('15 switch off stops recording', !d.tracking && !(await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').checked)), JSON.stringify(d));
 // switching on again over existing bands asks; continue keeps them

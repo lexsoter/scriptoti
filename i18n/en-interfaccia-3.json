@@ -169,5 +169,13 @@
   "Non posso verificare se il nuovo nome è libero nella cartella. Usa File → Salva con nome… e scegli una destinazione.": "I cannot check whether this name is available in the folder. Use File → Save As… and choose a destination.",
   "Esiste già un file o una cartella con questo nome. Scegli un altro nome oppure usa File → Salva con nome….": "A file or folder with this name already exists. Choose another name or use File → Save As….",
   "Comandi: [[Mod+B]] grassetto · [[Mod+I]] corsivo · [[Mod+U]] sottolineato · [[Mod+Shift+K]] maiuscolo · [[Shift+Invio]] a capo nello stesso paragrafo; a fine riga di dialogo apre una parentetica.": "Commands: [[Mod+B]] bold · [[Mod+I]] italic · [[Mod+U]] underline · [[Mod+Shift+K]] uppercase · [[Shift+Enter]] line break within the same paragraph; at the end of a dialogue line, opens a parenthetical.",
-  "Pagina {page} di {total}": "Page {page} of {total}"
+  "Pagina {page} di {total}": "Page {page} of {total}",
+  "Libera la numerazione di pagine e scene e lascia le evidenziazioni di revisione": "Frees page and scene numbering and keeps revision highlights",
+  "Sblocca la numerazione": "Unlock numbering",
+  "I numeri di pagina e di scena sono bloccati per la revisione. Premi per sbloccarli.": "Page and scene numbers are locked for revisions. Select to unlock them.",
+  "Numerazione bloccata": "Numbering locked",
+  "Smetti di registrare le revisioni. I numeri di pagina e di scena possono restare bloccati: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, si rinumerano dall’inizio. Le evidenziazioni restano in ogni caso.": "You are turning off revision tracking. Page and scene numbers can stay locked: emptied pages are combined (2-5) and extra text goes on lettered pages (6A). If you unlock them, everything is renumbered from the start. Highlights stay either way.",
+  "Tieni bloccata": "Keep locked",
+  "I numeri di pagina e di scena sono bloccati per la revisione: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, pagine e scene si rinumerano dall’inizio. Le evidenziazioni di revisione restano.": "Page and scene numbers are locked for revisions: emptied pages are combined (2-5) and extra text goes on lettered pages (6A). If you unlock them, pages and scenes are renumbered from the start. Revision highlights stay.",
+  "Numerazione sbloccata. Le evidenziazioni restano; Annulla la blocca di nuovo.": "Numbering unlocked. Highlights stay; Undo locks it again."
 }

@@ -169,5 +169,13 @@
   "Non posso verificare se il nuovo nome è libero nella cartella. Usa File → Salva con nome… e scegli una destinazione.": "Non posso verificare se il nuovo nome è libero nella cartella. Usa File → Salva con nome… e scegli una destinazione.",
   "Esiste già un file o una cartella con questo nome. Scegli un altro nome oppure usa File → Salva con nome….": "Esiste già un file o una cartella con questo nome. Scegli un altro nome oppure usa File → Salva con nome….",
   "Comandi: [[Mod+B]] grassetto · [[Mod+I]] corsivo · [[Mod+U]] sottolineato · [[Mod+Shift+K]] maiuscolo · [[Shift+Invio]] a capo nello stesso paragrafo; a fine riga di dialogo apre una parentetica.": "Comandi: [[Mod+B]] grassetto · [[Mod+I]] corsivo · [[Mod+U]] sottolineato · [[Mod+Shift+K]] maiuscolo · [[Shift+Invio]] a capo nello stesso paragrafo; a fine riga di dialogo apre una parentetica.",
-  "Pagina {page} di {total}": "Pagina {page} di {total}"
+  "Pagina {page} di {total}": "Pagina {page} di {total}",
+  "Libera la numerazione di pagine e scene e lascia le evidenziazioni di revisione": "Libera la numerazione di pagine e scene e lascia le evidenziazioni di revisione",
+  "Sblocca la numerazione": "Sblocca la numerazione",
+  "I numeri di pagina e di scena sono bloccati per la revisione. Premi per sbloccarli.": "I numeri di pagina e di scena sono bloccati per la revisione. Premi per sbloccarli.",
+  "Numerazione bloccata": "Numerazione bloccata",
+  "Smetti di registrare le revisioni. I numeri di pagina e di scena possono restare bloccati: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, si rinumerano dall’inizio. Le evidenziazioni restano in ogni caso.": "Smetti di registrare le revisioni. I numeri di pagina e di scena possono restare bloccati: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, si rinumerano dall’inizio. Le evidenziazioni restano in ogni caso.",
+  "Tieni bloccata": "Tieni bloccata",
+  "I numeri di pagina e di scena sono bloccati per la revisione: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, pagine e scene si rinumerano dall’inizio. Le evidenziazioni di revisione restano.": "I numeri di pagina e di scena sono bloccati per la revisione: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, pagine e scene si rinumerano dall’inizio. Le evidenziazioni di revisione restano.",
+  "Numerazione sbloccata. Le evidenziazioni restano; Annulla la blocca di nuovo.": "Numerazione sbloccata. Le evidenziazioni restano; Annulla la blocca di nuovo."
 }

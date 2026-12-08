@@ -2,7 +2,11 @@
   "filtro-vista": {
     "title": "Filtro della vista",
     "keys": "filtro vista imbuto personaggi dialoghi azione scene interno esterno giorno notte alba tramonto rilettura",
-    "q": ["come filtro la vista", "come vedo solo le battute di Marta", "come rileggo le scene di notte"],
+    "q": [
+      "come filtro la vista",
+      "come vedo solo le battute di Marta",
+      "come rileggo le scene di notte"
+    ],
     "short": "Apri il pannello a sinistra con l’imbuto nella barra degli strumenti. Sul telefono scegli Filtro della vista nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.",
     "body": [
       "Sul computer, premi l’**imbuto** nella barra degli strumenti per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Filtro della vista** nel menu per aprirlo a tutto schermo.",
@@ -18,7 +22,11 @@
   "p-recupero-spazio": {
     "title": "Il «!» giallo del recupero nel browser",
     "keys": "punto esclamativo giallo recupero browser spazio pieno quota copie emergenza riprova",
-    "q": ["cosa significa il punto esclamativo giallo", "lo spazio del browser è pieno", "come riprovo il recupero"],
+    "q": [
+      "cosa significa il punto esclamativo giallo",
+      "lo spazio del browser è pieno",
+      "come riprovo il recupero"
+    ],
     "short": "Premi il «!» giallo accanto a File per leggere il motivo. Se lo spazio per le copie d’emergenza è pieno, chiudi i documenti che hai finito di usare e premi Riprova recupero.",
     "body": [
       "Il «!» giallo accanto a **File** segnala un problema con una copia nel browser. Premilo per vedere quale. Lo stato del salvataggio sul file è indicato nella barra.",
@@ -148,17 +156,18 @@
     ]
   },
   "p-pagine": {
-    "title": "Pagine vuote o pagine «1b» che non spariscono",
-    "keys": "pagina vuota pagine vuote non sparisce ultima pagina 1b 1c pagine aggiuntive revisione blocco",
+    "title": "Pagine vuote, pagine «1A» o «2-5»",
+    "keys": "pagina vuota pagine vuote non sparisce ultima pagina 1a 1b 2-5 pagine aggiuntive pagine unite revisione blocco numerazione bloccata backspace",
     "q": [
       "ho una pagina vuota",
       "l ultima pagina vuota non sparisce",
-      "perché ci sono pagine 1b"
+      "perché ci sono pagine 1A",
+      "perché una pagina si chiama 2-5"
     ],
-    "short": "Le pagine vuote nascono da righe vuote: cancellale con [[Backspace]]. Le pagine 1b, 1c… sono pagine aggiuntive del blocco di produzione: se non ti servono usa Revisione → Chiudi le revisioni e sblocca la numerazione.",
+    "short": "Le pagine vuote nascono da righe vuote: cancellale con [[Backspace]]. Le pagine 1A, 1B… e quelle come «2-5» vengono dalla numerazione bloccata: se non ti serve, premi «Numerazione bloccata» in basso a sinistra e sblocca.",
     "body": [
       "- Una pagina vuota contiene righe vuote: portati sopra e cancellale con [[Backspace]] o [[Canc]]; la pagina sparisce da sola.",
-      "- Con **pagine e scene bloccate** (Revisione) le pagine originali restano anche se vuote, per non cambiare la numerazione, e il testo in più va in pagine 1b, 1c… Se non stai preparando una revisione di produzione, usa Revisione → Chiudi le revisioni e sblocca la numerazione."
+      "- Con la **numerazione bloccata** (Revisione) i numeri restano fissi: le pagine svuotate si uniscono a quella prima («2-5») e il testo in più va in pagine 1A, 1B… Se non stai preparando una revisione di produzione, premi **Numerazione bloccata** in basso a sinistra, oppure Revisione → Sblocca la numerazione: le evidenziazioni restano."
     ]
   },
   "p-salvataggio": {
