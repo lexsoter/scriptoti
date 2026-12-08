@@ -110,7 +110,12 @@ try {
   assert.equal(await state(bruno), source);
   await action(bruno, 'Annulla').click();
   await joined(bruno);
+  await bruno.locator('#viewFilterBtn').click();
+  await dialog(bruno).getByLabel('Azione', { exact: true }).check();
+  await action(bruno, 'Chiudi').click();
+  await bruno.locator('.view-filter-block').waitFor({ state: 'visible' });
   await change(bruno, anna, ' Le due persone rileggono.');
+  await change(anna, bruno, ' La rilettura continua.');
   assert.deepEqual(errors, []);
   console.log('Invito in una nuova scheda, con hashchange e dopo la chiusura di una finestra: OK');
 } finally {
