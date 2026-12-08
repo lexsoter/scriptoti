@@ -37,7 +37,7 @@ async function change(from, to, suffix) {
   await waitText(to, after);
 }
 function joined(page) {
-  return page.waitForFunction(() => DraftSafe.shared?.joined && !location.hash && DraftSafe.projects.some(p => p.shared));
+  return page.waitForFunction(() => window.DraftSafe?.shared?.joined && !location.hash && DraftSafe.projects.some(p => p.shared));
 }
 
 try {
@@ -53,6 +53,7 @@ try {
   const anna = await annaContext.newPage(), bruno = await brunoContext.newPage();
   await loadFile(anna); await loadFile(bruno);
   await anna.evaluate(() => document.querySelector('#shareBtn').click());
+  await dialog(anna).getByText('Se qualcuno ti ha mandato un link o un file di condivisione', { exact: false }).waitFor();
   await action(anna, 'Avvia la condivisione').click();
   await action(anna, 'Copia link').click();
   const link = await anna.evaluate(() => navigator.clipboard.readText());
@@ -62,32 +63,42 @@ try {
 
   const tab = await brunoContext.newPage();
   await tab.addInitScript(() => {
-    const query = FileSystemFileHandle.prototype.queryPermission;
+    const request = navigator.locks.request.bind(navigator.locks);
     let resume;
     const ready = new Promise(resolve => { resume = resolve; });
     window.resumeFile = resume;
-    FileSystemFileHandle.prototype.queryPermission = async function (...args) {
-      window.reconnectingFile = true;
-      await ready;
-      return query.apply(this, args);
+    navigator.locks.request = async (name, ...args) => {
+      if (name === 'scriptoti-file-claims') { window.reopeningFile = true; await ready; }
+      return request(name, ...args);
     };
   });
   await tab.goto(link);
-  await tab.waitForFunction(() => window.reconnectingFile && window.DraftSafe?.disk);
+  await tab.waitForFunction(() => window.reopeningFile);
   assert.equal(new URL(tab.url()).hash, hash);
-  assert.equal(await state(tab), source);
   await tab.evaluate(() => window.resumeFile());
   await joined(tab);
-  assert.equal(await tab.evaluate(() => DraftSafe.projects.filter(p => p.disk && !p.shared).length), 1);
+  assert.equal(await tab.evaluate(() => DraftSafe.projects.filter(p => p.fileInOtherTab && !p.shared && p.comments.source === '!Il laboratorio apre.\n').length), 1);
   await tab.getByRole('status').filter({ hasText: 'Da ora scrivi in quella scheda.' }).waitFor({ state: 'visible' });
   await change(tab, anna, ' Bruno accende la luce.');
   await change(anna, tab, ' Anna apre la porta.');
   assert.equal(await state(bruno), source);
   await tab.close();
 
+  const truncated = hash.slice(0, hash.indexOf('.') + 22);
+  const broken = await brunoContext.newPage();
+  await broken.goto(new URL(truncated, relay.url).href);
+  await dialog(broken).getByRole('heading', { name: 'Link di condivisione incompleto' }).waitFor();
+  await dialog(broken).getByText('Chiedi a chi te l’ha mandato il file di condivisione o un nuovo link.').waitFor();
+  await action(broken, 'Chiudi').click();
+  await broken.close();
+
   await bruno.evaluate(hash => { location.hash = hash; }, hash);
   await joined(bruno);
   assert.equal(await state(bruno), await state(anna));
+  await bruno.locator('#saveStatus').filter({ hasText: 'Condiviso · avviato da Anna' }).waitFor({ state: 'attached' });
+  await bruno.evaluate(() => document.querySelector('#shareBtn').click());
+  await dialog(bruno).getByText('Condiviso · avviato da Anna', { exact: false }).waitFor();
+  await action(bruno, 'Chiudi').click();
   const normal = await bruno.evaluate(() => DraftSafe.projects.find(p => p.disk && !p.shared).session.id);
   await bruno.evaluate(id => DraftSafe.switchProject(id), normal);
   await waitText(bruno, source);

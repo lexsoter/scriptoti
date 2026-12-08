@@ -1,4 +1,9 @@
 {
+  "File già aperto in un’altra scheda · copia nel browser": "File already open in another tab · browser copy",
+  "Link di condivisione incompleto": "Incomplete sharing link",
+  "Chiedi a chi te l’ha mandato il file di condivisione o un nuovo link.": "Ask the sender for the sharing file or a new link.",
+  "Se qualcuno ti ha mandato un link o un file di condivisione, apri quello invece di avviarne una nuova.": "If someone sent you a sharing link or file, open it instead of starting a new share.",
+  "avviato da {name}": "started by {name}",
   "Chiudi questa finestra per aprire il documento condiviso.": "Close this dialog to open the shared document.",
   "Il documento condiviso è in una scheda separata. Da ora scrivi in quella scheda.": "The shared document is in a separate tab. Write in that tab from now on.",
   "Scrittura sul telefono": "Phone writing view",
