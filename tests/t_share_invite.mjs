@@ -111,8 +111,9 @@ try {
   await action(bruno, 'Annulla').click();
   await joined(bruno);
   await bruno.locator('#viewFilterBtn').click();
-  await dialog(bruno).getByLabel('Azione', { exact: true }).check();
-  await action(bruno, 'Chiudi').click();
+  const filter = bruno.locator('#viewFilterPanel');
+  await filter.getByRole('checkbox', { name: /^Azione \(\d+\)$/ }).check();
+  await filter.getByRole('button', { name: 'Chiudi', exact: true }).click();
   await bruno.locator('.view-filter-block').waitFor({ state: 'visible' });
   await change(bruno, anna, ' Le due persone rileggono.');
   await change(anna, bruno, ' La rilettura continua.');

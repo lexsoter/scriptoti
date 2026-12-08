@@ -49,15 +49,18 @@ async function load(t) {
   await t.page.waitForFunction(text => DraftEditor.state().source === text, text);
 }
 const blocks = t => t.page.locator('.view-filter-block');
-const filter = t => t.page.locator('#viewFilterDialog');
+const filter = (t, phone) => t.page.locator(phone ? '#viewFilterDialog' : '#viewFilterPanel');
 async function choose(t, names, phone = false) {
   if (phone) {
     await t.page.locator('#phoneMenuBtn').tap();
     await t.page.locator('#phoneMenuPanel').getByRole('button', { name: 'Filtro della vista' }).tap();
   } else await t.page.locator('#viewFilterBtn').click();
-  for (const name of names) await filter(t).getByLabel(name, { exact: true }).check();
-  await filter(t).getByRole('button', { name: 'Chiudi', exact: true }).click();
-  await filter(t).waitFor({ state: 'hidden' });
+  for (const name of names) {
+    const label = new RegExp('^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' \\(\\d+\\)$');
+    await filter(t, phone).getByRole('checkbox', { name: label }).check();
+  }
+  await filter(t, phone).getByRole('button', { name: 'Chiudi', exact: true }).click();
+  await filter(t, phone).waitFor({ state: 'hidden' });
 }
 function select(t, anchor, focus = anchor) {
   return t.page.evaluate(([anchor, focus]) => { DraftEditor.selectAbsolute({ anchor, focus }); }, [anchor, focus]);

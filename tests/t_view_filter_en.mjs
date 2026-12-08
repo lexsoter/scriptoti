@@ -4,7 +4,7 @@ import { open } from './lib.mjs';
 const t = await open({ locale: 'en-US' });
 const { page } = t;
 const source = 'INT. STUDIO - GIORNO #40#\n\nNINA\nConosco questo posto.\n\nEST. STRADA - NOTTE #41#\n\nELIA\nLa strada è vuota.\n';
-const criteria = page.locator('#viewFilterDialog'), clear = page.locator('.view-filter-bar button');
+const criteria = page.locator('#viewFilterPanel'), clear = page.locator('.view-filter-bar button');
 const refs = page.locator('.view-filter-reference');
 try {
   await page.evaluate(source => DraftEditor.load(source), source);

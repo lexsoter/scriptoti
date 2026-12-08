@@ -589,10 +589,24 @@
 .type-picker button[aria-selected=true],.type-picker button:hover { background:var(--hover,#ffffff1a); }
 @media print { .type-picker { display:none!important; } }
 
-.view-filter-dialog { width:min(440px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); overflow:auto; }
-.view-filter-dialog fieldset { display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 12px; padding:8px 12px 12px; border:1px solid var(--line); border-radius:7px; }
-.view-filter-dialog label { display:flex; align-items:center; gap:6px; white-space:nowrap; }
-.view-filter-dialog input { display:inline-block; flex:none; width:auto; margin:0; padding:0; accent-color:var(--accent); }
+.view-filter-panel { flex:0 0 min(280px,40vw); min-width:0; min-height:0; background:var(--panel); border-right:1px solid var(--line); }
+.view-filter-panel[hidden] { display:none; }
+dialog.view-filter-dialog[open] { position:fixed; inset:0; width:100%; height:100dvh; max-width:none; max-height:none; margin:0; padding:0; border:0; border-radius:0; }
+.view-filter-controls { display:flex; flex-direction:column; height:100%; min-height:0; color:var(--ink); font:14px/1.5 system-ui,sans-serif; }
+.view-filter-controls header { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 12px; border-bottom:1px solid var(--line); }
+.view-filter-controls h2 { margin:0; font-size:16px; }
+.view-filter-controls header button { flex:none; min-width:32px; min-height:32px; padding:0 8px; font-size:18px; }
+.view-filter-fields { flex:1; min-height:0; overflow:auto; padding:12px; }
+.view-filter-controls fieldset { display:grid; gap:6px; min-width:0; margin:0 0 10px; padding:6px 10px 10px; border:1px solid var(--line); border-radius:7px; }
+.view-filter-controls fieldset[hidden] { display:none; }
+.view-filter-controls label { display:flex; align-items:baseline; gap:6px; overflow-wrap:anywhere; }
+.view-filter-controls label.no-matches { color:var(--muted); }
+.view-filter-controls input { flex:none; width:auto; margin:0; accent-color:var(--accent); }
+.view-filter-controls footer { padding:8px 12px; border-top:1px solid var(--line); }
+@media screen and (pointer:coarse) and (max-width:700px), screen and (pointer:coarse) and (max-height:500px) {
+  .view-filter-controls { padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  .view-filter-controls label,.view-filter-controls header button,.view-filter-controls footer button { min-height:40px; }
+}
 #viewFilterBtn[aria-pressed=true] { color:var(--accent); border-color:currentColor; }
 .view-filter-bar { display:none; }
 @media screen {
@@ -611,7 +625,7 @@
   .view-filtered .phone-region.revision-deletion,.view-filtered .revision-mark { background:var(--revision-fill,#8883); }
   .view-filter-empty { margin:0; color:var(--muted); font:14px/1.5 system-ui,sans-serif; }
 }
-@media print { .view-filter-dialog,.view-filter-bar { display:none!important; } }
+@media print { .view-filter-panel,.view-filter-dialog,.view-filter-bar { display:none!important; } }
 
 /* Phone writing reflows; printed pages keep their original DOM and metrics. */
 .phone-writer,.phone-file-status,.phone-share-led,.phone-preview-head,.phone-top-action,.phone-composition { display:none; }
@@ -7189,6 +7203,7 @@ async function startUpgrade() {
     navigationRows = null;
     rendering = true; const scrollTop = stage.scrollTop, scrollLeft = stage.scrollLeft;
     doc = parseSource(sourceText, { empty, caret: selection?.titleKey ? undefined : selection?.focus ?? remembered?.focus });
+    updateFilterCounts();
     const geometry = pageGeometry();
     const pagination = Production ? Production.paginate(doc, documentState) : DraftEngine.paginate(DraftEngine.characterContinuations(doc.elements), geometry.lines, geometry.columns);
     for (const side of ['top', 'right', 'bottom', 'left']) editor.style.setProperty('--margin-' + side, geometry.margins[side] + 'pt');
@@ -8381,16 +8396,37 @@ async function startUpgrade() {
   phoneWriter.setAttribute('role', 'textbox'); phoneWriter.setAttribute('aria-multiline', 'true');
   phoneWriter.setAttribute('aria-label', T('Scrittura sul telefono')); phoneWriter.spellcheck = true;
   stage.append(phoneWriter);
-  const viewFilterButton = $('#viewFilterBtn'), viewFilterDialog = el('dialog', 'view-filter-dialog safe-dialog');
+  const viewFilterButton = $('#viewFilterBtn'), viewFilterDialog = el('dialog', 'view-filter-dialog safe-dialog'), viewFilterPanel = el('aside', 'view-filter-panel');
   const viewFilterBar = el('div', 'view-filter-bar'), clearViewFilterButton = el('button', '', 'Togli filtro');
+  const filterControls = el('div', 'view-filter-controls'), filterFields = el('div', 'view-filter-fields');
+  const filterHeader = el('header'), filterTitle = el('h2', '', 'Filtro della vista'), filterClose = el('button', '', '×');
+  const filterFooter = el('footer'), filterClear = el('button', '', 'Togli filtro');
+  const filterOptions = [
+    ['elements', 'Elementi', [['scene', 'Intestazioni di scena'], ['action', 'Azione'], ['dialogue', 'Tutti i dialoghi']]],
+    ['characters', 'Personaggi', []],
+    ['places', 'Luogo', [['int', 'INT.'], ['ext', 'EST. / EXT.']]],
+    ['times', 'Momento', [['day', 'Giorno'], ['night', 'Notte'], ['other', 'Altri momenti']]]
+  ].map(([group, title, choices]) => {
+    const field = el('fieldset'), legend = el('legend', '', title);
+    field.append(legend); filterFields.append(field);
+    return { group, choices, field, legend, rows: new Map() };
+  });
   const filterEditNotice = 'Modifica un solo blocco visibile alla volta.';
-  viewFilterDialog.id = 'viewFilterDialog'; viewFilterDialog.setAttribute('aria-labelledby', 'viewFilterTitle');
+  viewFilterDialog.id = 'viewFilterDialog'; viewFilterPanel.id = 'viewFilterPanel'; filterTitle.id = 'viewFilterTitle';
+  for (const host of [viewFilterPanel, viewFilterDialog]) host.setAttribute('aria-labelledby', filterTitle.id);
+  viewFilterPanel.hidden = true;
+  filterClose.type = filterClear.type = 'button'; filterClose.setAttribute('aria-label', 'Chiudi'); filterClose.onclick = closeViewFilter;
+  filterClear.onclick = () => { clearViewFilter(); if (viewFilterDialog.open) viewFilterDialog.close(); };
+  filterHeader.append(filterTitle, filterClose); filterFooter.append(filterClear); filterControls.append(filterHeader, filterFields, filterFooter);
   clearViewFilterButton.type = 'button'; clearViewFilterButton.onclick = clearViewFilter;
   viewFilterButton.onpointerdown = clearViewFilterButton.onpointerdown = event => event.preventDefault();
   viewFilterBar.append(clearViewFilterButton); viewFilterBar.hidden = true;
-  stage.prepend(viewFilterBar); document.body.append(viewFilterDialog);
+  stage.prepend(viewFilterBar); stage.before(viewFilterPanel); document.body.append(viewFilterDialog);
+  const filterOpen = () => viewFilterDialog.open || !viewFilterPanel.hidden;
+  let filterDoc, filterBlockCache;
 
   function filterBlocks() {
+    if (filterDoc === doc && filterBlockCache) return filterBlockCache;
     const blocks = [];
     let scene = { number: '', places: [], time: '' };
     const shot = /^(?:(?:ANGLE ON|CLOSE ON|WIDE ON|INSERT|POV)(?=$|[\s.:,–—-])|SU\s+\S)/;
@@ -8413,12 +8449,58 @@ async function startUpgrade() {
       if (element.type === 'dual') { add(element.left); add(element.right); }
       else add(element);
     }
-    return blocks;
+    filterDoc = doc; return filterBlockCache = blocks;
   }
-  function filterMatches(block) {
+  function filterFacets(block) {
     const { elements, characters, places, times } = viewFilter;
     const element = !elements.size && !characters.size || elements.has(block.kind) || block.kind === 'dialogue' && characters.has(block.character);
-    return element && (!places.size || block.scene.places.some(place => places.has(place))) && (!times.size || times.has(block.scene.time));
+    return [element, !places.size || block.scene.places.some(place => places.has(place)), !times.size || times.has(block.scene.time)];
+  }
+  function filterMatches(block) { return filterFacets(block).every(Boolean); }
+  function updateFilterCounts() {
+    if (!filterOpen()) return;
+    const { elements, characters, places, times } = viewFilter, kindsChosen = elements.size || characters.size;
+    const counts = { elements: new Map(), characters: new Map(), places: new Map(), times: new Map() };
+    const names = new Set(characters), add = (group, value) => counts[group].set(value, (counts[group].get(value) || 0) + 1);
+    let visible = 0;
+    for (const block of filterBlocks()) {
+      const [element, place, time] = filterFacets(block);
+      if (block.character) names.add(block.character);
+      if (element && place && time) visible++;
+      // When a facet is already selected, a new value can only add blocks.
+      if (place && time && (!kindsChosen || !element)) {
+        add('elements', block.kind);
+        if (block.character) add('characters', block.character);
+      }
+      if (element && time && (!places.size || !place)) for (const value of block.scene.places) add('places', value);
+      if (element && place && (!times.size || !time)) add('times', block.scene.time);
+    }
+    for (const option of filterOptions) {
+      const { group, field, legend, rows } = option;
+      const choices = group === 'characters' ? [...names].sort().map(name => [name, name]) : option.choices;
+      if (rows.size !== choices.length || choices.some(([value]) => !rows.has(value))) {
+        const next = new Map(choices.map(([value, name]) => [value, rows.get(value) || filterOption(group, value, name)]));
+        field.replaceChildren(legend, ...[...next.values()].map(row => row.label)); option.rows = next;
+      }
+      field.hidden = !choices.length;
+      const selected = viewFilter[group], base = (group === 'elements' || group === 'characters' ? kindsChosen : selected.size) ? visible : 0;
+      for (const [value, { label, box, count }] of option.rows) {
+        const number = base + (selected.has(value) ? 0 : counts[group].get(value) || 0);
+        const text = ` (${number})`;
+        if (count.textContent !== text) count.textContent = text;
+        box.checked = selected.has(value); label.classList.toggle('no-matches', number === 0);
+      }
+    }
+    filterClear.disabled = !viewFilterActive();
+  }
+  function filterOption(group, value, name) {
+    const label = el('label'), box = el('input'), text = el('span', '', name), count = el('span');
+    if (group === 'characters') text.dataset.userText = '';
+    box.type = 'checkbox'; box.onchange = () => {
+      if (box.checked) viewFilter[group].add(value); else viewFilter[group].delete(value);
+      updateViewFilter();
+    };
+    text.append(count); label.append(box, text); return { label, box, count };
   }
   function filterBlock(selection) {
     if (!selection || selection.titleKey) return null;
@@ -8463,7 +8545,7 @@ async function startUpgrade() {
   }
   function updateViewFilter() {
     phoneDocument = null;
-    const selection = !viewFilterDialog.open && (plainSelection(readSelection()) || remembered);
+    const selection = !viewFilterDialog.open && !filterControls.contains(document.activeElement) && (plainSelection(readSelection()) || remembered);
     render(selection || null);
     if (selection) revealCaret();
   }
@@ -8473,37 +8555,31 @@ async function startUpgrade() {
     updateViewFilter();
   }
   function openViewFilter() {
-    if (viewFilterDialog.open || composing || !doc) return;
+    if (filterOpen()) { closeViewFilter(); return; }
+    if (composing || !doc) return;
     flushLayout(); remembered = plainSelection(readSelection()) || remembered;
     if (phoneMedia.matches && phoneMode !== 'write') setPhoneView('write');
-    const heading = el('h1', '', 'Filtro della vista'); heading.id = 'viewFilterTitle';
-    const characters = new Set(filterBlocks().map(block => block.character).filter(Boolean));
-    for (const name of viewFilter.characters) characters.add(name);
-    const options = [
-      ['elements', 'Elementi', [['scene', 'Intestazioni di scena'], ['action', 'Azione'], ['dialogue', 'Tutti i dialoghi']]],
-      ['characters', 'Personaggi', [...characters].sort().map(name => [name, name])],
-      ['places', 'Luogo', [['int', 'INT.'], ['ext', 'EST. / EXT.']]],
-      ['times', 'Momento', [['day', 'Giorno'], ['night', 'Notte'], ['other', 'Altri momenti']]]
-    ];
-    const fields = options.filter(([, , choices]) => choices.length).map(([group, title, choices]) => {
-      const field = el('fieldset'); field.append(el('legend', '', title));
-      for (const [value, text] of choices) {
-        const label = el('label'), box = el('input'); box.type = 'checkbox'; box.checked = viewFilter[group].has(value);
-        box.addEventListener('change', () => {
-          if (box.checked) viewFilter[group].add(value); else viewFilter[group].delete(value);
-          updateViewFilter();
-        });
-        label.append(box, el('span', '', text)); field.append(label);
-      }
-      return field;
-    });
-    const actions = el('div', 'safe-dialog-actions'), clear = el('button', '', 'Togli filtro'), close = el('button', 'primary', 'Chiudi');
-    clear.type = close.type = 'button'; clear.onclick = () => { clearViewFilter(); viewFilterDialog.close(); }; close.onclick = () => viewFilterDialog.close();
-    actions.append(clear, close); viewFilterDialog.replaceChildren(heading, ...fields, actions); viewFilterDialog.showModal();
+    if (phoneMedia.matches) { viewFilterDialog.append(filterControls); viewFilterDialog.showModal(); }
+    else { viewFilterPanel.append(filterControls); viewFilterPanel.hidden = false; }
+    viewFilterButton.setAttribute('aria-expanded', 'true'); updateFilterCounts();
+    filterFields.querySelector('input')?.focus({ preventScroll: true });
+  }
+  function closeViewFilter() {
+    if (viewFilterDialog.open) { viewFilterDialog.close(); return; }
+    const focused = viewFilterPanel.contains(document.activeElement);
+    viewFilterPanel.hidden = true; viewFilterButton.setAttribute('aria-expanded', 'false');
+    if (focused && remembered) restoreSelection(remembered);
+    if (focused && !stage.contains(document.activeElement)) viewFilterButton.focus({ preventScroll: true });
   }
   viewFilterButton.onclick = openViewFilter;
+  function filterHost() {
+    if (filterOpen()) closeViewFilter();
+    viewFilterButton.setAttribute('aria-controls', phoneMedia.matches ? viewFilterDialog.id : viewFilterPanel.id);
+  }
+  filterHost(); viewFilterButton.setAttribute('aria-expanded', 'false'); phoneMedia.addEventListener('change', filterHost);
+  viewFilterPanel.addEventListener('keydown', event => { if (event.key === 'Escape') { event.preventDefault(); clearViewFilter(); } });
   viewFilterDialog.addEventListener('cancel', event => { event.preventDefault(); clearViewFilter(); viewFilterDialog.close(); });
-  viewFilterDialog.addEventListener('close', () => { if (remembered) restoreSelection(remembered); highlight(); revealCaret(); });
+  viewFilterDialog.addEventListener('close', () => { viewFilterButton.setAttribute('aria-expanded', 'false'); if (remembered) restoreSelection(remembered); highlight(); revealCaret(); });
   let phoneFont = 18, phoneIME = null, phoneIMECommit = null, phoneIMEEnter = 0, phoneUiFrame = 0, phoneLastSource = '', phoneLastProject = null;
   const phoneLastEdits = new Map(), phoneIMEPreview = el('span', 'phone-composition'); phoneIMEPreview.hidden = true;
   phoneIMEPreview.setAttribute('aria-hidden', 'true'); document.body.append(phoneIMEPreview);

@@ -22,7 +22,10 @@ t.check('English manual explains case inference and its Undo', manual.personaggi
 t.check('the script text is never translated', (await t.src()) === script.replace(/\n+$/, '\n\n') || (await t.src()).includes('Annulla tutto.') && (await t.src()).includes('Salva il latte.'), JSON.stringify((await t.src()).slice(0, 120)));
 const pageText = await t.page.evaluate(() => document.querySelector('#stage').innerText);
 t.check('the pages show the Italian text as written', pageText.includes('Annulla tutto.') && pageText.includes('Salva il latte.'), pageText.slice(0, 160));
-const lint = await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openPanel('lint'); return new Promise(r => setTimeout(() => r(document.querySelector('.help-panel, #helpPanel, aside')?.innerText || ''), 500)); });
+await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openPanel('lint'); });
+const lintPanel = t.page.locator('.help-panel');
+await lintPanel.getByText(/looks like a transition/).first().waitFor();
+const lint = await lintPanel.innerText();
 t.check('syntax check messages in English', /looks like a transition/.test(lint) && !/sembra una transizione/.test(lint), lint.slice(0, 200));
 
 const composed = await t.page.evaluate(() => ['Stai già usando l’ultima versione (0.30.0).', 'Controllo della sintassi: avvisi (3)…', 'Condiviso · invio… (3 online)', 'Salva (Cmd+Maiusc+S)'].map(x => window.ScripTotiI18n.t(x)));
