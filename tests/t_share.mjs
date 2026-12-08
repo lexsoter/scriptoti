@@ -1,25 +1,17 @@
 // Two people on one shared script through the real PHP relay: the 0.28.0
 // editing rules must reach both copies identically.
 import { chromium } from 'playwright-core';
-import { spawn } from 'node:child_process';
-import fs from 'node:fs';
-import os from 'node:os';
-import path from 'node:path';
-import { ROOT, CHROME, CHROME_ARGS, PHP, finish } from './lib.mjs';
+import { CHROME, CHROME_ARGS, finish } from './lib.mjs';
+import { startRelay } from './relay.mjs';
 
-const DATA = path.join(os.tmpdir(), 'scriptoti-sync-test');
-fs.rmSync(DATA, { recursive: true, force: true }); fs.mkdirSync(DATA, { recursive: true });
-const port = 8900 + Math.floor(Math.random() * 90);
-const php = spawn(PHP, ['-S', `127.0.0.1:${port}`, '-t', ROOT], { env: { ...process.env, SCRIPTOTI_SYNC_DIR: DATA }, stdio: 'ignore' });
-await new Promise(r => setTimeout(r, 800));
-const url = `http://127.0.0.1:${port}/index.html`;
+const relay = await startRelay(), { url } = relay;
 const browser = await chromium.launch({ executablePath: CHROME, args: CHROME_ARGS, headless: true });
 const results = [], errors = [];
 const check = (name, ok, detail = '') => results.push({ name, ok: !!ok, detail });
 
 async function person(name) {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'it-IT' });
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: `http://127.0.0.1:${port}` });
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(url).origin });
   const page = await context.newPage();
   page.on('pageerror', e => errors.push(name + ': ' + e));
   return { context, page, name };
@@ -103,4 +95,4 @@ await A.page.evaluate(() => DraftSafe.saveLocal(true));
 check('long shared document: saved file includes both writers', await A.page.evaluate(async () => DraftComments.unpack(await (await DraftSafe.disk.handle.getFile()).text()).source === DraftEditor.state().source));
 
 finish(results, errors);
-await browser.close(); php.kill();
+await browser.close(); await relay.close();

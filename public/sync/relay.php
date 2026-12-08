@@ -15,6 +15,8 @@ const MAX_ROOMS_PER_DAY = 40;       // per client address
 const MAX_ROOMS_TOTAL_PER_DAY = 300; // for the whole server
 const PRESENCE_TTL = 40;            // seconds
 const MAX_PRESENCE = 30;
+const MAX_WAITING_PULLS = 12;
+const PULL_WAIT_SECONDS = 20;
 
 function out(array $data, int $status = 200): void { http_response_code($status); echo json_encode($data, JSON_UNESCAPED_SLASHES); exit; }
 function fail(string $code, int $status): void { out(['ok' => false, 'error' => $code], $status); }
@@ -69,14 +71,41 @@ function log_entries(string $dir, int $after): array {
   if ($handle) fclose($handle);
   return $entries;
 }
-function presence(string $dir, ?array $mine = null): array {
+function presence(string $dir, ?array $mine = null, ?string $departed = null): array {
   $file = $dir . '/presence.json';
   $now = time();
   $all = array_filter(read_json($file, []), fn($p) => is_array($p) && ($p['t'] ?? 0) > $now - PRESENCE_TTL);
   if ($mine) { $all[$mine['id']] = ['d' => $mine['d'], 't' => $now]; if (count($all) > MAX_PRESENCE) { uasort($all, fn($a, $b) => $b['t'] <=> $a['t']); $all = array_slice($all, 0, MAX_PRESENCE, true); } write_json($file, $all); }
+  if ($departed !== null && isset($all[$departed])) { unset($all[$departed]); write_json($file, $all); }
   $list = [];
   foreach ($all as $id => $p) $list[] = ['id' => (string)$id, 'data' => (string)$p['d']];
   return $list;
+}
+function pull_result(string $dir, int $after): array {
+  return locked($dir, function () use ($dir, $after) {
+    $state = state($dir);
+    $data = ['ok' => true, 'head' => $state['head']];
+    if ($after < $state['snapshot']) {
+      $snap = read_json($dir . '/snapshot.json', null);
+      if ($snap) $data['snapshot'] = ['seq' => (int)$snap['seq'], 'data' => (string)$snap['data']];
+      $after = $state['snapshot'];
+    }
+    $data['updates'] = $after < $state['head'] ? log_entries($dir, $after) : [];
+    $data['presence'] = presence($dir);
+    return $data;
+  });
+}
+function presence_version(array $list): string { return hash('sha256', json_encode($list, JSON_UNESCAPED_SLASHES)); }
+function wait_slot() {
+  // The OS releases the slot even when PHP exits before answering.
+  $base = base_dir();
+  for ($i = 0; $i < MAX_WAITING_PULLS; $i++) {
+    $slot = @fopen($base . '/wait-' . $i . '.lock', 'c');
+    if (!$slot) continue;
+    if (flock($slot, LOCK_EX | LOCK_NB)) return $slot;
+    fclose($slot);
+  }
+  return null;
 }
 
 $action = (string)($_GET['action'] ?? $_POST['action'] ?? '');
@@ -113,19 +142,31 @@ if ($action === 'create' && $method === 'POST') {
 if ($action === 'pull' && $method === 'GET') {
   $dir = room_dir(room_id());
   $after = max(0, (int)($_GET['after'] ?? 0));
-  $result = locked($dir, function () use ($dir, $after) {
-    $state = state($dir);
-    $data = ['ok' => true, 'head' => $state['head']];
-    if ($after < $state['snapshot']) {
-      $snap = read_json($dir . '/snapshot.json', null);
-      if ($snap) $data['snapshot'] = ['seq' => (int)$snap['seq'], 'data' => (string)$snap['data']];
-      $after = $state['snapshot'];
+  $result = pull_result($dir, $after);
+  if (($_GET['wait'] ?? '') !== '1') out($result);
+
+  $version = presence_version($result['presence']);
+  $seen = $_GET['seen'] ?? '';
+  if ($result['head'] > $after || is_string($seen) && $seen !== '' && $seen !== $version) {
+    out($result + ['waited' => true, 'presenceVersion' => $version]);
+  }
+  $max = (int)ini_get('max_execution_time');
+  $seconds = $max > 0 ? min(PULL_WAIT_SECONDS, $max - 2) : PULL_WAIT_SECONDS;
+  $slot = $seconds > 0 ? wait_slot() : null;
+  if (!$slot) out($result + ['waited' => false, 'presenceVersion' => $version]);
+
+  $deadline = hrtime(true) + $seconds * 1000000000;
+  $initial = $version;
+  try {
+    while (hrtime(true) < $deadline && !connection_aborted()) {
+      usleep(100000);
+      clearstatcache();
+      $result = pull_result($dir, $after);
+      $version = presence_version($result['presence']);
+      if ($result['head'] > $after || $version !== $initial) break;
     }
-    $data['updates'] = $after < $state['head'] ? log_entries($dir, $after) : [];
-    $data['presence'] = presence($dir);
-    return $data;
-  });
-  out($result);
+  } finally { flock($slot, LOCK_UN); fclose($slot); }
+  out($result + ['waited' => true, 'presenceVersion' => $version]);
 }
 
 if ($action === 'push' && $method === 'POST') {
@@ -166,6 +207,9 @@ if ($action === 'presence' && $method === 'POST') {
   $dir = room_dir(room_id()); authorize($dir);
   $id = (string)($_POST['client'] ?? '');
   if (!preg_match('/^[a-f0-9]{16,32}$/', $id)) fail('client', 400);
+  if (($_POST['leave'] ?? '') === '1') {
+    out(['ok' => true, 'presence' => locked($dir, fn() => presence($dir, null, $id))]);
+  }
   $data = payload();
   if (strlen($data) > 4096) fail('payload', 413);
   $list = locked($dir, fn() => presence($dir, ['id' => $id, 'd' => $data]));

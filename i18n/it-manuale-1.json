@@ -140,7 +140,7 @@
       "L’Azione descrive al presente ciò che si vede e si sente: luoghi, gesti, suoni. È tutto il testo che non è una scena, un personaggio, un dialogo o una transizione.",
       "> Anna apre la finestra. Il rumore del traffico invade la stanza.",
       "Tieni i paragrafi brevi: in sceneggiatura un paragrafo è più o meno un’inquadratura.",
-      "La prima lettera di un paragrafo d’Azione, di ogni riga di dialogo e quella dopo un punto diventano maiuscole da sole mentre scrivi (non dopo i puntini di sospensione e abbreviazioni come «sig.» o «dott.»). Se non la vuoi, premi subito [[Cmd/Ctrl+Z]] e torna minuscola. «E’» scritta da sola diventa «È».",
+      "ScripToti mette la maiuscola all’inizio di un paragrafo d’Azione e di una riga di dialogo. Succede anche dopo un punto, `?`, `!`, `…` o `...` seguiti da uno spazio. Le abbreviazioni come «sig.» e «dott.» fanno eccezione. Premi subito [[Mod+Z]] per ripristinare la minuscola. Vale anche sul telefono. «E’» scritta da sola diventa «È».",
       "Una riga che comincia con un nome in maiuscolo, una parentesi e poi testo minuscolo («FABIO (36) lotta con il cane.») è Azione: il testo resta come lo scrivi.",
       "Una riga di Azione scritta tutta in maiuscolo (per esempio un cartello) può essere scambiata per un personaggio: mettile davanti `!` per forzarla come Azione.",
       "Solo l’Azione si può giustificare, centrare, allineare a destra e rientrare (menu Formato)."

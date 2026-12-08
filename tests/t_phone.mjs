@@ -231,7 +231,11 @@ for (const [width, height, locale] of [[390,844,'it-IT'],[844,390,'en-US']]) {
     await settle(t);
     await t.page.locator('#phoneMenuPanel').evaluate(async n => { await Promise.all(n.getAnimations().map(a => a.finished)); });
     const menuBox = await t.page.locator('#phoneMenuPanel').boundingBox();
-    t.check(`${label}: one left side menu (under ☰) contains settings and seven document commands`, Math.abs(menuBox.width - width * .85) < 1 && Math.abs(menuBox.x) < 1 && await t.page.locator('.phone-menu-body>button:not([role=switch])').count() === 7 && await t.page.locator('#phoneSettingsBtn').count() === 0);
+    const menuCommands = t.page.locator('.phone-menu-body>button:not([role=switch])');
+    const viewFilter = t.page.locator('#phoneMenuPanel').getByRole('button', { name: locale === 'en-US' ? 'View filter' : 'Filtro della vista', exact: true });
+    t.check(`${label}: one left side menu (under ☰) contains settings and eight document commands including View filter`,
+      Math.abs(menuBox.width - width * .85) < 1 && Math.abs(menuBox.x) < 1 && await menuCommands.count() === 8 &&
+      await viewFilter.isVisible() && await t.page.locator('#phoneSettingsBtn').count() === 0);
     t.check(`${label}: menu rows use the existing desktop icons and 17px text`, await t.page.locator('[data-phone-command=commentsBtn]').evaluate(n => getComputedStyle(n).fontSize === '17px' && n.querySelector('svg').outerHTML === document.querySelector('.editor-toolbar [data-command=commentsBtn] svg').outerHTML));
     for (const [command, kind] of [['darkModeToggle','checkbox'],['sceneNumbersToggle','checkbox'],['revisionVisibleBtn','pressed']]) {
       const button = t.page.locator('[data-phone-command=' + command + ']');

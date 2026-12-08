@@ -255,11 +255,18 @@
       "come faccio entrare un collaboratore",
       "come cambio il mio nome"
     ],
-    "short": "File → Condividi… (o l’icona di condivisione all’estremità destra della barra degli strumenti): scrivi il tuo nome e premi «Avvia la condivisione», poi «Scarica il file per i collaboratori» (o «Copia link»). Chi apre quel file con ScripToti scrive insieme a te.",
+    "short": "Per entrare in una condivisione apri il link ricevuto o il file di condivisione. Se sei tu a invitare per primo, scegli File → Condividi… e premi «Avvia la condivisione».",
     "body": [
-      "**File → Condividi…** (o l’icona di condivisione a destra nella barra degli strumenti), scrivi il tuo nome e premi **Avvia la condivisione**. Poi:",
+      "## Entrare in una condivisione",
+      "Apri il link ricevuto oppure il file di condivisione con **File → Apri…**. Se ScripToti sta ancora aprendo o salvando un file, aspetta. Se ti chiede di chiudere una finestra, chiudila e il documento condiviso si apre da solo.",
+      "Se hai già una copia normale dello stesso documento, l’invito apre la versione condivisa in una scheda separata. Continua a scrivere in quella scheda.",
+      "Se compare **Link di condivisione incompleto**, chiedi a chi te l’ha mandato il file di condivisione o un nuovo link.",
+      "## Invitare altre persone",
+      "Apri **File → Condividi…** (o usa l’icona di condivisione a destra nella barra degli strumenti), scrivi il tuo nome e premi **Avvia la condivisione**.",
       "- **Scarica il file per i collaboratori** e mandalo (email, WhatsApp, cartella Drive). Ognuno lo salva dove vuole e lo apre con ScripToti: il suo file si aggiorna mentre lavorate, anche se lo riapre dopo anni.",
       "- **Copia link** per un’apertura al volo dal browser.",
+      "La barra di stato e il dialogo **Documento condiviso** mostrano il nome di chi ha avviato la condivisione, per esempio «Condiviso · avviato da Anna». Il nome compare per le condivisioni avviate dalla 0.40 in poi.",
+      "Se apri lo stesso file del disco in due schede del browser, la seconda mostra «File già aperto in un’altra scheda». Le modifiche fatte lì restano nella copia del browser. Usa **Salva con nome…** per salvarle in un altro file.",
       "Mentre scrivete vedete i cursori e i nomi degli altri; i commenti mostrano chi li ha scritti; [[Mod+Z]] annulla solo le tue modifiche. Il tuo nome si cambia nello stesso dialogo con **Salva nome**.",
       "Il testo viaggia cifrato: senza il file o il link nessuno può leggerlo, nemmeno il server. Chi ha il file può modificare. **Scollega questo file** trasforma la tua copia in un file normale.",
       "Registra revisioni e blocco delle pagine non sono ancora disponibili nei documenti condivisi."
@@ -297,7 +304,7 @@
     "body": [
       "Un documento condiviso può stare in una cartella Drive (o Dropbox) condivisa: aprite tutti lo stesso file con **File → Apri…**.",
       "- ScripToti riconosce le copie della stessa condivisione e non si ferma con «Conflitto sul file».",
-      "- Le modifiche viaggiano in un secondo attraverso ScripToti; Drive porta a ciascuno il file aggiornato.",
+      "- Le modifiche passano attraverso ScripToti. Drive porta a ciascuno il file aggiornato.",
       "- Se qualcuno modifica il file con un altro programma vale la versione condivisa; l’altra resta in Recupero.",
       "In Drive per desktop imposta la cartella come **Disponibile offline**."
     ]

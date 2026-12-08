@@ -1,4 +1,18 @@
 {
+  "filtro-vista": {
+    "title": "View filter",
+    "keys": "view filter funnel character dialogue action scene heading interior exterior day night dawn dusk reread",
+    "q": ["how do I filter the view", "how do I see only Marta's lines", "how do I reread night scenes"],
+    "short": "Open the funnel in the toolbar or choose View filter in the phone menu. You can combine elements, characters, location and time of day.",
+    "body": [
+      "Click the **funnel** in the toolbar. On your phone, open the menu and choose **View filter**.",
+      "- In **Elements**, choose scene headings, Action or all dialogue. In **Characters**, choose one or more names to see their lines.",
+      "- In **Location**, choose interiors or exteriors. `INT./EXT.` and `INT./EST.` count as both. In **Time of day**, choose Day, Night or Other times, such as dawn, dusk and evening.",
+      "You can combine criteria, for example to reread Marta’s lines in exterior night scenes. `ANGLE ON`, `CLOSE ON` and `SU MARTA` follow the location and time of the current scene. `MONTAGE` and `MONTAGGIO` are scene headings.",
+      "The view is continuous. Each block shows its scene and page in the full document, including locked labels such as 12A. You can edit one visible block at a time. [[Enter]] stays within the block when writing Action or Dialogue. Undo, Redo, revisions and comments are available.",
+      "Click **Clear filter** or press [[Esc]] to return to the full view. The filter lasts while the page is open. Print, PDF and exports contain the whole document."
+    ]
+  },
   "telefono": {
     "title": "On your phone",
     "keys": "phone mobile iphone android safari keyboard writing preview go to pages scenes characters text size side menu scrolling send file smarttab find replace",
@@ -179,7 +193,7 @@
       "I cannot see the other person's changes",
       "it stays on connecting"
     ],
-    "short": "Check the status light. If it is red, check your connection or VPN. You need internet for the first connection; changes arrive in about a second. If it says “no longer available,” the sharing session has been deleted.",
+    "short": "If the status light is red, check your connection or VPN. You need internet the first time you open the shared document. If it says “no longer available,” the sharing session has been deleted.",
     "body": [
       "- **Red, offline**: there is no connection. Changes will be sent automatically.",
       "- **“the site is blocking this network (VPN?)”**: turn off the VPN or exclude the site from it.",
