@@ -3,14 +3,27 @@
     "title": "Filtro della vista",
     "keys": "filtro vista imbuto personaggi dialoghi azione scene interno esterno giorno notte alba tramonto rilettura",
     "q": ["come filtro la vista", "come vedo solo le battute di Marta", "come rileggo le scene di notte"],
-    "short": "Apri l’imbuto nella barra degli strumenti o il Filtro della vista nel menu del telefono. Puoi combinare elementi, personaggi, luogo e momento.",
+    "short": "Apri il pannello a sinistra con l’imbuto nella barra degli strumenti. Sul telefono scegli Filtro della vista nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.",
     "body": [
-      "Premi l’**imbuto** nella barra degli strumenti. Sul telefono apri il menu e scegli **Filtro della vista**.",
+      "Sul computer, premi l’**imbuto** nella barra degli strumenti per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Filtro della vista** nel menu per aprirlo a tutto schermo.",
       "- In **Elementi** puoi mostrare le intestazioni di scena, l’Azione o tutti i dialoghi. In **Personaggi** scegli uno o più nomi per vedere le loro battute.",
       "- In **Luogo** scegli interni o esterni. Una scena `INT./EST.` vale per entrambi. In **Momento** scegli Giorno, Notte o Altri momenti, per esempio alba, tramonto e sera.",
       "Puoi combinare i criteri, per esempio le battute di Marta nelle scene esterne di notte. `ANGLE ON`, `CLOSE ON` e `SU MARTA` seguono il luogo e il momento della scena in corso. `MONTAGE` e `MONTAGGIO` sono intestazioni di scena.",
-      "La vista è continua. Accanto a ogni blocco trovi la scena e la pagina del documento intero, anche con numeri bloccati come 12A. Puoi correggere un blocco visibile alla volta. [[Invio]] resta nel blocco mentre scrivi Azione o Dialogo. Annulla, Ripeti, revisioni e commenti restano disponibili.",
-      "Premi **Togli filtro** o [[Esc]] per tornare alla vista completa. Il filtro dura finché la pagina resta aperta. Stampa, PDF ed esportazioni comprendono tutto il documento."
+      "Il numero tra parentesi indica quanti blocchi vedrai selezionando anche quella voce. Le voci con (0) appaiono attenuate e puoi comunque selezionarle. I numeri seguono le scelte e il testo mentre scrivi.",
+      "Accanto a ogni blocco trovi la scena e la pagina del documento intero, anche con numeri bloccati come 12A. Puoi correggere un blocco visibile alla volta. In Azione e Dialogo, [[Invio]] apre una riga provvisoria quando è vuota. La riga entra nel documento appena scrivi e [[Backspace]] la chiude finché è vuota. I numeri di pagina restano uguali per le righe provvisorie. Annulla, Ripeti, revisioni e commenti restano disponibili.",
+      "Usa l’imbuto o **Chiudi** per richiudere il pannello e tenere il filtro. **Togli filtro** o [[Esc]] nel pannello riportano la vista completa.",
+      "Con un filtro attivo, **File → Esporta PDF · vista filtrata** stampa i blocchi visibili, con i criteri in cima e la scena e la pagina di ogni blocco. **File → Esporta PDF** stampa il documento intero."
+    ]
+  },
+  "p-recupero-spazio": {
+    "title": "Il «!» giallo del recupero nel browser",
+    "keys": "punto esclamativo giallo recupero browser spazio pieno quota copie emergenza riprova",
+    "q": ["cosa significa il punto esclamativo giallo", "lo spazio del browser è pieno", "come riprovo il recupero"],
+    "short": "Premi il «!» giallo accanto a File per leggere il motivo. Se lo spazio per le copie d’emergenza è pieno, chiudi i documenti che hai finito di usare e premi Riprova recupero.",
+    "body": [
+      "Il «!» giallo accanto a **File** segnala un problema con una copia nel browser. Premilo per vedere quale. Lo stato del salvataggio sul file è indicato nella barra.",
+      "Quando lo spazio delle copie d’emergenza è pieno, il documento può ancora salvarsi sul file collegato e in **File → Recupero…**. Chiudi i documenti che hai finito di usare. ScripToti libera le copie d’emergenza dei documenti chiusi quando il browser ne ha una altrettanto recente in Recupero. Poi premi **Riprova recupero**.",
+      "Se lo spazio resta pieno, usa **File → Salva con nome…** per salvare il documento su un file. In **File → Recupero…** puoi vedere le copie disponibili nel browser."
     ]
   },
   "segnala": {

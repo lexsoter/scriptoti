@@ -22,7 +22,10 @@ t.check('English manual explains case inference and its Undo', manual.personaggi
 t.check('the script text is never translated', (await t.src()) === script.replace(/\n+$/, '\n\n') || (await t.src()).includes('Annulla tutto.') && (await t.src()).includes('Salva il latte.'), JSON.stringify((await t.src()).slice(0, 120)));
 const pageText = await t.page.evaluate(() => document.querySelector('#stage').innerText);
 t.check('the pages show the Italian text as written', pageText.includes('Annulla tutto.') && pageText.includes('Salva il latte.'), pageText.slice(0, 160));
-const lint = await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openPanel('lint'); return new Promise(r => setTimeout(() => r(document.querySelector('.help-panel, #helpPanel, aside')?.innerText || ''), 500)); });
+await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openPanel('lint'); });
+const lintPanel = t.page.locator('.help-panel');
+await lintPanel.getByText(/looks like a transition/).first().waitFor();
+const lint = await lintPanel.innerText();
 t.check('syntax check messages in English', /looks like a transition/.test(lint) && !/sembra una transizione/.test(lint), lint.slice(0, 200));
 
 const composed = await t.page.evaluate(() => ['Stai già usando l’ultima versione (0.30.0).', 'Controllo della sintassi: avvisi (3)…', 'Condiviso · invio… (3 online)', 'Salva (Cmd+Maiusc+S)'].map(x => window.ScripTotiI18n.t(x)));
@@ -30,12 +33,15 @@ t.check('texts with a value in brackets are translated', composed.join(' | ') ==
 // Enter conventions still work: Italian transitions are understood.
 await t.caret((await t.src()).length); await t.type('cut to:'); await t.press('Enter');
 t.check('conventions unchanged in English', (await t.src()).includes('>CUT TO:'), JSON.stringify((await t.src()).slice(-30)));
-// Switch to Italian from the menu: the page reloads in Italian.
-t.page.on('dialog', d => d.accept()); // the unsaved draft asks before leaving, like any reload
-await Promise.all([t.page.waitForEvent('load'), t.page.evaluate(() => { const s = document.querySelector('#uiLanguage'); s.value = 'it'; s.dispatchEvent(new Event('change')); })]);
-await t.page.waitForTimeout(700);
-info = await t.page.evaluate(() => ({ lang: document.documentElement.lang, newDoc: document.querySelector('#newBtn')?.textContent.trim() }));
-t.check('switching to Italian reloads in Italian', info.lang === 'it' && info.newDoc === 'Nuovo documento', JSON.stringify(info));
+// Switch to Italian from the menu while the current document stays open.
+const beforeLanguageChange = await t.src();
+info = await t.page.evaluate(() => {
+  const editor = window.DraftEditor, select = document.querySelector('#uiLanguage');
+  select.value = 'it'; select.dispatchEvent(new Event('change'));
+  return { lang: document.documentElement.lang, newDoc: document.querySelector('#newBtn')?.textContent.trim(), sameEditor: editor === window.DraftEditor, manual: ScripTotiManual.sections[0].title };
+});
+t.check('switching to Italian translates the interface and manual without a reload', info.lang === 'it' && info.newDoc === 'Nuovo documento' && info.sameEditor && info.manual === 'Primi passi', JSON.stringify(info));
+t.check('switching language preserves the document', (await t.src()) === beforeLanguageChange);
 t.check('no page errors in English', !t.errors.length, JSON.stringify(t.errors));
 t.report(); await t.close();
 

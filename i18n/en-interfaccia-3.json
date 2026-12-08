@@ -1,4 +1,14 @@
 {
+  "Esporta PDF · vista filtrata": "Export PDF · filtered view",
+  "Vista filtrata": "Filtered view",
+  "Battute di {name}": "Dialogue by {name}",
+  "Scena {number}": "Scene {number}",
+  "Pagina {number}": "Page {number}",
+  "Lo spazio del browser per le copie d’emergenza è pieno.": "The browser has run out of space for emergency copies.",
+  "La copia d’emergenza nel browser non è disponibile.": "The browser could not save the emergency copy.",
+  "Il documento continua a salvarsi nel Recupero del browser.": "Your document is still being saved to Browser Recovery.",
+  "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.": "Close any documents you’ve finished working on and select Retry recovery. If storage is still full, save the document to a file.",
+  "Lo stato del file è indicato nella barra.": "You can check the file’s save status in the toolbar.",
   "Filtro della vista": "View filter",
   "Togli filtro": "Clear filter",
   "Documento filtrato": "Filtered document",
@@ -158,5 +168,6 @@
   "Canc": "Delete",
   "Non posso verificare se il nuovo nome è libero nella cartella. Usa File → Salva con nome… e scegli una destinazione.": "I cannot check whether this name is available in the folder. Use File → Save As… and choose a destination.",
   "Esiste già un file o una cartella con questo nome. Scegli un altro nome oppure usa File → Salva con nome….": "A file or folder with this name already exists. Choose another name or use File → Save As….",
-  "Comandi: [[Mod+B]] grassetto · [[Mod+I]] corsivo · [[Mod+U]] sottolineato · [[Mod+Shift+K]] maiuscolo · [[Shift+Invio]] a capo nello stesso paragrafo; a fine riga di dialogo apre una parentetica.": "Commands: [[Mod+B]] bold · [[Mod+I]] italic · [[Mod+U]] underline · [[Mod+Shift+K]] uppercase · [[Shift+Enter]] line break within the same paragraph; at the end of a dialogue line, opens a parenthetical."
+  "Comandi: [[Mod+B]] grassetto · [[Mod+I]] corsivo · [[Mod+U]] sottolineato · [[Mod+Shift+K]] maiuscolo · [[Shift+Invio]] a capo nello stesso paragrafo; a fine riga di dialogo apre una parentetica.": "Commands: [[Mod+B]] bold · [[Mod+I]] italic · [[Mod+U]] underline · [[Mod+Shift+K]] uppercase · [[Shift+Enter]] line break within the same paragraph; at the end of a dialogue line, opens a parenthetical.",
+  "Pagina {page} di {total}": "Page {page} of {total}"
 }

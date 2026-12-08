@@ -3,14 +3,27 @@
     "title": "View filter",
     "keys": "view filter funnel character dialogue action scene heading interior exterior day night dawn dusk reread",
     "q": ["how do I filter the view", "how do I see only Marta's lines", "how do I reread night scenes"],
-    "short": "Open the funnel in the toolbar or choose View filter in the phone menu. You can combine elements, characters, location and time of day.",
+    "short": "Click the funnel in the toolbar to open the left panel. On a phone, choose View filter from the menu. The numbers in parentheses show how many blocks you’ll see when you add a choice.",
     "body": [
-      "Click the **funnel** in the toolbar. On your phone, open the menu and choose **View filter**.",
+      "On a computer, click the **funnel** in the toolbar to open the panel on the left. You can read and write on the right while the panel stays open. On a phone, choose **View filter** from the menu to open it full screen.",
       "- In **Elements**, choose scene headings, Action or all dialogue. In **Characters**, choose one or more names to see their lines.",
       "- In **Location**, choose interiors or exteriors. `INT./EXT.` and `INT./EST.` count as both. In **Time of day**, choose Day, Night or Other times, such as dawn, dusk and evening.",
       "You can combine criteria, for example to reread Marta’s lines in exterior night scenes. `ANGLE ON`, `CLOSE ON` and `SU MARTA` follow the location and time of the current scene. `MONTAGE` and `MONTAGGIO` are scene headings.",
-      "The view is continuous. Each block shows its scene and page in the full document, including locked labels such as 12A. You can edit one visible block at a time. [[Enter]] stays within the block when writing Action or Dialogue. Undo, Redo, revisions and comments are available.",
-      "Click **Clear filter** or press [[Esc]] to return to the full view. The filter lasts while the page is open. Print, PDF and exports contain the whole document."
+      "The number in parentheses shows how many blocks you’ll see if you also select that choice. Options with (0) are dimmed and you can still select them. The counts update as you change your choices or edit the text.",
+      "Each block shows its scene and page in the full document, including locked labels such as 12A. You can edit one visible block at a time. In Action and Dialogue, [[Enter]] opens a temporary line when it’s empty. It becomes part of the document when you type, and [[Backspace]] closes it while it’s empty. Temporary lines leave the page numbers in place. Undo, Redo, revisions and comments are available.",
+      "Click the funnel or **Close** to close the panel and keep the filter. Select **Clear filter** or press [[Esc]] in the panel to return to the full view.",
+      "With a filter active, **File → Export PDF · filtered view** prints the visible blocks with the criteria at the top and the scene and page for each block. **File → Export PDF** prints the whole document."
+    ]
+  },
+  "p-recupero-spazio": {
+    "title": "The yellow browser recovery warning",
+    "keys": "yellow exclamation mark warning browser recovery storage full quota emergency copies retry",
+    "q": ["what does the yellow exclamation mark mean", "browser storage is full", "how do I retry recovery"],
+    "short": "Click the yellow ! next to File for details. If space for emergency copies is full, close the documents you’ve finished working on and select Retry recovery.",
+    "body": [
+      "The yellow **!** next to **File** signals a problem with a browser copy. Click it for details. You can check the file’s save status in the toolbar.",
+      "When space for emergency copies is full, the document can still save to its linked file and to **File → Recovery…**. Close the documents you’ve finished working on. ScripToti frees space when Recovery already has an equally recent or newer copy of a closed document. Then select **Retry recovery**.",
+      "If storage is still full, use **File → Save As…** to save the document to a file. **File → Recovery…** lists the browser copies you can open."
     ]
   },
   "telefono": {
