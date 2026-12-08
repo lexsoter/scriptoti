@@ -7664,7 +7664,7 @@ async function startUpgrade() {
     return insertion(selection, data || '');
   }
   // Automatic capitals: the first letter of an Action paragraph, of each
-  // dialogue line (also after Shift+Enter), and the letter after a full stop.
+  // dialogue line (also after Shift+Enter), and the start of a new sentence.
   // Each one is a separate step, so Undo first gives back the lowercase letter.
   const abbreviations = new Set(['sig', 'sigg', 'dott', 'dr', 'prof', 'ing', 'avv', 'es', 'pag', 'num', 'cfr', 'ca', 'vol', 'art']);
   function capitalStart(type, data, selection) {
@@ -7674,9 +7674,11 @@ async function startUpgrade() {
     if (part.placeholder) return true;
     const line = DraftEditing.locate(doc, selection.start) || part;
     if (!Number.isInteger(line.lineStart) || (line.kind !== 'action' && line.kind !== 'dialogue')) return false;
-    const newline = sourceText.indexOf('\n', selection.start), before = sourceText.slice(line.lineStart, selection.start);
-    if (before.includes('\n') || sourceText.slice(selection.start, newline < 0 ? sourceText.length : newline).trim()) return false;
-    if (/^[ \t]*!?[ \t]*[«“"‘'(¿¡]*$/.test(before)) return true;
+    const newline = sourceText.indexOf('\n', selection.start), row = Math.max(line.lineStart, sourceText.lastIndexOf('\n', selection.start - 1) + 1);
+    const before = sourceText.slice(row, selection.start);
+    if (sourceText.slice(selection.start, newline < 0 ? sourceText.length : newline).trim()) return false;
+    if (/^[ \t]*!?[ \t]*[«“"‘'(¿¡]*$/.test(before)) return line.kind === 'dialogue' || row === line.lineStart;
+    if (/(?:[?!…]|\.{3})[ \t]+$/.test(before)) return true;
     const word = (before.match(/(\p{L}+)\.[ \t]+$/u) || [])[1];
     return !!word && word.length > 1 && !abbreviations.has(word.toLowerCase());
   }
