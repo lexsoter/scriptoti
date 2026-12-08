@@ -1538,6 +1538,13 @@ const DraftEditing = (() => {
     const folded = text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleUpperCase('it').trim(), key = folded.replace(/[.\s‘’']/g, '');
     return Boolean(cueExtensions[key] || cueExtensions[folded] || cueVariants[folded.replace(/\./g, '')] || key === 'CONTINUAZIONE');
   }
+  function editingCueExtension(before, after) {
+    let depth = 0;
+    for (const token of DraftEngine.visibleSource(before).text.match(/[()]/g) || []) depth = token === '(' ? depth + 1 : Math.max(0, depth - 1);
+    if (depth) return true;
+    const tail = DraftEngine.visibleSource(after).text.replace(/\s*\^\s*$/, '').trim();
+    return /^(?:\([^()]+\)\s*)+$/.test(tail) && [...tail.matchAll(/\(([^()]*)\)/g)].every(match => cueExtension(match[1]));
+  }
   function cueAction(row, doc, part) {
     const visible = DraftEngine.visibleSource(row).text;
     if (/^\s*[@!]/.test(visible)) return false;
@@ -1591,12 +1598,15 @@ const DraftEditing = (() => {
       const markers = { character: '@', scene: '.', transition: '>', lyric: '~', parenthetical: '(', ...(part.kind === 'action' && part.forced ? { action: '!' } : {}) };
       if (markers[part.kind] && !text.startsWith(markers[part.kind])) prefix += markers[part.kind];
     }
-    if (part?.kind === 'character' && !part.placeholder && !rawText.includes('\n') && cueAction(source.slice(Math.max(rowStart, part.lineStart), start) + rawText + source.slice(end, rowBreak < 0 ? source.length : rowBreak), doc, part)) {
-      // Keep an undoable cue before recording the Action inference.
-      const before = source.slice(rowStart, start), change = replace(source, rowStart, end, '@' + before + prefix + text);
-      change.kind = 'character'; change.typedLength = typedLength;
-      change.followup = { ...replace(source, rowStart, end, '!' + before + prefix + rawText), kind: 'action', typedLength: rawText.length };
-      return change;
+    if (part?.kind === 'character' && !part.placeholder && !rawText.includes('\n')) {
+      const before = source.slice(Math.max(rowStart, part.lineStart), start), after = source.slice(end, rowBreak < 0 ? source.length : rowBreak);
+      if (!editingCueExtension(before, after) && cueAction(before + rawText + after, doc, part)) {
+        // Keep an undoable cue before recording the Action inference.
+        const lead = source.slice(rowStart, start), change = replace(source, rowStart, end, '@' + lead + prefix + text);
+        change.kind = 'character'; change.typedLength = typedLength;
+        change.followup = { ...replace(source, rowStart, end, '!' + lead + prefix + rawText), kind: 'action', typedLength: rawText.length };
+        return change;
+      }
     }
     const change = replace(source, start, end, prefix + text); change.typedLength = typedLength;
     if (closing) { change.anchor = change.focus = change.focus - 1; change.kind = 'parenthetical'; }
@@ -2043,9 +2053,8 @@ const DraftEditing = (() => {
     // Leaving Character during a run of Tab restores the casing the author wrote.
     const restoring = typeof remembered === 'string' && kind !== 'character' && remembered.toLocaleUpperCase('it') === text.toLocaleUpperCase('it') && text === text.toLocaleUpperCase('it');
     if (restoring) text = remembered;
-    // A multi-line paragraph stays intact. A cue/heading is a single line in
-    // Fountain, so explicit hard breaks become spaces only for those types.
-    if (['scene', 'character', 'transition', 'parenthetical'].includes(kind)) text = text.replace(/\n/g, ' ');
+    // A multi-line paragraph converted to Character keeps the rest as dialogue.
+    if (['scene', 'transition', 'parenthetical'].includes(kind)) text = text.replace(/\n/g, ' ');
     const marker = { scene: '.', action: '!', character: '@', parenthetical: '(', dialogue: '', transition: '>' }[kind];
     const originalText = text;
     if (kind === 'character') text = upperInput(text, kind);
@@ -2068,13 +2077,13 @@ const DraftEditing = (() => {
       const next = parts(doc).find(p => !p.placeholder && p.lineStart > part.lineEnd);
       if (next?.kind === 'action' && source.slice(part.lineEnd, next.lineStart) === '\n') {
         after = '\n' + source.slice(next.start);
-      } else if (after && !after.startsWith('\n\n')) after = '\n' + after;
+      } else if (after && (!originalText.includes('\n') || after.trim()) && !after.startsWith('\n\n')) after = '\n' + after;
     } else if (!['parenthetical', 'dialogue'].includes(kind) && after && !after.startsWith('\n\n')) after = '\n' + after;
     const rawOffset = Math.min(originalText.length, Math.max(0, at - part.start - (part.kind === 'parenthetical' ? 1 : 0)));
     const offset = kind === 'character' ? upperInput(originalText.slice(0, rawOffset), kind).length : rawOffset;
     const focus = before.length + prefix.length + marker.length + offset;
     const result = { source: before + prefix + formatted + after, anchor: focus, focus, kind, empty: null };
-    if (kind === 'character' && originalText !== text) result.restoreText = originalText;
+    if (kind === 'character' && originalText !== text) result.restoreText = originalText.split('\n', 1)[0];
     else if (typeof remembered === 'string' && !restoring && kind === 'character') result.restoreText = remembered;
     return result;
   }
