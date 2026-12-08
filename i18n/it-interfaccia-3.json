@@ -1,4 +1,9 @@
 {
+  "Lo spazio del browser per le copie d’emergenza è pieno.": "Lo spazio del browser per le copie d’emergenza è pieno.",
+  "La copia d’emergenza nel browser non è disponibile.": "La copia d’emergenza nel browser non è disponibile.",
+  "Il documento continua a salvarsi nel Recupero del browser.": "Il documento continua a salvarsi nel Recupero del browser.",
+  "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.": "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.",
+  "Lo stato del file è indicato nella barra.": "Lo stato del file è indicato nella barra.",
   "Filtro della vista": "Filtro della vista",
   "Togli filtro": "Togli filtro",
   "Documento filtrato": "Documento filtrato",
