@@ -1,4 +1,18 @@
 {
+  "filtro-vista": {
+    "title": "Filtro della vista",
+    "keys": "filtro vista imbuto personaggi dialoghi azione scene interno esterno giorno notte alba tramonto rilettura",
+    "q": ["come filtro la vista", "come vedo solo le battute di Marta", "come rileggo le scene di notte"],
+    "short": "Apri l’imbuto nella barra degli strumenti o il Filtro della vista nel menu del telefono. Puoi combinare elementi, personaggi, luogo e momento.",
+    "body": [
+      "Premi l’**imbuto** nella barra degli strumenti. Sul telefono apri il menu e scegli **Filtro della vista**.",
+      "- In **Elementi** puoi mostrare le intestazioni di scena, l’Azione o tutti i dialoghi. In **Personaggi** scegli uno o più nomi per vedere le loro battute.",
+      "- In **Luogo** scegli interni o esterni. Una scena `INT./EST.` vale per entrambi. In **Momento** scegli Giorno, Notte o Altri momenti, per esempio alba, tramonto e sera.",
+      "Puoi combinare i criteri, per esempio le battute di Marta nelle scene esterne di notte. `ANGLE ON`, `CLOSE ON` e `SU MARTA` seguono il luogo e il momento della scena in corso. `MONTAGE` e `MONTAGGIO` sono intestazioni di scena.",
+      "La vista è continua. Accanto a ogni blocco trovi la scena e la pagina del documento intero, anche con numeri bloccati come 12A. Puoi correggere un blocco visibile alla volta. [[Invio]] resta nel blocco mentre scrivi Azione o Dialogo. Annulla, Ripeti, revisioni e commenti restano disponibili.",
+      "Premi **Togli filtro** o [[Esc]] per tornare alla vista completa. Il filtro dura finché la pagina resta aperta. Stampa, PDF ed esportazioni comprendono tutto il documento."
+    ]
+  },
   "segnala": {
     "title": "Segnalare un problema o un suggerimento",
     "keys": "segnala segnalare bug errore problema suggerimento idea domanda contatto assistenza supporto email feedback scrivi sviluppatore",
@@ -158,7 +172,7 @@
       "non vedo le modifiche dell altro",
       "resta in collegamento"
     ],
-    "short": "Guarda il LED: se è rosso controlla la connessione o la VPN. Al primo collegamento serve internet; le modifiche arrivano in circa un secondo. Se dice «non più disponibile», la condivisione è stata eliminata.",
+    "short": "Se il LED è rosso, controlla la connessione o la VPN. Al primo collegamento serve internet. Se dice «non più disponibile», la condivisione è stata eliminata.",
     "body": [
       "- **Rosso, non in linea**: manca la connessione; le modifiche partiranno da sole.",
       "- **«il sito blocca questa rete (VPN?)»**: spegni la VPN o escludi il sito.",

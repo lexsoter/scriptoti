@@ -255,11 +255,18 @@
       "how does a collaborator join",
       "how do I change my name"
     ],
-    "short": "File → Share… (or the share icon at the far right of the toolbar): enter your name and click “Start sharing,” then “Download the file for collaborators” (or “Copy link”). Anyone who opens that file in ScripToti can write with you.",
+    "short": "To join a shared document, open the link or the sharing file you received. To invite others yourself, choose File → Share… and click “Start sharing”.",
     "body": [
-      "Choose **File → Share…** (or the share icon on the right of the toolbar), enter your name, and click **Start sharing**. Then:",
+      "## Joining a shared document",
+      "Open the link you received or open the sharing file with **File → Open…**. If ScripToti is still opening or saving a file, wait for it to finish. If it asks you to close a dialog, close it and the shared document will open automatically.",
+      "If you already have an ordinary copy of the same document, the shared version opens in its own tab. Continue writing in the shared tab.",
+      "If you see **Incomplete sharing link**, ask the sender for the sharing file or a new link.",
+      "## Inviting other people",
+      "Choose **File → Share…** (or the share icon on the right of the toolbar), enter your name and click **Start sharing**.",
       "- **Download the file for collaborators** and send it by email, WhatsApp, or a Drive folder. Each person saves it wherever they like and opens it in ScripToti. Their file updates as you work, even if they reopen it years later.",
       "- **Copy link** to open it quickly in a browser.",
+      "The status bar and the **Shared document** dialog show who started sharing, for example “Shared · started by Anna”. The name appears for documents shared from 0.40 onward.",
+      "If you open the same file from disk in two browser tabs, the second says “File already open in another tab”. Changes there are kept in the browser copy. Use **Save As…** to save them in a separate file.",
       "As you write, you see each other's cursors and names. Comments show who wrote them. [[Mod+Z]] undoes only your own changes. To change your name, use **Save name** in the same dialog.",
       "The text is encrypted in transit. Without the file or link, no one can read it, not even the server. Anyone with the file can edit. **Disconnect this file** turns your copy into an ordinary file.",
       "Track revisions and locked pages are not yet available in shared documents."
@@ -297,7 +304,7 @@
     "body": [
       "A shared document can be stored in a shared Drive or Dropbox folder. Everyone opens the same file with **File → Open…**.",
       "- ScripToti recognizes copies belonging to the same sharing session and does not stop with a “File conflict.”",
-      "- Changes reach others through ScripToti in a second. Drive delivers the updated file to each person.",
+      "- Changes reach others through ScripToti. Drive delivers the updated file to each person.",
       "- If someone edits the file in another program, the shared version takes precedence. The other version stays in Recovery.",
       "In Drive for desktop, set the folder to **Available offline**."
     ]

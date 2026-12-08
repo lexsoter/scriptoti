@@ -140,7 +140,7 @@
       "Action describes what you can see and hear, in the present tense: places, movements, and sounds. It is any text that is not a scene heading, character cue, dialogue, or transition.",
       "> Anna opens the window. Traffic noise fills the room.",
       "Keep paragraphs short: in a screenplay, a paragraph roughly corresponds to a shot.",
-      "As you type, ScripToti capitalizes the first letter of an Action paragraph, each line of dialogue, and each sentence (but not after ellipses or abbreviations such as “Mr.” or “Dr.”). If you do not want the capital, press [[Cmd/Ctrl+Z]] immediately to restore the lowercase letter. In Italian text, a standalone “E’” becomes “È”.",
+      "ScripToti capitalizes the first letter of an Action paragraph and of a line of dialogue. It also capitalizes after a full stop, `?`, `!`, `…` or `...` followed by a space. Abbreviations such as “Mr.” and “Dr.” are exceptions. Press [[Mod+Z]] immediately to restore the lowercase letter. This also works on your phone. In Italian text, a standalone “E’” becomes “È”.",
       "A line starting with an uppercase name, parentheses, and then lowercase text (“FABIO (36) wrestles with the dog.”) is Action. The text stays as you type it.",
       "An Action line written entirely in uppercase, such as a sign, can be mistaken for a character cue. Put `!` in front to force it to be Action.",
       "Only Action can be justified, centered, aligned right, or indented (Format menu)."
