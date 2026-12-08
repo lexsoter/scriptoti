@@ -6,48 +6,17 @@ import { once } from 'node:events';
 import { chromium } from 'playwright-core';
 import { CHROME, CHROME_ARGS, PHP } from './lib.mjs';
 import { startRelay } from './relay.mjs';
+import { person, prepareEdit, share, source, synced } from './share-browser.mjs';
 
 const baseline = process.env.SCRIPTOTI_TEST_BASELINE === '1';
 const errors = [];
 const original = '!Il cielo sopra il porto.\n';
 let browser;
-const button = (page, label) => page.locator('dialog[open]').getByRole('button', { name: label, exact: true });
-const source = page => page.evaluate(() => DraftEditor.state().source);
-const synced = (page, expected) => page.waitForFunction(text => window.DraftSafe?.shared?.joined && DraftEditor.state().source === text, expected);
 const isPull = url => url.searchParams.get('action') === 'pull';
 
-async function person(relay, name) {
-  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'it-IT', serviceWorkers: 'block' });
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(relay.url).origin });
-  await context.addInitScript(name => localStorage.setItem('scriptoti-share-name', name), name);
-  const page = await context.newPage();
-  page.on('pageerror', error => errors.push(String(error)));
-  return page;
-}
-async function share(relay, author) {
-  await author.goto(relay.url);
-  await author.waitForFunction(() => window.DraftSafe?.session);
-  await author.evaluate(text => {
-    const state = DraftEditor.state();
-    DraftEditor.replaceText(0, state.source.length, text, state.source, state.document);
-    document.querySelector('#shareBtn').click();
-  }, original);
-  await button(author, 'Avvia la condivisione').click();
-  await button(author, 'Copia link').click();
-  const link = await author.evaluate(() => navigator.clipboard.readText());
-  await button(author, 'Chiudi').click();
-  return link;
-}
-function prepareEdit(page, text) {
-  return page.evaluate(text => {
-    DraftEditor.focus();
-    DraftEditor.selectAbsolute({ anchor: text.length - 1, focus: text.length - 1 });
-  }, text);
-}
-
 async function benchmark(relay) {
-  const a = await person(relay, 'Anna'), b = await person(relay, 'Bruno');
-  const link = await share(relay, a);
+  const a = await person(browser, relay, 'Anna', errors), b = await person(browser, relay, 'Bruno', errors);
+  const link = await share(relay, a, original);
   const waiting = [a, b].map(page => baseline ? null : page.waitForRequest(request => {
     const url = new URL(request.url());
     return isPull(url) && url.searchParams.get('wait') === '1';
@@ -122,8 +91,8 @@ async function saturated(relay) {
     const overflow = await fetch(url, { signal: AbortSignal.timeout(1500) }).then(response => response.json());
     assert.equal(overflow.waited, false);
 
-    const anna = await person(relay, 'Anna'), bruno = await person(relay, 'Bruno');
-    const link = await share(relay, anna);
+    const anna = await person(browser, relay, 'Anna', errors), bruno = await person(browser, relay, 'Bruno', errors);
+    const link = await share(relay, anna, original);
     const fallback = bruno.waitForResponse(async response => {
       const url = new URL(response.url());
       return isPull(url) && url.searchParams.has('wait') && (await response.json()).waited === false;
@@ -136,8 +105,10 @@ async function saturated(relay) {
       return isPull(url) && !url.searchParams.has('wait');
     }, { timeout: 4000 });
     await prepareEdit(anna, original);
+    const started = performance.now();
     await anna.keyboard.insertText(' Il relay continua.');
-    await Promise.all([regular, synced(bruno, '!Il cielo sopra il porto. Il relay continua.\n')]);
+    await Promise.all([regular, synced(bruno, '!Il cielo sopra il porto. Il relay continua.\n', 1500)]);
+    assert.ok(performance.now() - started < 1500, 'Il passaggio al polling normale supera 1,5 secondi');
     await Promise.all([anna.context().close(), bruno.context().close()]);
   } finally {
     reservation.stdin.end(); await closed;
