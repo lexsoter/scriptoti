@@ -2,7 +2,11 @@
   "filtro-vista": {
     "title": "View filter",
     "keys": "view filter funnel character dialogue action scene heading interior exterior day night dawn dusk reread",
-    "q": ["how do I filter the view", "how do I see only Marta's lines", "how do I reread night scenes"],
+    "q": [
+      "how do I filter the view",
+      "how do I see only Marta's lines",
+      "how do I reread night scenes"
+    ],
     "short": "Click the funnel in the toolbar to open the left panel. On a phone, choose View filter from the menu. The numbers in parentheses show how many blocks you’ll see when you add a choice.",
     "body": [
       "On a computer, click the **funnel** in the toolbar to open the panel on the left. You can read and write on the right while the panel stays open. On a phone, choose **View filter** from the menu to open it full screen.",
@@ -18,7 +22,11 @@
   "p-recupero-spazio": {
     "title": "The yellow browser recovery warning",
     "keys": "yellow exclamation mark warning browser recovery storage full quota emergency copies retry",
-    "q": ["what does the yellow exclamation mark mean", "browser storage is full", "how do I retry recovery"],
+    "q": [
+      "what does the yellow exclamation mark mean",
+      "browser storage is full",
+      "how do I retry recovery"
+    ],
     "short": "Click the yellow ! next to File for details. If space for emergency copies is full, close the documents you’ve finished working on and select Retry recovery.",
     "body": [
       "The yellow **!** next to **File** signals a problem with a browser copy. Click it for details. You can check the file’s save status in the toolbar.",
@@ -169,17 +177,18 @@
     ]
   },
   "p-pagine": {
-    "title": "Blank pages or “1b” pages that will not go away",
-    "keys": "blank page empty pages last page will not disappear 1b 1c added pages a-pages revision locked pages",
+    "title": "Empty pages, “1A” pages or “2-5” pages",
+    "keys": "empty page blank page does not disappear last page 1a 1b 2-5 added pages combined pages revisions lock locked numbering backspace",
     "q": [
-      "I have a blank page",
-      "the last blank page will not go away",
-      "why are there pages numbered 1b"
+      "I have an empty page",
+      "the last empty page will not go away",
+      "why are there pages numbered 1A",
+      "why is a page numbered 2-5"
     ],
-    "short": "Blank lines create blank pages: delete them with [[Backspace]]. Pages 1b, 1c… are added pages from locked production numbering. If you do not need them, choose Revisions → Close revisions and unlock numbering.",
+    "short": "Empty pages come from blank lines: delete them with [[Backspace]]. Pages 1A, 1B… and pages such as “2-5” come from locked numbering: if you do not need it, select “Numbering locked” at the bottom left and unlock it.",
     "body": [
-      "- A blank page contains blank lines. Move the cursor there and delete them with [[Backspace]] or [[Canc]]. The page disappears automatically.",
-      "- With **pages and scene numbers locked** (Revisions), original pages stay even when empty, so numbering does not change. Extra text goes onto pages 1b, 1c… If you are not preparing a production revision, choose Revisions → Close revisions and unlock numbering."
+      "- An empty page holds blank lines: move above them and delete them with [[Backspace]] or [[Delete]]; the page disappears by itself.",
+      "- With **locked numbering** (Revisions) numbers stay fixed: emptied pages are combined with the page before (“2-5”) and extra text goes onto pages 1A, 1B… If you are not preparing a production revision, select **Numbering locked** at the bottom left, or choose Revisions → Unlock numbering: highlights stay."
     ]
   },
   "p-salvataggio": {

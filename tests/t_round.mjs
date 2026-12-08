@@ -13,6 +13,8 @@ await flip();
 t.check('first start: no question, recording and lock on', (await dialogButtons()).length === 0 && (await docState()).tracking && (await docState()).locked, JSON.stringify(await docState()));
 await t.caretAfter('Ciao.'); await t.type(' Come stai?');
 await flip();
+t.check('switch off asks whether to keep the numbering locked', JSON.stringify(await dialogButtons()) === JSON.stringify(['Annulla', 'Sblocca la numerazione', 'Tieni bloccata']), JSON.stringify(await dialogButtons()));
+await choose('Tieni bloccata');
 let d = await docState();
 t.check('switch off keeps bands and lock', !d.tracking && d.ranges > 0 && d.locked, JSON.stringify(d));
 await flip();
@@ -24,7 +26,7 @@ t.check('Annulla leaves recording off and the switch off', !d.tracking && !sw &&
 await flip(); await choose('Continua il giro');
 d = await docState();
 t.check('Continua il giro keeps the bands', d.tracking && d.ranges > 0 && d.locked, JSON.stringify(d));
-await flip(); await flip(); await choose('Inizia un nuovo giro');
+await flip(); await choose('Tieni bloccata'); await flip(); await choose('Inizia un nuovo giro');
 d = await docState();
 t.check('Inizia un nuovo giro clears bands, keeps recording and lock', d.tracking && d.ranges === 0 && d.manual === 0 && d.locked, JSON.stringify(d));
 await t.caretAfter('Fine.'); await t.type(' Davvero.');
@@ -34,6 +36,16 @@ t.check('Chiudi le revisioni: no bands, not recording, numbering free', !d.track
 await page.keyboard.press('Meta+z'); await page.waitForTimeout(300);
 d = await docState();
 t.check('closing the revisions can be undone (bands and numbering come back)', d.locked && d.ranges > 0, JSON.stringify(d));
+await flip(); await choose('Continua il giro'); await flip(); await choose('Sblocca la numerazione');
+d = await docState();
+t.check('switch off and unlock: numbering free, bands kept', !d.tracking && !d.locked && d.ranges > 0, JSON.stringify(d));
+await page.keyboard.press('Meta+z'); await page.waitForTimeout(300);
+d = await docState();
+t.check('unlock can be undone', d.locked && d.ranges > 0, JSON.stringify(d));
+await page.evaluate(() => document.querySelector('#unlockNumberingBtn').click()); await page.waitForTimeout(300);
+await choose('Sblocca la numerazione');
+d = await docState();
+t.check('Sblocca la numerazione from the menu keeps the bands', !d.locked && d.ranges > 0, JSON.stringify(d));
 
 const labels = await page.evaluate(() => ({ menu: [...document.querySelectorAll('.menu-bar button')].map(b => b.textContent.trim()).filter(x => /uggeriment|sviluppatore|avvisi/i.test(x)),
   newPass: !!document.querySelector('#revisionNewBtn, [data-command="revisionNewBtn"]') }));

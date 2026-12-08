@@ -94,25 +94,28 @@
       "- **Eraser** ([[Alt+Shift+G]]) removes revision marks from the selected text, whether added manually or tracked automatically. With no selection, it does nothing.",
       "- **Revision passes**: when you turn tracking back on and highlights already exist, ScripToti asks whether to **continue the pass** or **start a new one**. A pass corresponds to a delivered version. In production, it usually has a revision color too: blue, pink, yellow, and so on. Starting a new pass clears the old highlights and marks only changes made from that point. Page and scene numbers stay locked.",
       "- **Revisions → Close revisions and unlock numbering** removes all highlights and unlocks pages and scene numbers when the revision stage is over. [[Mod+Z]] restores the highlights and numbering. To track changes again, turn the switch back on.",
+      "- **Revisions → Unlock numbering** unlocks pages and scenes and keeps the highlights.",
       "- **File → Export PDF · marked pages only** prints only pages with changes.",
       "Track revisions automatically locks pages and scene numbers (see the next topic). Revisions are not yet available in shared documents."
     ]
   },
   "blocco": {
     "title": "Locking pages and scene numbers (1A, 2B…)",
-    "keys": "lock pages scenes locked numbering production added pages a-pages a-scenes letter suffix 12a 1b unlock",
+    "keys": "lock pages scenes locked numbering production added pages a-pages a-scenes letter suffix 12a 1a 1b unlock padlock combined pages 2-5",
     "q": [
       "how do I lock page numbers",
-      "why are pages numbered 1a and 1b",
+      "why are pages numbered 1A and 1B",
+      "why is a page numbered 2-5",
       "production numbering",
       "how do I unlock pages"
     ],
-    "short": "With Track revisions on, page and scene numbers stay fixed. Added text goes onto pages 1b, 1c… and new scenes get numbers such as 12A. To return to unlocked numbering, choose Revisions → Close revisions and unlock numbering.",
+    "short": "With Track revisions, page and scene numbers stay fixed: extra text goes onto pages 1A, 1B…, emptied pages are combined with the page before (“2-5”) and new scenes get numbers such as 12A. “Numbering locked” appears at the bottom left: select it, or choose Revisions → Unlock numbering, to unlock numbering and keep your highlights.",
     "body": [
       "In production, page and scene numbers must not change after edits. The **Track revisions** switch locks them:",
-      "- text that no longer fits on a page goes onto added pages, **1b, 1c…**. These are filled before more are created;",
+      "- text that no longer fits on a page goes onto added pages, **1A, 1B…**. These are filled before more are created;",
+      "- if you delete all the text on a page, its number is combined with the page before: deleting the text on pages 3, 4 and 5 leaves page **2-5**, and [[Backspace]] still moves up into the text above;",
       "- new scenes get letter suffixes (**12A**); deleted scenes remain marked “omitted.”",
-      "Locking starts automatically with **Track revisions** and stays in place when you start a new pass. **Revisions → Close revisions and unlock numbering** removes the highlights and unlocks numbering; [[Mod+Z]] restores them."
+      "While numbering is locked, **Numbering locked** appears at the bottom left. Locking stays in place when you turn off Track revisions: ScripToti asks whether to keep it or unlock numbering. To unlock at any time, select **Numbering locked** or choose **Revisions → Unlock numbering**: highlights stay, and pages and scenes are renumbered from the start. **Revisions → Close revisions and unlock numbering** also removes the highlights. [[Mod+Z]] undoes either one."
     ]
   },
   "attori": {

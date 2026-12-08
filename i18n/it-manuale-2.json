@@ -94,25 +94,28 @@
       "- **Gomma** ([[Alt+Shift+G]]): toglie la revisione dal testo selezionato, sia segnata a mano sia registrata. Senza selezione non fa niente.",
       "- **Giri di revisione**: quando riaccendi l’interruttore e ci sono già evidenziazioni, ScripToti chiede se **continuare il giro** o **iniziarne uno nuovo**. Un giro corrisponde a una versione consegnata (in produzione di solito ha anche un colore di pagina: blu, rosa, giallo…). Con un nuovo giro le evidenziazioni di prima spariscono e si segnano solo le modifiche da quel momento; numeri di pagina e di scena restano bloccati.",
       "- **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie tutte le evidenziazioni e libera pagine e scene, quando la fase di revisione è finita. [[Mod+Z]] rimette evidenziazioni e numerazione; per registrare di nuovo riaccendi l’interruttore.",
+      "- **Revisione → Sblocca la numerazione** libera pagine e scene e lascia le evidenziazioni.",
       "- **File → Esporta PDF · sole pagine segnate** stampa solo le pagine con modifiche.",
       "Registra revisioni blocca da solo pagine e scene (vedi la voce successiva). Nei documenti condivisi le revisioni non sono ancora disponibili."
     ]
   },
   "blocco": {
     "title": "Bloccare pagine e scene (1A, 2B…)",
-    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1b sblocca",
+    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1a 1b sblocca lucchetto pagine unite 2-5",
     "q": [
       "come blocco i numeri di pagina",
-      "perché le pagine si chiamano 1a 1b",
+      "perché le pagine si chiamano 1A 1B",
+      "perché una pagina si chiama 2-5",
       "numerazione di produzione",
       "come sblocco le pagine"
     ],
-    "short": "Con Registra revisioni attivo, numeri di pagina e di scena restano fissi: il testo aggiunto finisce in pagine 1b, 1c… e le scene nuove in 12A. Per tornare alla numerazione libera: Revisione → Chiudi le revisioni e sblocca la numerazione.",
+    "short": "Con Registra revisioni, numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5») e le scene nuove diventano 12A. In basso a sinistra compare «Numerazione bloccata»: premilo, oppure usa Revisione → Sblocca la numerazione, per tornare alla numerazione libera senza perdere le evidenziazioni.",
     "body": [
-      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. l’interruttore **Registra revisioni** li fissa:",
-      "- il testo che non entra più in una pagina va in pagine aggiuntive **1b, 1c…**, riempite prima di crearne altre;",
+      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. L’interruttore **Registra revisioni** li fissa:",
+      "- il testo che non entra più in una pagina va in pagine aggiuntive **1A, 1B…**, riempite prima di crearne altre;",
+      "- se cancelli tutto il testo di una pagina, il suo numero si unisce alla pagina prima: togliendo il testo delle pagine 3, 4 e 5 resta la pagina **2-5**, e [[Backspace]] continua a risalire nel testo sopra;",
       "- le scene nuove ricevono lettere (**12A**); quelle eliminate restano «omesse».",
-      "Il blocco parte da solo con **Registra revisioni** e resta anche quando inizi un nuovo giro. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie le evidenziazioni e libera la numerazione; [[Mod+Z]] le rimette."
+      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Il blocco resta anche quando spegni Registra revisioni: ScripToti chiede se tenerlo o sbloccare la numerazione. Per sbloccare in qualsiasi momento premi **Numerazione bloccata** oppure **Revisione → Sblocca la numerazione**: le evidenziazioni restano, pagine e scene si rinumerano dall’inizio. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie anche le evidenziazioni. [[Mod+Z]] annulla entrambi."
     ]
   },
   "attori": {
