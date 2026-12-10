@@ -1,5 +1,5 @@
 const CACHE = 'scriptoti-0.43.0';
-const BUILD = 'd682a0c2b11ef234e247274425d92ebaeaede4eedc2c96d258643a954098cc45';
+const BUILD = 'a65d236bd16886bfb24492a40a61a7a596eef167ebb9be675c78cb3371609259';
 const SHELL = 'cf743b138f7fab46a4fe9488c31863b7223320ea6b4b80ae35654d1c60da51a6';
 const RELEASE = CACHE + '-' + BUILD;
 const VERSION = 'name="scriptoti-version" content="0.43.0"';
