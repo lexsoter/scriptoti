@@ -216,6 +216,29 @@
       "Besides the file, ScripToti keeps working copies in your browser. **File → Recovery…** lists them. “Open copy” opens one as a separate document. Recovery copies are stored in the browser on that computer: they are not a cloud backup."
     ]
   },
+  "google-drive": {
+    "title": "Working on Google Drive",
+    "keys": "google drive cloud open from drive save to drive open with new google account browser autosave",
+    "q": [
+      "how do I open a file from google drive",
+      "save to google drive",
+      "open with scriptoti from drive",
+      "work without drive for desktop",
+      "why does google ask me to sign in"
+    ],
+    "short": "File → Open from Google Drive… opens a script stored on Drive; Save → To Google Drive creates a new one in a folder. From then on ScripToti updates it by itself, like a file on your computer.",
+    "body": [
+      "**File → Open from Google Drive…** shows your Drive files: choose a `.fountain` file. The first time, Google asks you to sign in and to let ScripToti use **only the files you open or create with ScripToti**. The rest of your Drive stays hidden.",
+      "To save a new script on Drive: **Save** (or **Save As…**) → **To Google Drive**, then choose the folder.",
+      "From then on ScripToti updates the file on Drive by itself after a few seconds, like a file on your computer. Drive also keeps the earlier versions (in Drive: right-click → Manage versions).",
+      "## From drive.google.com",
+      "When ScripToti is connected to your Drive, on drive.google.com you can open a file with **right-click → Open with → ScripToti**, or create one with **New → More → ScripToti**.",
+      "## Expired access",
+      "For safety, Google grants access for about an hour at a time. ScripToti renews it when you click. If it expires while you type, your text stays safe in the browser and the top bar shows “Drive · click or press Save to reconnect.”",
+      "## With other people",
+      "A file opened from Drive is shared like any other with **Share**: what the others write reaches the Drive file through your window. To write together, use the share link. If two people open the same file without sharing it, ScripToti stops with “File conflict” and overwrites nothing."
+    ]
+  },
   "pdf": {
     "title": "Exporting to PDF",
     "keys": "pdf export print save as pdf filename marked revised pages",

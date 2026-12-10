@@ -2,3 +2,6 @@
 node_modules/
 tests/node_modules
 *.zip
+
+# Google OAuth client secret: never commit it (ScripToti does not use it)
+client_secret_*.json

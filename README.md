@@ -30,6 +30,7 @@ This is what we built to get there:
 - **One app, every computer.** ScripToti runs in the browser and is the same on Mac, Windows and Linux. You can install it as an app, and it keeps working without internet after the first visit.
 - **Your script is a normal file.** Each document is a plain `.fountain` file on your disk, not data locked inside the program. Fountain is open text: the same file opens in Highland, Beat, Slugline or any text editor.
 - **It writes straight to that file.** With Chrome or Edge, ScripToti opens and saves the file itself, with automatic saving. Keep it in a synced folder (Google Drive, Dropbox, OneDrive) and the sync service carries it to your other computers: in the evening you reopen it on the other machine and it is the latest version.
+- **Straight from Google Drive too.** On any computer, even one without Drive installed, **File → Open from Google Drive…** opens a script stored on Drive and ScripToti saves it back there by itself. It only sees the files you open or create with it.
 - **It never overwrites blindly.** Before writing, ScripToti checks that the file was not changed elsewhere in the meantime: by another computer, another program or another window. If it was, it stops with **File conflict** instead of overwriting, shows you the two versions side by side and lets you choose. The version you set aside stays in Recovery.
 - **The production work travels with the script.** Comments, coloured revisions and locked page and scene numbers (12A, 4B…) are saved inside the `.fountain` file itself, in a hidden block that other programs ignore. You find everything on the other computer too.
 - **Several people, at the same time.** Share a script with a link and write together: changes reach the others in less than a second, while the file in the shared folder remains the common copy.
@@ -65,6 +66,7 @@ The format is called **Fountain**: a simple, open way to write screenplays as te
 - **Help as you type**: it suggests the characters and places you already used, capitalises the start of sentences, recognises transitions such as `cut to:` and shots such as `ANGLE ON` and puts them in the right place.
 - **PDF export**, also of selected pages only.
 - **Works on your own files**: you open and save files on your computer, with automatic saving and recovery if something goes wrong.
+- **Works on Google Drive**: open, autosave and share scripts stored on Drive, straight from the browser.
 - **Works without internet** once you have opened it the first time.
 - **Installs as an app** (with Chrome or Edge, from the install icon in the address bar) and opens like a normal program.
 - **Write together**: share a script with a link and work on it with other people at the same time, seeing each other's changes live.
@@ -73,7 +75,7 @@ The format is called **Fountain**: a simple, open way to write screenplays as te
 - **Syntax check**: it warns you when something will not be read the way you meant, for example a scene heading that is not recognised.
 - **A complete manual** inside the program, in the **Help** menu, in English and Italian.
 
-## Limits and known issues (version 0.42.0)
+## Limits and known issues (version 0.43.0)
 
 ScripToti is young and changes often. This list is updated with each version.
 
@@ -83,6 +85,7 @@ ScripToti is young and changes often. This list is updated with each version.
 - On **iPhone and iPad** ScripToti works on a copy of the file you choose, also from Drive. To put it back on Drive use **Send file**. You cannot open a file with ScripToti straight from the Google Drive app. A real app for iPhone and Android, planned, will remove these limits.
 - On a computer, **renaming a file saved on disk is refused** for safety: the browser does not let ScripToti check that the new name is free in that folder. Use **File → Save As…** instead.
 - **Dictation** uses the browser's speech recognition: quality depends on the device, it needs a connection, and only one page at a time can use the microphone.
+- **Google Drive** needs a connection and a Google account. For safety Google grants access for about an hour at a time: ScripToti renews it on your next click, and meanwhile your text stays safe in the browser.
 
 **Known issues**
 
@@ -146,6 +149,7 @@ Ecco cosa abbiamo costruito per arrivarci:
 - **Una sola app, su ogni computer.** ScripToti gira nel browser ed è uguale su Mac, Windows e Linux. Puoi installarlo come app, e dopo la prima apertura funziona anche senza internet.
 - **Il copione è un normale file.** Ogni documento è un file `.fountain` sul tuo disco, non un dato chiuso dentro il programma. Fountain è testo aperto: lo stesso file si apre con Highland, Beat, Slugline o qualsiasi editor di testo.
 - **Scrive direttamente su quel file.** Con Chrome o Edge ScripToti apre e salva il file stesso, con il salvataggio automatico. Tienilo in una cartella sincronizzata (Google Drive, Dropbox, OneDrive) e il servizio di sincronizzazione lo porta sugli altri computer: la sera lo riapri dall'altro computer ed è la versione più recente.
+- **Anche direttamente da Google Drive.** Su qualsiasi computer, anche senza Drive installato, **File → Apri da Google Drive…** apre un copione che sta su Drive e ScripToti lo risalva lì da solo. Vede solo i file che apri o crei con lui.
 - **Non sovrascrive mai alla cieca.** Prima di scrivere, ScripToti controlla che nel frattempo il file non sia stato cambiato altrove: da un altro computer, da un altro programma o da un'altra finestra. Se è successo, si ferma con **Conflitto sul file** invece di sovrascrivere, ti mostra le due versioni affiancate e ti fa scegliere. La versione che metti da parte resta in Recupero.
 - **Il lavoro di produzione viaggia con il copione.** Commenti, revisioni colorate e numeri di pagina e di scena bloccati (12A, 4B…) sono salvati dentro il file `.fountain`, in un blocco nascosto che gli altri programmi ignorano. Ritrovi tutto anche sull'altro computer.
 - **Più persone, nello stesso momento.** Condividi un copione con un link e scrivete insieme: le modifiche arrivano agli altri in meno di un secondo, mentre il file nella cartella condivisa resta la copia comune.
@@ -181,6 +185,7 @@ Il formato si chiama **Fountain**: un modo semplice e aperto di scrivere scenegg
 - **Suggerimenti mentre scrivi**: propone i nomi dei personaggi e dei luoghi già usati, mette la maiuscola a inizio frase, trasforma `E'` in `È`.
 - **Esportazione in PDF**, anche solo di alcune pagine.
 - **Lavora sui tuoi file**: apri e salvi file sul tuo computer, con salvataggio automatico e recupero se qualcosa va storto.
+- **Lavora su Google Drive**: apri, salva automaticamente e condividi i copioni che stanno su Drive, direttamente dal browser.
 - **Funziona anche senza internet**, dopo averlo aperto una prima volta.
 - **Si installa come app** sul computer (con Chrome o Edge, dall'icona di installazione nella barra dell'indirizzo) e si apre come un programma normale.
 - **Scrivere insieme**: condividi un copione con un link e lavorateci in più persone contemporaneamente, vedendo le modifiche degli altri in tempo reale.
@@ -190,7 +195,7 @@ Il formato si chiama **Fountain**: un modo semplice e aperto di scrivere scenegg
 - **Manuale completo** dentro il programma, nel menu **Aiuto**, in italiano e in inglese.
 - **In italiano o in inglese**: il programma segue la lingua del browser; si cambia da **Vista → Lingua / Language**.
 
-## Limiti e problemi noti (versione 0.42.0)
+## Limiti e problemi noti (versione 0.43.0)
 
 ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 
@@ -200,6 +205,7 @@ ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 - Su **iPhone e iPad** ScripToti lavora su una copia del file scelto, anche da Drive. Per rimetterlo su Drive usa **Invia il file**. Non si può aprire un file con ScripToti direttamente dall'app di Google Drive. Un'app vera per iPhone e Android, già prevista, toglierà questi limiti.
 - Sul computer **la rinomina di un file salvato sul disco viene rifiutata** per sicurezza: il browser non permette a ScripToti di controllare che il nuovo nome sia libero nella cartella. Usa **File → Salva con nome…**.
 - La **dettatura** usa il riconoscimento vocale del browser: la qualità dipende dal dispositivo, serve la connessione e solo una pagina alla volta può usare il microfono.
+- **Google Drive** richiede la connessione e un account Google. Per sicurezza Google concede l’accesso per circa un’ora alla volta: ScripToti lo rinnova al tuo clic successivo, e nel frattempo il testo resta al sicuro nel browser.
 
 **Problemi noti**
 
