@@ -232,7 +232,7 @@
       "To save a new script on Drive: **Save** (or **Save As…**) → **To Google Drive**, then choose the folder.",
       "From then on ScripToti updates the file on Drive by itself after a few seconds, like a file on your computer. Drive also keeps the earlier versions (in Drive: right-click → Manage versions).",
       "## From drive.google.com",
-      "When ScripToti is connected to your Drive, on drive.google.com you can open a file with **right-click → Open with → ScripToti**, or create one with **New → More → ScripToti**.",
+      "When ScripToti is connected to your Drive, on drive.google.com you can open a file with **right-click → Open with → ScripToti**, or create one with **New → More → ScripToti**. If you select several files together, each one opens in its own tab.",
       "## Expired access",
       "For safety, Google grants access for about an hour at a time. ScripToti renews it when you click. If it expires while you type, your text stays safe in the browser and the top bar shows “Drive · click or press Save to reconnect.”",
       "## With other people",

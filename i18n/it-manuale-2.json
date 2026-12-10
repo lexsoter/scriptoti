@@ -232,7 +232,7 @@
       "Per salvare su Drive una sceneggiatura nuova: **Salva** (o **Salva con nome…**) → **Su Google Drive**, poi scegli la cartella.",
       "Da quel momento ScripToti aggiorna il file su Drive da solo dopo pochi secondi, come un file sul computer. Drive conserva anche le versioni precedenti (in Drive: tasto destro → Gestisci versioni).",
       "## Da drive.google.com",
-      "Se ScripToti è collegato al tuo Drive, su drive.google.com puoi aprire un file con **tasto destro → Apri con → ScripToti**, o crearne uno con **Nuovo → Altro → ScripToti**.",
+      "Se ScripToti è collegato al tuo Drive, su drive.google.com puoi aprire un file con **tasto destro → Apri con → ScripToti**, o crearne uno con **Nuovo → Altro → ScripToti**. Se selezioni più file insieme, ognuno si apre nella sua scheda.",
       "## Accesso scaduto",
       "Per sicurezza Google concede l’accesso per circa un’ora alla volta. ScripToti lo rinnova a un tuo clic; se scade mentre scrivi, il testo resta al sicuro nel browser e in alto compare «Drive · fai clic o premi Salva per ricollegare».",
       "## Insieme ad altri",

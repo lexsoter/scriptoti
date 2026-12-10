@@ -101,4 +101,20 @@ await t.type('INT. STUDIO - NOTTE');
 await waitFor(() => fresh?.content.includes('STUDIO'));
 t.check('9 and what you type is saved there', fresh?.content.includes('INT. STUDIO - NOTTE'), fresh?.content);
 
+// 10. Open with on several files at once: each one opens in its own tab and stays linked.
+const one = drive.add('Primo.fountain', 'INT. TRENO - GIORNO\n\nUno.\n'), two = drive.add('Secondo.fountain', 'INT. NAVE - NOTTE\n\nDue.\n');
+await page.goto(t.url + '?state=' + encodeURIComponent(JSON.stringify({ ids: [one, 'gone', two], action: 'open', userId: '123' })));
+await page.waitForTimeout(2500);
+const opened = await waitFor(async () => { const names = await page.evaluate(() => window.DraftSafe.projects.map(p => p.session.name)); return names.includes('Primo.fountain') && names.includes('Secondo.fountain') ? names : null; }, 10000);
+t.check('10 several files from Drive open in separate tabs', opened, JSON.stringify(await page.evaluate(() => window.DraftSafe.projects.map(p => p.session.name))));
+t.check('10 the last one is in front and saved on Drive', (await t.src()).includes('Due.') && /Salvato su Google Drive/.test(await status()), await status());
+await t.caretAfter('Due.'); await t.type(' Rotta.');
+await waitFor(() => drive.files.get(two).content.includes('Rotta.'));
+t.check('10 it keeps saving to its own Drive file', drive.files.get(two).content.includes('Due. Rotta.') && !drive.files.get(one).content.includes('Rotta.'), drive.files.get(two).content);
+await page.evaluate(id => window.DraftSafe.switchProject(id), await page.evaluate(() => window.DraftSafe.projects.find(p => p.session.name === 'Primo.fountain').session.id));
+await page.waitForTimeout(500);
+await t.caretAfter('Uno.'); await t.type(' Binario.');
+await waitFor(() => drive.files.get(one).content.includes('Binario.'));
+t.check('10 the other tab saves to its own Drive file too', drive.files.get(one).content.includes('Uno. Binario.'), drive.files.get(one).content);
+
 t.report(); await t.close();
