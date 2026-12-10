@@ -28,5 +28,8 @@
   "Google Drive ha risposto con un errore ({status}). Riprovo tra poco.": "Google Drive returned an error ({status}). I will try again shortly.",
   "Questo file è nel cestino di Google Drive. Ripristinalo da Drive per continuare a salvarlo.": "This file is in the Google Drive trash. Restore it in Drive to keep saving it.",
   "Questo è un documento Google, non un file Fountain.": "This is a Google document, not a Fountain file.",
-  "Scegli un file Fountain più piccolo di 2 MB.": "Choose a Fountain file smaller than 2 MB."
+  "Scegli un file Fountain più piccolo di 2 MB.": "Choose a Fountain file smaller than 2 MB.",
+  "Da Drive apro i primi 20 file scelti.": "From Drive I open the first 20 files you chose.",
+  "{count} file non si sono aperti.": "{count} files did not open.",
+  "Collega ScripToti al tuo account Google per aprire le {count} sceneggiature scelte in Drive.": "Connect ScripToti to your Google account to open the {count} scripts you chose in Drive."
 }
