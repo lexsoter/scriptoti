@@ -259,8 +259,8 @@
     "short": "Clicca il nome del file in alto al centro, scrivi il nuovo nome e premi Invio (Esc annulla). Oppure File → Rinomina….",
     "body": [
       "Come in Google Docs: clicca il **nome del file in alto al centro**, scrivi il nuovo nome e premi **Invio**. **Esc** lascia il nome com’era. Lo stesso si fa da **File → Rinomina…**.",
-      "Se il browser permette di rinominare il file sul dispositivo e di verificare la cartella, il nome cambia anche lì e il documento continua a salvarsi sullo stesso file. Il browser può chiedere il permesso di modificarlo: consenti.",
-      "ScripToti controlla che il nuovo nome sia libero nella cartella, anche tra i file mai aperti qui. Se esiste già un file o una cartella con quel nome, o non può verificare la destinazione, rifiuta la rinomina. Usa **File → Salva con nome…** per scegliere una destinazione con il browser."
+      "Se il file è sul computer (o in una cartella sincronizzata come Google Drive), il nome cambia **lì dov’è**, come rinominarlo nel Finder: nessuna copia, e il documento continua a salvarsi sullo stesso file. Il browser può chiedere il permesso di modificarlo: consenti. Serve Chrome o Edge; negli altri browser usa **File → Salva con nome…**.",
+      "Un nome già usato da un altro documento aperto o recente viene rifiutato, e il browser rifiuta da solo un nome che appartiene già a un altro file della cartella: ScripToti non sovrascrive mai un altro file. In quel caso compare «Esiste già un file o una cartella con questo nome» e il nome resta quello di prima."
     ]
   },
   "forzare": {
@@ -433,7 +433,8 @@
       "- **Vista → Tema scuro** ([[Alt+Shift+D]]); il PDF è sempre bianco.",
       "- **Vista → Ortografia**: lingua del correttore del browser (italiano o inglese).",
       "- **Vista → Lingua / Language**: la lingua del programma, italiano o inglese. Di base segue la lingua del browser. Cambia solo menu, messaggi e manuale: il documento resta com’è.",
-      "- In basso a sinistra: la **pagina** che stai guardando sul totale («Pagina 3 di 12», «Title page» sulla pagina del titolo): cliccaci sopra, scrivi un numero di pagina e premi [[Invio]] per andarci; se la pagina non esiste compare «Pagina non trovata». Poi **parole e caratteri** del documento. Se selezioni del testo compare «Selezione» con parole e caratteri della sola parte selezionata."
+      "- In basso a sinistra: la **pagina** che stai guardando sul totale («Pagina 3 di 12», «Title page» sulla pagina del titolo): cliccaci sopra, scrivi un numero di pagina e premi [[Invio]] per andarci; se la pagina non esiste compare «Pagina non trovata». Poi **parole e caratteri** del documento. Se selezioni del testo compare «Selezione» con parole e caratteri della sola parte selezionata.",
+      "- Se la finestra è stretta, la **barra degli strumenti** si adatta: prima spariscono le scritte dei gruppi, poi i quattro allineamenti si raccolgono in un solo pulsante, infine gli strumenti che non ci stanno finiscono nel menu **Altri strumenti** (i tre puntini). Condividi resta sempre l’ultimo a destra."
     ]
   }
 }

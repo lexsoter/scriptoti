@@ -1,8 +1,8 @@
-const CACHE = 'scriptoti-0.44.0';
-const BUILD = 'aed4bbc620222c7ccca7aa90769b3f4a53c37db8678742362601d4c0cfb61bcc';
-const SHELL = 'd5ce6ae41681371a8085053b9eff175f0c87bfda336400350abdd9cdde84cddc';
+const CACHE = 'scriptoti-0.45.0';
+const BUILD = 'b3597d62f4ff36f1aa9f77b721a58871100a0262ff433a608a033c043b617caf';
+const SHELL = '76a4f13811d32e082c05bd482cd9681f05b1cfecc1edc6a20fc74ff29960b9e2';
 const RELEASE = CACHE + '-' + BUILD;
-const VERSION = 'name="scriptoti-version" content="0.44.0"';
+const VERSION = 'name="scriptoti-version" content="0.45.0"';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './icon-v021-192.png', './icon-v021-512.png', './icon-v021.svg', './icon-s2-32.png', './icon-s2-180.png', './icon-s2-192.png', './icon-s2-512.png', './icon-s2-mark.png', './logo-esteso-bianco.png', './logo-esteso-nero.png'];
 const allowed = new Set(ASSETS.map(path => new URL(path, self.location.href).href));
 const digest = async response => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await response.arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join('');
