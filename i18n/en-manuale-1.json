@@ -40,9 +40,9 @@
       "can I open more than one script",
       "open recent files"
     ],
-    "short": "File → New document creates a blank document; File → Open… ([[Mod+O]]) opens a .fountain file. Each project has its own tab below the menus; click its × to close it.",
+    "short": "The + after the last tab, or File → New document, creates an empty document; File → Open… ([[Mod+O]]) opens a .fountain file. Each project has its own tab below the menus; × closes it.",
     "body": [
-      "**File → New document** creates a blank document. **File → Open…** ([[Mod+O]]) opens a `.fountain` or `.txt` file from your computer.",
+      "**File → New document**, or the **+** right after the last tab, creates an empty document. **File → Open…** ([[Mod+O]]) opens a `.fountain` or `.txt` file from your computer.",
       "Each open document has a tab below the menu bar. Click a tab to switch projects. Each tab keeps its own text, cursor position, undo history, search, and comments.",
       "**File → Close project** ([[Alt+Shift+W]]) or the × on the tab closes the document. If you have unsaved changes, ScripToti asks you to choose Save, Don't Save, or Cancel.",
       "**File → Open recent…** shows your last 20 documents. “Open file” reads the original file again; “Open copy” opens the copy stored in your browser.",
@@ -60,8 +60,8 @@
     "short": "Click the file name at the top center, enter a new name, and press Enter (Esc cancels). You can also use File → Rename….",
     "body": [
       "As in Google Docs, click the **file name at the top center**, enter a new name, and press **Enter**. **Esc** leaves the name unchanged. You can also use **File → Rename…**.",
-      "If the document is linked to a file on your computer, that file is renamed in the same folder. Your document keeps saving under the new name. If your browser asks for permission to change the file, allow it.",
-      "For safety, ScripToti will not accept the name of another document you have opened in ScripToti. This prevents it from replacing another file. To make a copy with a different name, use **File → Save As…**."
+      "If the file is on your computer (or in a synced folder such as Google Drive), it is renamed **where it is**, as if you renamed it in the Finder: no copy is made, and the document keeps saving to the same file. Your browser may ask for permission to edit it: allow it. This needs Chrome or Edge; in other browsers, use **File → Save As…**.",
+      "A name already used by another open or recent document is refused, and the browser itself refuses a name that already belongs to another file in the folder: ScripToti never overwrites another file. In that case you see “A file or folder with this name already exists” and the name stays as it was."
     ]
   },
   "installare": {

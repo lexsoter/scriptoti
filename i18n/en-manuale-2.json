@@ -69,7 +69,8 @@
       "- **View → Dark theme** ([[Alt+Shift+D]]). The PDF always has a white background.",
       "- **View → Spellcheck** sets the browser's spellcheck language (Italian or English).",
       "- **View → Lingua / Language**: the language of the program, Italian or English. By default it follows your browser's language. It changes only menus, messages and the manual: your document stays as it is.",
-      "- At the bottom left, the **page** you are viewing and total pages appear (“Page 3 of 12,” or “Title page” on the title page). Click the indicator, enter a page number, and press [[Enter]] to go there. If the page does not exist, you see “Page not found.” Next are the document's **word and character counts**. Select some text to see “Selection,” with counts for that selection only."
+      "- At the bottom left, the **page** you are viewing and total pages appear (“Page 3 of 12,” or “Title page” on the title page). Click the indicator, enter a page number, and press [[Enter]] to go there. If the page does not exist, you see “Page not found.” Next are the document's **word and character counts**. Select some text to see “Selection,” with counts for that selection only.",
+      "- In a narrow window the **toolbar** adapts: first the group labels disappear, then the four alignment buttons fold into one, and finally the tools that do not fit move into the **More tools** menu (the three dots). Share always stays last on the right."
     ]
   },
   "revisioni": {

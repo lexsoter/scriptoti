@@ -259,8 +259,8 @@
     "short": "Click the file name at the top center, enter a new name, and press Enter (Esc cancels). You can also use File → Rename….",
     "body": [
       "As in Google Docs, click the **file name at the top center**, enter a new name, and press **Enter**. **Esc** leaves the name unchanged. You can also use **File → Rename…**.",
-      "If your browser can rename the file on your device and check its folder, the name changes there too. The document keeps saving to the same file. Allow the browser to edit the file if it asks.",
-      "ScripToti checks that the new name is available in the folder, including files you have never opened here. If a file or folder already uses that name, or the destination cannot be checked, it refuses to rename. Use **File → Save As…** to choose a destination with your browser."
+      "If the file is on your computer (or in a synced folder such as Google Drive), it is renamed **where it is**, as if you renamed it in the Finder: no copy is made, and the document keeps saving to the same file. Your browser may ask for permission to edit it: allow it. This needs Chrome or Edge; in other browsers, use **File → Save As…**.",
+      "A name already used by another open or recent document is refused, and the browser itself refuses a name that already belongs to another file in the folder: ScripToti never overwrites another file. In that case you see “A file or folder with this name already exists” and the name stays as it was."
     ]
   },
   "forzare": {
@@ -433,7 +433,8 @@
       "- **View → Dark theme** ([[Alt+Shift+D]]). The PDF always has a white background.",
       "- **View → Spellcheck** sets the browser's spellcheck language (Italian or English).",
       "- **View → Lingua / Language**: the language of the program, Italian or English. By default it follows your browser's language. It changes only menus, messages and the manual: your document stays as it is.",
-      "- At the bottom left, the **page** you are viewing and total pages appear (“Page 3 of 12,” or “Title page” on the title page). Click the indicator, enter a page number, and press [[Enter]] to go there. If the page does not exist, you see “Page not found.” Next are the document's **word and character counts**. Select some text to see “Selection,” with counts for that selection only."
+      "- At the bottom left, the **page** you are viewing and total pages appear (“Page 3 of 12,” or “Title page” on the title page). Click the indicator, enter a page number, and press [[Enter]] to go there. If the page does not exist, you see “Page not found.” Next are the document's **word and character counts**. Select some text to see “Selection,” with counts for that selection only.",
+      "- In a narrow window the **toolbar** adapts: first the group labels disappear, then the four alignment buttons fold into one, and finally the tools that do not fit move into the **More tools** menu (the three dots). Share always stays last on the right."
     ]
   }
 }

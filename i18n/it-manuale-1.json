@@ -40,9 +40,9 @@
       "posso aprire più copioni",
       "apri recenti"
     ],
-    "short": "File → Nuovo documento crea un documento vuoto; File → Apri… ([[Mod+O]]) apre un .fountain. Ogni progetto ha la sua scheda sotto i menu; la × la chiude.",
+    "short": "Il «+» dopo l’ultima scheda, o File → Nuovo documento, crea un documento vuoto; File → Apri… ([[Mod+O]]) apre un .fountain. Ogni progetto ha la sua scheda sotto i menu; la × la chiude.",
     "body": [
-      "**File → Nuovo documento** crea un documento vuoto. **File → Apri…** ([[Mod+O]]) apre un file `.fountain` o `.txt` dal computer.",
+      "**File → Nuovo documento**, o il **+** subito dopo l’ultima scheda, crea un documento vuoto. **File → Apri…** ([[Mod+O]]) apre un file `.fountain` o `.txt` dal computer.",
       "Ogni documento aperto ha una scheda sotto la barra dei menu: cliccala per passare da un progetto all’altro. Testo, cursore, annulla, ricerca e commenti restano separati per ogni scheda.",
       "**File → Chiudi progetto** ([[Alt+Shift+W]]) o la × sulla scheda chiude il documento. Se ci sono modifiche non salvate ScripToti chiede: Salva, Non salvare o Annulla.",
       "**File → Apri recenti…** mostra gli ultimi 20 documenti. «Apri file» rilegge il file originale; «Apri copia» riapre la copia conservata nel browser.",
@@ -60,8 +60,8 @@
     "short": "Clicca il nome del file in alto al centro, scrivi il nuovo nome e premi Invio (Esc annulla). Oppure File → Rinomina….",
     "body": [
       "Come in Google Docs: clicca il **nome del file in alto al centro**, scrivi il nuovo nome e premi **Invio**. **Esc** lascia il nome com’era. Lo stesso si fa da **File → Rinomina…**.",
-      "Se il documento è un file sul computer, viene rinominato anche lì, nella stessa cartella, e continua a salvarsi con il nuovo nome. Il browser può chiedere il permesso di modificare il file: consenti.",
-      "Per sicurezza ScripToti non accetta il nome di un altro documento che hai aperto con ScripToti: così nessun file viene mai sostituito. Per una copia con un altro nome usa **File → Salva con nome…**."
+      "Se il file è sul computer (o in una cartella sincronizzata come Google Drive), il nome cambia **lì dov’è**, come rinominarlo nel Finder: nessuna copia, e il documento continua a salvarsi sullo stesso file. Il browser può chiedere il permesso di modificarlo: consenti. Serve Chrome o Edge; negli altri browser usa **File → Salva con nome…**.",
+      "Un nome già usato da un altro documento aperto o recente viene rifiutato, e il browser rifiuta da solo un nome che appartiene già a un altro file della cartella: ScripToti non sovrascrive mai un altro file. In quel caso compare «Esiste già un file o una cartella con questo nome» e il nome resta quello di prima."
     ]
   },
   "installare": {

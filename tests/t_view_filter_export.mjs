@@ -90,7 +90,7 @@ try {
   await page.locator('.filtered-print').waitFor({ state: 'detached' });
 
   await menu.click();
-  await page.getByRole('button', { name: 'Esporta PDF', exact: true }).click();
+  await page.locator('#printBtn').click();
   await page.locator('#exportDialog button[type="submit"]').click();
   await page.emulateMedia({ media: 'print' });
   assert.equal(await page.locator('.app').isVisible(), true);

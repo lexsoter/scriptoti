@@ -1,6 +1,7 @@
 // Renaming as in Google Docs: click the name at the top or File → Rinomina….
 // A linked file is renamed on the device too, keeps saving under its new name,
-// and a name already used by another open screenplay is refused.
+// and a name already used by another open screenplay is refused. A real file
+// on the disk is renamed in place too.
 import { open } from './lib.mjs';
 const t = await open(); const page = t.page;
 const name = () => page.evaluate(() => ({ label: document.querySelector('#filename').textContent, session: window.DraftSafe.session.name }));
@@ -47,19 +48,27 @@ for (const target of ['unopened', 'empty', 'folder']) {
   const before = await files(); await rename(target); const after = await files();
   t.check('refuses unknown existing destination: ' + target, JSON.stringify(before) === JSON.stringify(after) && (await name()).session === 'Bozza finale.fountain', JSON.stringify(after));
 }
+// A real file on the disk: the browser's private folder cannot see it, so the
+// name check is left to Chrome, which refuses to move onto a file it was not given.
 await page.evaluate(() => {
   window.__resolve = FileSystemDirectoryHandle.prototype.resolve;
   window.__move = FileSystemFileHandle.prototype.move; window.__moves = 0;
   FileSystemDirectoryHandle.prototype.resolve = async () => null;
   FileSystemFileHandle.prototype.move = function (...args) { window.__moves++; return window.__move.apply(this, args); };
 });
-await rename('Cannot verify');
+await rename('Sul disco');
+f = await files(); n = await name();
+t.check('real file: renamed in place, no copy left', n.session === 'Sul disco.fountain' && 'Sul disco.fountain' in f && !('Bozza finale.fountain' in f) && await page.evaluate(() => window.__moves) === 1, JSON.stringify(Object.keys(f)) + ' ' + JSON.stringify(n));
+await page.evaluate(() => { FileSystemFileHandle.prototype.move = async () => { throw new DOMException('exists', 'NotAllowedError'); }; });
+await rename('Occupato');
 const refused = await page.evaluate(() => {
   FileSystemDirectoryHandle.prototype.resolve = window.__resolve;
   FileSystemFileHandle.prototype.move = window.__move;
-  return { moves: window.__moves, message: document.querySelector('#toast').textContent };
+  return { message: document.querySelector('#toast').textContent };
 });
-t.check('unknown parent: refuses before move and offers Save As', refused.moves === 0 && /Salva con nome/.test(refused.message) && (await name()).session === 'Bozza finale.fountain', JSON.stringify(refused));
+f = await files(); n = await name();
+t.check('real file: a name Chrome refuses keeps the old name and says it is taken', /Esiste già/.test(refused.message) && n.session === 'Sul disco.fountain' && 'Sul disco.fountain' in f, JSON.stringify(refused) + JSON.stringify(n));
+await rename('Bozza finale');
 await rename('nome/sbagliato');
 t.check('an invalid name is refused', (await name()).session === 'Bozza finale.fountain', JSON.stringify(await name()));
 await page.reload(); await page.waitForTimeout(2500);

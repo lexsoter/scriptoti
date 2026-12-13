@@ -69,7 +69,8 @@
       "- **Vista → Tema scuro** ([[Alt+Shift+D]]); il PDF è sempre bianco.",
       "- **Vista → Ortografia**: lingua del correttore del browser (italiano o inglese).",
       "- **Vista → Lingua / Language**: la lingua del programma, italiano o inglese. Di base segue la lingua del browser. Cambia solo menu, messaggi e manuale: il documento resta com’è.",
-      "- In basso a sinistra: la **pagina** che stai guardando sul totale («Pagina 3 di 12», «Title page» sulla pagina del titolo): cliccaci sopra, scrivi un numero di pagina e premi [[Invio]] per andarci; se la pagina non esiste compare «Pagina non trovata». Poi **parole e caratteri** del documento. Se selezioni del testo compare «Selezione» con parole e caratteri della sola parte selezionata."
+      "- In basso a sinistra: la **pagina** che stai guardando sul totale («Pagina 3 di 12», «Title page» sulla pagina del titolo): cliccaci sopra, scrivi un numero di pagina e premi [[Invio]] per andarci; se la pagina non esiste compare «Pagina non trovata». Poi **parole e caratteri** del documento. Se selezioni del testo compare «Selezione» con parole e caratteri della sola parte selezionata.",
+      "- Se la finestra è stretta, la **barra degli strumenti** si adatta: prima spariscono le scritte dei gruppi, poi i quattro allineamenti si raccolgono in un solo pulsante, infine gli strumenti che non ci stanno finiscono nel menu **Altri strumenti** (i tre puntini). Condividi resta sempre l’ultimo a destra."
     ]
   },
   "revisioni": {
