@@ -6,7 +6,7 @@ tests.push('t_share_invite', 't_file_tabs', 't_share_speed', 't_cue_extension', 
 tests.push('t_recovery_space', 't_view_filter_en', 't_view_filter_panel', 't_view_filter_export', 't_guillemets', 't_locked_pages', 't_toolbar_fit');
 tests.push('t_share_latency');
 tests.push('t_drive', 't_drive_share');
-tests.push('t_comments', 't_layout_046', 't_completion_tab', 't_bare_cue');
+tests.push('t_comments', 't_layout_046', 't_completion_tab', 't_bare_cue', 't_revision_mode');
 // The English texts inside index.html must match i18n/en-*.json.
 const i18n = spawnSync(process.execPath, ['../i18n/build.mjs', '--check'], { cwd: import.meta.dirname, stdio: 'inherit' });
 if (i18n.status !== 0) failed.push('traduzioni');

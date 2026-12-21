@@ -74,11 +74,11 @@
     ]
   },
   "revisioni": {
-    "title": "Registrare le revisioni",
+    "title": "Modalità revisione",
     "keys": "revisione revisioni registra modifiche bande grigie evidenzia evidenziatore segna gomma togli rimuovi cancella interruttore modalità manuale nuovo giro continua chiudi revisioni attori pagine segnate",
     "q": [
       "come segno le modifiche per gli attori",
-      "registra revisioni",
+      "modalità revisione",
       "nuovo giro di revisione",
       "come evidenzio una parte",
       "stampare solo le pagine modificate",
@@ -87,17 +87,18 @@
       "che cos è un giro di revisione",
       "come chiudo le revisioni"
     ],
-    "short": "L’interruttore «Registra revisioni» nella barra (o [[Alt+Shift+R]]) evidenzia con una banda grigia ogni riga modificata, anche nel PDF, e blocca pagine e scene. L’evidenziatore segna a mano, la gomma toglie. Riaccendendo l’interruttore scegli se continuare il giro o iniziarne uno nuovo.",
+    "short": "L’interruttore «Modalità revisione» nella barra (o [[Alt+Shift+R]]) segna con una banda grigia le righe diverse da com’erano all’inizio del giro, anche nel PDF, e blocca pagine e scene. Se una riga torna com’era, la banda sparisce. L’evidenziatore aggiunge una banda a mano; tenendo premuto [[Alt]] diventa gomma.",
     "body": [
-      "L’interruttore **Registra revisioni** nella barra degli strumenti (anche **Revisione → Registra revisioni**, [[Alt+Shift+R]]) entra in modalità revisione: ogni riga modificata da quel momento ha una banda grigia, sullo schermo e nel PDF, e pagine e scene restano bloccate. Serve per comunicare le modifiche agli attori.",
+      "L’interruttore **Modalità revisione** nella barra degli strumenti (anche **Revisione → Modalità revisione**, [[Alt+Shift+R]]) fa due cose insieme: segna in grigio le righe che cambi, sullo schermo e nel PDF, e blocca i numeri di pagina e di scena. Serve per comunicare le modifiche agli attori.",
+      "- **Segni automatici**: ScripToti confronta il testo con com’era all’inizio del giro di revisione. Se una riga torna identica (cancellando a mano, con [[Mod+Z]] o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **sole pagine segnate** stampa solo le pagine cambiate davvero.",
       "- **Mostra evidenziazioni** ([[Alt+Shift+V]]) le nasconde o mostra senza cancellarle (per esportare una copia pulita).",
-      "- **Evidenziatore** ([[Alt+Shift+H]]): segna come revisione il testo selezionato.",
-      "- **Gomma** ([[Alt+Shift+G]]): toglie la revisione dal testo selezionato, sia segnata a mano sia registrata. Senza selezione non fa niente.",
-      "- **Giri di revisione**: quando riaccendi l’interruttore e ci sono già evidenziazioni, ScripToti chiede se **continuare il giro** o **iniziarne uno nuovo**. Un giro corrisponde a una versione consegnata (in produzione di solito ha anche un colore di pagina: blu, rosa, giallo…). Con un nuovo giro le evidenziazioni di prima spariscono e si segnano solo le modifiche da quel momento; numeri di pagina e di scena restano bloccati.",
-      "- **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie tutte le evidenziazioni e libera pagine e scene, quando la fase di revisione è finita. [[Mod+Z]] rimette evidenziazioni e numerazione; per registrare di nuovo riaccendi l’interruttore.",
+      "- **Evidenziatore** ([[Alt+Shift+H]]): aggiunge una banda che ScripToti non ha messo. Le bande messe a mano restano anche se il testo torna uguale. Tenendo premuto [[Alt]] l’evidenziatore diventa gomma e l’icona cambia.",
+      "- **Gomma** ([[Alt+Shift+G]]): toglie una banda di troppo dal testo selezionato, sia messa a mano sia automatica. Senza selezione non fa niente. Evidenziatore e gomma funzionano anche a modalità revisione spenta.",
+      "- **Giri di revisione**: quando riaccendi l’interruttore e ci sono già evidenziazioni, ScripToti chiede se **continuare il giro** o **iniziarne uno nuovo**. Un giro corrisponde a una versione consegnata (in produzione di solito ha anche un colore di pagina: blu, rosa, giallo…). Con un nuovo giro le evidenziazioni di prima spariscono e il testo di quel momento diventa quello di partenza; numeri di pagina e di scena restano bloccati.",
+      "- **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie tutte le evidenziazioni e libera pagine e scene, quando la fase di revisione è finita. [[Mod+Z]] rimette evidenziazioni e numerazione; per un nuovo giro riaccendi «Modalità revisione».",
       "- **Revisione → Sblocca la numerazione** libera pagine e scene e lascia le evidenziazioni.",
       "- **File → Esporta PDF · sole pagine segnate** stampa solo le pagine con modifiche.",
-      "Registra revisioni blocca da solo pagine e scene (vedi la voce successiva). Nei documenti condivisi le revisioni non sono ancora disponibili."
+      "La modalità revisione blocca da sola pagine e scene (vedi la voce successiva). Nella barra la lente (Trova e sostituisci) e l’omino (Evidenzia battute per attore) hanno un posto loro, fuori dal riquadro della revisione. Nei documenti condivisi le revisioni non sono ancora disponibili."
     ]
   },
   "blocco": {
@@ -110,13 +111,14 @@
       "numerazione di produzione",
       "come sblocco le pagine"
     ],
-    "short": "Con Registra revisioni, numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5») e le scene nuove diventano 12A. In basso a sinistra compare «Numerazione bloccata»: premilo, oppure usa Revisione → Sblocca la numerazione, per tornare alla numerazione libera senza perdere le evidenziazioni.",
+    "short": "Con la modalità revisione, numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5»), le scene nuove diventano 12A e al posto di una scena tagliata compare «34 TAGLIATA». In basso a sinistra compare «Numerazione bloccata»: premilo, oppure usa Revisione → Sblocca la numerazione, per tornare alla numerazione libera senza perdere le evidenziazioni.",
     "body": [
-      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. L’interruttore **Registra revisioni** li fissa:",
+      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. L’interruttore **Modalità revisione** li fissa:",
       "- il testo che non entra più in una pagina va in pagine aggiuntive **1A, 1B…**, riempite prima di crearne altre;",
       "- se cancelli tutto il testo di una pagina, il suo numero si unisce alla pagina prima: togliendo il testo delle pagine 3, 4 e 5 resta la pagina **2-5**, e [[Backspace]] continua a risalire nel testo sopra;",
-      "- le scene nuove ricevono lettere (**12A**); quelle eliminate restano «omesse».",
-      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Il blocco resta anche quando spegni Registra revisioni: ScripToti chiede se tenerlo o sbloccare la numerazione. Per sbloccare in qualsiasi momento premi **Numerazione bloccata** oppure **Revisione → Sblocca la numerazione**: le evidenziazioni restano, pagine e scene si rinumerano dall’inizio. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie anche le evidenziazioni. [[Mod+Z]] annulla entrambi."
+      "- le scene nuove ricevono lettere: tra la 34 e la 35 viene la **34A**;",
+      "- al posto di una scena cancellata compare una riga col suo numero e **TAGLIATA** (per esempio «34 TAGLIATA»), sullo schermo e nel PDF, come nei copioni di produzione. La riga non entra nel testo Fountain e sparisce se sblocchi la numerazione.",
+      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Il blocco resta anche quando spegni la modalità revisione: ScripToti chiede se tenerlo o sbloccare la numerazione. Per sbloccare in qualsiasi momento premi **Numerazione bloccata** oppure **Revisione → Sblocca la numerazione**: le evidenziazioni restano, pagine e scene si rinumerano dall’inizio. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie anche le evidenziazioni. [[Mod+Z]] annulla entrambi."
     ]
   },
   "attori": {
@@ -127,9 +129,9 @@
       "copia per gli attori",
       "colorare i dialoghi di un personaggio"
     ],
-    "short": "Revisione → Evidenzia battute per attore… ([[Alt+Shift+A]]): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF.",
+    "short": "Revisione → Evidenzia battute per attore… ([[Alt+Shift+A]]): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF. Nella barra è l’icona dell’omino.",
     "body": [
-      "**Revisione → Evidenzia battute per attore…** ([[Alt+Shift+A]]) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore."
+      "**Revisione → Evidenzia battute per attore…** ([[Alt+Shift+A]]) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore. Nella barra degli strumenti lo stesso comando è l’icona dell’omino, nel gruppo della vista."
     ]
   },
   "commenti": {
@@ -159,7 +161,7 @@
     "short": "[[Mod+F]] cerca; [[Mod+Alt+F]] cerca e sostituisce. Puoi distinguere maiuscole/minuscole e cercare parole intere. Nei nomi dei personaggi la sostituzione resta in maiuscolo.",
     "body": [
       "- [[Mod+F]] apre **Cerca**; [[Invio]] e [[Shift+Invio]] passano al risultato successivo e precedente.",
-      "- [[Mod+Alt+F]] apre **Trova e sostituisci**, con «Sostituisci» e «Sostituisci tutto».",
+      "- [[Mod+Alt+F]] apre **Trova e sostituisci**, con «Sostituisci» e «Sostituisci tutto». Nella barra degli strumenti è l’icona della lente.",
       "- Opzioni: maiuscole/minuscole, parole intere.",
       "La sostituzione rispetta le maiuscole di ogni punto: se cambi «giraffa» in «elefante», «Giraffa» a inizio frase diventa «Elefante» e «GIRAFFA» diventa «ELEFANTE».",
       "Nei nomi dei personaggi, nelle scene e nelle transizioni il testo sostitutivo resta in maiuscolo. Per cambiare il nome di un personaggio in tutto il documento è meglio «Cambia nome personaggio»."
@@ -252,7 +254,7 @@
     "body": [
       "**File → Esporta PDF** ([[Mod+P]]) apre la finestra di stampa del browser: come destinazione scegli **Salva come PDF**. Margini, interlinea, title page, bande di revisione e colori attore escono come nell’editor.",
       "Il nome proposto contiene titolo, versione e data, per esempio «Il mio film - v2 - 25-10-26».",
-      "**File → Esporta PDF · sole pagine segnate** stampa solo le pagine con revisioni."
+      "**File → Esporta PDF · sole pagine segnate** stampa solo le pagine con revisioni: le righe tornate come all’inizio del giro non contano. Le righe «TAGLIATA» delle scene cancellate escono anche nel PDF."
     ]
   },
   "conflitto": {
@@ -296,7 +298,7 @@
       "Se apri lo stesso file del disco in due schede del browser, la seconda mostra «File già aperto in un’altra scheda». Le modifiche fatte lì restano nella copia del browser. Usa **Salva con nome…** per salvarle in un altro file.",
       "Mentre scrivete vedete i cursori e i nomi degli altri; i commenti mostrano chi li ha scritti; [[Mod+Z]] annulla solo le tue modifiche. Il tuo nome si cambia nello stesso dialogo con **Salva nome**.",
       "Il testo viaggia cifrato: senza il file o il link nessuno può leggerlo, nemmeno il server. Chi ha il file può modificare. **Scollega questo file** trasforma la tua copia in un file normale.",
-      "Registra revisioni e blocco delle pagine non sono ancora disponibili nei documenti condivisi."
+      "La modalità revisione e il blocco delle pagine non sono ancora disponibili nei documenti condivisi."
     ]
   },
   "led": {

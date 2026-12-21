@@ -199,5 +199,11 @@
   "Apri il commento": "Open the comment",
   "Larghezza della colonna dei commenti": "Comments column width",
   "Trascina per allargare o stringere la colonna dei commenti": "Drag to widen or narrow the comments column",
-  "Cancella commento": "Delete comment"
+  "Cancella commento": "Delete comment",
+  "Modalità revisione": "Revision mode",
+  "Segna in grigio le righe che cambi e blocca i numeri di pagina e di scena: le scene nuove diventano 12A, quelle tagliate restano come TAGLIATA.": "Marks the lines you change in grey and locks page and scene numbers: new scenes become 12A, cut scenes stay as OMITTED.",
+  "Ci sono già modifiche evidenziate. Continui lo stesso giro di revisione o ne inizi uno nuovo? Con un nuovo giro le evidenziazioni attuali spariscono e il testo di adesso diventa quello di partenza: si segnano solo le righe che cambierai rispetto a questo. Numeri di pagina e di scena restano bloccati.": "There are already highlighted changes. Continue the same revision pass or start a new one? A new pass clears the current highlights and makes the current text the starting point: only lines you change from it will be marked. Page and scene numbers stay locked.",
+  "Esci dalla modalità revisione. I numeri di pagina e di scena possono restare bloccati: le pagine svuotate si uniscono (2-5) e il testo in più va in pagine con lettera (6A). Se sblocchi, si rinumerano dall’inizio. Le evidenziazioni restano in ogni caso.": "You are leaving revision mode. Page and scene numbers can stay locked: emptied pages are combined (2-5) and extra text goes on lettered pages (6A). If you unlock them, everything is renumbered from the start. The highlights stay either way.",
+  "La modalità revisione e il blocco delle pagine non sono ancora disponibili nei documenti condivisi.": "Revision mode and locked pages are not yet available in shared documents.",
+  "Revisioni chiuse: evidenziazioni tolte, pagine e scene di nuovo libere. Annulla le rimette; per un nuovo giro riaccendi «Modalità revisione».": "Revisions closed: highlights removed, pages and scenes free again. Undo puts them back; for a new pass, turn Revision mode back on."
 }

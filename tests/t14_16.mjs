@@ -1,4 +1,4 @@
-// Points 14-16: highlighter and eraser, "Registra revisioni" switch, automatic
+// Points 14-16: highlighter and eraser, "Modalità revisione" switch, automatic
 // page and scene lock with the unlock only in the Revisione menu.
 import { open } from './lib.mjs';
 const t = await open();
@@ -10,7 +10,7 @@ await t.load('Title\n\nINT. CASA - GIORNO\n\nLuca entra e si siede al tavolo.\n\
 const bar = await page.evaluate(() => {
   const g = document.querySelector('.revision-tools');
   return { switch: !!g.querySelector('#revisionTrackingSwitch[role=switch]'), lock: !!g.querySelector('[data-command="productionLockBtn"]'), mark: !!g.querySelector('[data-command="manualRevisionBtn"]'), erase: !!g.querySelector('[data-command="eraseRevisionBtn"]'),
-    icons: [...g.querySelectorAll('[data-command="manualRevisionBtn"] svg, [data-command="eraseRevisionBtn"] svg')].map(s => s.innerHTML), menuLock: !!document.querySelector('.menu-bar #closeRevisionsBtn'), menuErase: document.querySelector('.menu-bar #eraseRevisionBtn')?.textContent };
+    icons: [...g.querySelectorAll('[data-command="manualRevisionBtn"] svg.mark-face, [data-command="eraseRevisionBtn"] svg')].map(s => s.innerHTML), menuLock: !!document.querySelector('.menu-bar #closeRevisionsBtn'), menuErase: document.querySelector('.menu-bar #eraseRevisionBtn')?.textContent };
 });
 t.check('14/15/16 toolbar: switch, highlighter, eraser, no lock icon; lock still in the menu', bar.switch && bar.mark && bar.erase && !bar.lock && bar.icons.length === 2 && bar.icons[0] !== bar.icons[1] && bar.menuLock && bar.menuErase, JSON.stringify(bar));
 
