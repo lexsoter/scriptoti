@@ -25,7 +25,9 @@ try {
   const from = source.indexOf('INT. LUOGO 5 '), to = source.indexOf('INT. LUOGO 25 ');
   await page.evaluate(([a, b]) => { DraftEditor.focus(); DraftEditor.selectAbsolute({ anchor: a, focus: b }); }, [from, to]);
   await page.keyboard.press('Backspace');
-  assert.deepEqual(await labels(), ['1-5', '6', '7']);
+  // Each cut scene leaves its «TAGLIATA» line (0.46): 20 lines need page 6A.
+  assert.deepEqual(await labels(), ['1-5', '6', '6A', '7']);
+  assert.equal(await page.evaluate(() => document.querySelectorAll('#scriptEditor .omitted-scene').length), 20);
   assert.equal(await blanks(), 0);
   assert.match(await page.locator('#currentPage').textContent(), / di 7$/);
 
