@@ -116,15 +116,15 @@
     "body": [
       "L’intestazione di scena dice dove e quando avviene la scena:",
       "> INT. CUCINA DI ANNA - NOTTE",
-      "- **INT.** interno, **EST.** (o **EXT.**) esterno, **INT./EST.** o **I/E** quando è entrambe le cose.",
+      "- **INT.** interno, **EST.** (o **EXT.**) esterno, **INT./EST.**, **INT/EST.**, **EST./INT.** o **I/E** quando è entrambe le cose.",
       "- Poi il **luogo**, dal generale al particolare: `EST. VILLA ROSSI - GIARDINO`.",
       "- Poi, dopo un trattino, il **momento**: GIORNO, NOTTE, ALBA, TRAMONTO, CONTINUO, PIÙ TARDI. I suggerimenti seguono la lingua del documento: GIORNO/NOTTE se le scene sono in italiano, DAY/NIGHT se sono in inglese.",
-      "Basta scrivere `int.` all’inizio della riga: ScripToti la riconosce e la mette in maiuscolo. Anche `MONTAGGIO` e `MONTAGE` sono intestazioni, perché segnano un cambio di situazione: quando premi [[Invio]] ScripToti aggiunge da solo il punto nascosto (`.MONTAGGIO`), così anche gli altri programmi Fountain la leggono come scena. Le inquadrature come `ANGLE ON` o `SU MARTA` invece non sono scene nuove: vedi **Inquadrature**. Per un’intestazione diversa (per esempio «SOGNO DI ANNA») metti un punto davanti: `.SOGNO DI ANNA`.",
+      "Basta scrivere `int.` all’inizio della riga: ScripToti la riconosce e la mette in maiuscolo. Anche `MONTAGGIO` e `MONTAGE` sono intestazioni, perché segnano un cambio di situazione: quando premi [[Invio]] ScripToti aggiunge da solo il punto nascosto (`.MONTAGGIO`), così anche gli altri programmi Fountain la leggono come scena. Le inquadrature come `ANGLE ON` o `SU MARTA` invece non sono scene nuove: vedi **Inquadrature**. Per un’intestazione diversa (per esempio «SOGNO DI ANNA») metti un punto davanti: `.SOGNO DI ANNA`. Se dopo il punto scrivi uno spazio (`. EST. CITTÀ`), ScripToti lo toglie da solo; nei file che arrivano da altri programmi la riga resta com’è, ma compare comunque come intestazione, anche nel PDF.",
       "## Quando serve una nuova scena",
       "Ogni volta che cambia il **luogo** o il **tempo** (il giorno dopo, più tardi, la sera stessa) serve una nuova intestazione. «Il giorno dopo» scritto dentro l’Azione è un errore frequente: il Controllo della sintassi lo segnala.",
       "## Numeri di scena",
-      "**Vista → Numeri di scena** ([[Alt+Shift+N]]) li mostra ai margini. Per fissare un numero a mano scrivilo tra `#` in fondo: `INT. CUCINA - NOTTE #12A#`.",
-      "Mentre scrivi, ScripToti suggerisce i luoghi già usati nel documento: [[Invio]] o un clic per accettare, [[Esc]] per ignorare."
+      "**Vista → Numeri di scena** ([[Alt+Shift+N]]) li mostra ai margini. Per fissare un numero a mano scrivilo tra `#` in fondo: `INT. CUCINA - NOTTE #12A#`. Lo spazio prima del primo `#` non è obbligatorio: anche `INT. AUTO - TRAMONTO#12#` ha il numero 12.",
+      "Mentre scrivi, ScripToti suggerisce i luoghi già usati nel documento: [[Tab]] o un clic per accettare, [[Esc]] per chiudere l’elenco."
     ]
   },
   "azione": {
@@ -206,7 +206,7 @@
     ],
     "short": "(V.O.) = la voce non appartiene al luogo della scena: narratore, pensieri, telefono, registrazioni. (O.S.) = il personaggio è nel luogo ma non si vede, per esempio dall’altra stanza. Si scrivono accanto al nome: «MARCO (V.O.)».",
     "body": [
-      "Le estensioni si scrivono **accanto al nome**, sulla stessa riga:",
+      "Le estensioni si scrivono **accanto al nome**, sulla stessa riga: Appena scrivi la parentesi, ScripToti suggerisce le estensioni: [[Tab]] accetta e chiude la parentesi.",
       "> MARCO (V.O.)\n> Quell’estate cambiò tutto.",
       "- **(V.O.)** voice over, voce fuori campo: la voce **non appartiene al luogo** della scena. Narratore, pensieri, ricordi, voce al telefono o alla radio, messaggi registrati.",
       "- **(O.S.)** off screen: il personaggio **è nel luogo** della scena ma non è inquadrato. Parla dall’altra stanza, da dietro una porta.",
@@ -235,7 +235,7 @@
       "- Scrivi la transizione su una riga da sola, anche in minuscolo, e premi [[Invio]]: ScripToti la mette in maiuscolo, aggiunge i due punti o il punto finale e la porta a destra. Nel file mette `>` davanti, il segno di Fountain per le transizioni, così anche gli altri programmi la leggono uguale.",
       "> cut to:\n> dissolvenza a:\n> fade out",
       "- Riconosce: CUT TO:, SMASH CUT TO:, MATCH CUT TO:, JUMP CUT TO:, DISSOLVE TO:, FADE TO:, FADE OUT., FADE TO BLACK., STACCO SU:, STACCO NETTO:, TAGLIO SU:, DISSOLVENZA A:, DISSOLVENZA INCROCIATA:, DISSOLVENZA IN NERO., DISSOLVENZA IN CHIUSURA., CHIUSURA IN NERO.",
-      "- Per una transizione diversa metti tu `>` davanti: `> SFUMA SU:`.",
+      "- Per una transizione diversa metti tu `>` davanti: `> SFUMA SU:`. Una riga che comincia con `>` subito sotto una battuta, senza riga vuota, chiude la battuta e diventa transizione.",
       "- Dopo la transizione ScripToti lascia una riga vuota: se segue subito altro testo, la transizione viene scambiata per il nome di un personaggio.",
       "- `FADE IN:` (o `DISSOLVENZA IN APERTURA:`) all’inizio del documento e `FINE FLASHBACK` (o `END FLASHBACK`, `TORNA AL PRESENTE`) non sono transizioni: restano a **sinistra**, come Azione. Anche queste, con [[Invio]], vanno in maiuscolo da sole.",
       "Usa le transizioni con parsimonia: tra una scena e l’altra lo stacco è implicito.",
@@ -277,7 +277,7 @@
     ],
     "short": "Centrato: > TESTO <. Versi: ~ davanti. Doppio dialogo: ^ dopo il secondo nome. Note invisibili: [[nota]]. Nuova pagina: === su una riga.",
     "body": [
-      "- **Testo centrato**: `> FINE <`. Per titoli e sottotitoli nel corpo del testo puoi anche usare Formato → Centra sull’Azione, con il grassetto.",
+      "- **Testo centrato**: `> FINE <`. Per titoli e sottotitoli nel corpo del testo puoi anche usare Formato → Centra sull’Azione, con il grassetto. Alcuni programmi vanno a capo dentro il centrato riempiendo la riga di spazi: ScripToti mostra tre o più spazi di fila come un a capo, senza cambiare il file.",
       "- **Versi, canzoni**: `~` all’inizio di ogni riga, in corsivo.",
       "- **Doppio dialogo** (due personaggi parlano insieme): scrivi le due battute una dopo l’altra e metti `^` dopo il secondo nome:",
       "> ANNA\n> Sì!\n>\n> MARCO ^\n> No!",

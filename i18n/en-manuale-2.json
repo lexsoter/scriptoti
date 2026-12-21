@@ -141,11 +141,11 @@
       "where can I see comments",
       "resolve a comment"
     ],
-    "short": "Select text and choose Comments → Add comment ([[Mod+Alt+M]]). Comments → Show ([[Alt+Shift+C]]) opens the panel, where you can reply or choose “Resolve.”",
+    "short": "Select text and choose Comments → Add comment ([[Mod+Alt+M]]). Comments → Show ([[Alt+Shift+C]]) opens the column: open a comment to edit it, reply, resolve it, or delete it.",
     "body": [
-      "Select text and choose **Comments → Add comment** ([[Mod+Alt+M]]). The commented text is underlined.",
-      "**Comments → Show comments** ([[Alt+Shift+C]]) opens the panel. You can reply, resolve a discussion, or reopen it. Click the quoted text to go to that point in the document.",
-      "Comments stay in the file and are not printed. In shared documents, everyone can see them with the author's name."
+      "Select text and choose **Comments → Add comment** ([[Mod+Alt+M]]). The commented text is underlined. A small icon appears at the top right of the commented text: click it to open the comment over the text, with the same actions as in the column, while the same comment is highlighted in the column.",
+      "**Comments → Show comments** ([[Alt+Shift+C]]) opens the comments column. Click a comment to open it: you can read it, **edit** it (Edit below the text), reply, **resolve** or reopen it, and **delete** it. ScripToti asks before deleting; right after, **Undo** at the bottom brings it back. At the top right of the open comment, **×** closes it and the arrow takes you to the commented text: the page scrolls there and the text is selected.",
+      "Comments stay in the file and are not printed. In shared documents, everyone can see them with the author's name. To widen or narrow the column, drag the edge between the page and the column: ScripToti remembers the width. On a phone, the column works as before."
     ]
   },
   "cerca": {
@@ -356,7 +356,7 @@
       "- a paragraph starting with “The next day,” “Later,” or “Meanwhile” inside a scene already in progress: it usually needs a new heading;",
       "- (MORE) typed manually; dual dialogue (^) with no preceding speech.",
       "These are not flagged because they are valid: manually typed (CONT’D), alternative extension spellings ((VO), the Italian (voce fuori campo), (F.C.), and so on, headings without a time of day or INT./EXT. (INT./EST. in Italian), consecutive headings, long parentheticals, and V.O. for a character present in the scene.",
-      "The affected text is underlined. The **Warnings** panel (Help → Syntax check: warnings…) explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document."
+      "The affected text is underlined. The **Warnings** panel (Help → Syntax check: warnings…) explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document. When you point at underlined text, the pointer changes: **right-click** it to open a small box with the explanation and the same buttons (Fix, Ignore, Explanation). Anywhere else, right-click opens the browser’s usual menu."
     ]
   }
 }

@@ -116,15 +116,15 @@
     "body": [
       "A scene heading tells you where and when the scene takes place:",
       "> INT. ANNA'S KITCHEN - NIGHT",
-      "- **INT.** means interior, **EXT.** means exterior, and **INT./EXT.** or **I/E** means both. ScripToti also recognizes the Italian forms **EST.** and INT./EST.",
+      "- **INT.** means interior, **EXT.** means exterior, and **INT./EXT.** or **I/E** means both. ScripToti also recognizes the Italian forms **EST.**, INT./EST., INT/EST. and EST./INT.",
       "- Next comes the **location**, from general to specific: `EXT. ROSSI VILLA - GARDEN`.",
       "- After a dash, add the **time**: DAY, NIGHT, DAWN, SUNSET, CONTINUOUS, LATER. Suggestions follow the document's language: GIORNO/NOTTE for Italian scene headings, DAY/NIGHT for English ones.",
-      "Just type `int.` at the start of a line: ScripToti recognizes it and makes it uppercase. Both the Italian `MONTAGGIO` and English `MONTAGE` are treated as scene headings because they mark a change of situation. When you press [[Enter]], ScripToti adds the hidden period automatically (`.MONTAGGIO` for the Italian form), so other Fountain programs also read it as a scene heading. Shots such as `ANGLE ON` or the Italian `SU MARTA` do not start new scenes: see **Shots**. For a different heading, such as “ANNA'S DREAM,” put a period in front: `.ANNA'S DREAM`.",
+      "Just type `int.` at the start of a line: ScripToti recognizes it and makes it uppercase. Both the Italian `MONTAGGIO` and English `MONTAGE` are treated as scene headings because they mark a change of situation. When you press [[Enter]], ScripToti adds the hidden period automatically (`.MONTAGGIO` for the Italian form), so other Fountain programs also read it as a scene heading. Shots such as `ANGLE ON` or the Italian `SU MARTA` do not start new scenes: see **Shots**. For a different heading, such as “ANNA'S DREAM,” put a period in front: `.ANNA'S DREAM`. If you type a space after the period (`. EXT. CITY`), ScripToti removes it; in files from other programs the line stays as it is but still appears as a scene heading, in the PDF too.",
       "## When to start a new scene",
       "Every change of **location** or **time** (the next day, later, that same evening) needs a new heading. Writing “The next day” inside Action instead is a common mistake. Syntax check flags it.",
       "## Scene numbers",
-      "**View → Scene numbers** ([[Alt+Shift+N]]) shows them in the margins. To set a number yourself, put it between `#` signs at the end: `INT. KITCHEN - NIGHT #12A#`.",
-      "As you type, ScripToti suggests locations already used in the document. Press [[Enter]] or click to accept a suggestion; press [[Esc]] to ignore it."
+      "**View → Scene numbers** ([[Alt+Shift+N]]) shows them in the margins. To set a number yourself, put it between `#` signs at the end: `INT. KITCHEN - NIGHT #12A#`. The space before the first `#` is optional: `INT. CAR - SUNSET#12#` also has number 12.",
+      "As you type, ScripToti suggests locations already used in the document. Press [[Tab]] or click to accept a suggestion; press [[Esc]] to close the list."
     ]
   },
   "azione": {
@@ -206,7 +206,7 @@
     ],
     "short": "(V.O.) means the voice comes from outside the scene's location: narration, thoughts, phone calls, or recordings. (O.S.) means the character is at the location but out of view, for example in the next room. Write the extension beside the name: “MARCO (V.O.)”.",
     "body": [
-      "Write extensions **beside the name**, on the same line:",
+      "Write extensions **beside the name**, on the same line: As soon as you type the parenthesis, ScripToti suggests extensions: [[Tab]] accepts and closes the parenthesis.",
       "> MARCO (V.O.)\n> That summer changed everything.",
       "- **(V.O.)** means voice-over: the voice **comes from outside the location** of the scene. Use it for narration, thoughts, memories, voices on the phone or radio, and recorded messages.",
       "- **(O.S.)** means off-screen: the character **is at the location** but not in the shot. They might be speaking from the next room or behind a door.",
@@ -235,7 +235,7 @@
       "- Write the transition on its own line, even in lowercase, and press [[Enter]]. ScripToti makes it uppercase, adds a colon or a final period, and aligns it right. It puts `>` at the start in the file, the Fountain marker for transitions, so other programs read it the same way.",
       "> cut to:\n> dissolve to:\n> fade out",
       "- Recognized English forms: CUT TO:, SMASH CUT TO:, MATCH CUT TO:, JUMP CUT TO:, DISSOLVE TO:, FADE TO:, FADE OUT., and FADE TO BLACK. ScripToti also recognizes these Italian forms: STACCO SU:, STACCO NETTO:, TAGLIO SU:, DISSOLVENZA A:, DISSOLVENZA INCROCIATA:, DISSOLVENZA IN NERO., DISSOLVENZA IN CHIUSURA., and CHIUSURA IN NERO.",
-      "- For a different transition, put `>` in front yourself: `> FADE TO WHITE:`.",
+      "- For a different transition, put `>` in front yourself: `> FADE TO WHITE:`. A line starting with `>` right below a line of dialogue, with no blank line, ends the speech and becomes a transition.",
       "- ScripToti leaves a blank line after the transition. If other text follows immediately, the transition is mistaken for a character cue.",
       "- `FADE IN:` (or the Italian `DISSOLVENZA IN APERTURA:`) at the start of the document and `FINE FLASHBACK` (Italian for `END FLASHBACK`, also recognized as `TORNA AL PRESENTE`) are not transitions. They stay on the **left**, as Action. Pressing [[Enter]] makes these uppercase automatically too.",
       "Use transitions sparingly: a cut between scenes is implied.",
@@ -277,7 +277,7 @@
     ],
     "short": "Centered text: > TEXT <. Lyrics: start with ~. Dual dialogue: ^ after the second name. Hidden notes: [[nota]]. New page: === on its own line.",
     "body": [
-      "- **Centered text**: `> THE END <`. For titles and subtitles within the document, you can also use Format → Center on Action, together with bold.",
+      "- **Centered text**: `> THE END <`. For titles and subtitles within the document, you can also use Format → Center on Action, together with bold. Some programs break a line inside centered text by filling it with spaces: ScripToti shows three or more spaces in a row as a line break, without changing the file.",
       "- **Lyrics, songs**: put `~` at the start of each line; the text appears in italics.",
       "- **Dual dialogue** (two characters speaking at the same time): write the speeches one after the other and put `^` after the second name:",
       "> ANNA\n> Yes!\n>\n> MARCO ^\n> No!",

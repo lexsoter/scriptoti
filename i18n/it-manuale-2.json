@@ -141,11 +141,11 @@
       "dove vedo i commenti",
       "risolvere un commento"
     ],
-    "short": "Seleziona il testo e usa Commenti → Aggiungi commento ([[Mod+Alt+M]]). Commenti → Visualizza ([[Alt+Shift+C]]) apre il pannello con risposte e «Risolvi».",
+    "short": "Seleziona il testo e usa Commenti → Aggiungi commento ([[Mod+Alt+M]]). Commenti → Visualizza ([[Alt+Shift+C]]) apre la colonna: apri un commento per modificarlo, rispondere, risolverlo o cancellarlo.",
     "body": [
-      "Seleziona il testo e scegli **Commenti → Aggiungi commento** ([[Mod+Alt+M]]). Il testo commentato viene sottolineato.",
-      "**Commenti → Visualizza commenti** ([[Alt+Shift+C]]) apre il pannello: puoi rispondere, risolvere o riaprire una discussione; cliccando la citazione vai al punto del documento.",
-      "I commenti restano nel file e non vengono stampati. Nei documenti condivisi compaiono a tutti con il nome di chi li ha scritti."
+      "Seleziona il testo e scegli **Commenti → Aggiungi commento** ([[Mod+Alt+M]]). Il testo commentato viene sottolineato. In alto a destra del testo commentato compare un’iconcina: cliccala e sopra il testo si apre il commento, con le stesse azioni della colonna, mentre nella colonna lo stesso commento viene evidenziato.",
+      "**Commenti → Visualizza commenti** ([[Alt+Shift+C]]) apre la colonna dei commenti. Clicca un commento per aprirlo: puoi leggerlo, **modificarlo** (Modifica sotto il testo), rispondere, **risolverlo** o riaprirlo e **cancellarlo**. Prima di cancellare ScripToti chiede conferma; subito dopo, **Annulla** in basso lo rimette. In alto a destra del commento aperto la **×** lo chiude e la freccia porta al testo commentato: la pagina scorre fin lì e il testo viene selezionato.",
+      "I commenti restano nel file e non vengono stampati. Nei documenti condivisi compaiono a tutti con il nome di chi li ha scritti. Per allargare o stringere la colonna trascina il bordo tra la pagina e la colonna: ScripToti ricorda la larghezza. Sul telefono la colonna resta come prima."
     ]
   },
   "cerca": {
@@ -356,7 +356,7 @@
       "- un paragrafo che inizia con «Il giorno dopo», «Più tardi», «Nel frattempo»… dentro una scena già avviata: di solito serve una nuova intestazione;",
       "- (MORE) scritto a mano; doppio dialogo (^) senza una battuta prima.",
       "Non vengono segnalati, perché sono corretti: (CONT’D) scritto a mano, le varie grafie delle estensioni ((VO), (voce fuori campo), (F.C.)…), intestazioni senza momento della giornata o senza INT./EST., intestazioni una dopo l’altra, parentetiche lunghe, V.O. di un personaggio presente in scena.",
-      "Le parti interessate vengono sottolineate. Il pannello **Avvisi** (Aiuto → Controllo della sintassi: avvisi…) spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento."
+      "Le parti interessate vengono sottolineate. Il pannello **Avvisi** (Aiuto → Controllo della sintassi: avvisi…) spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento. Passando il mouse su una parte sottolineata il puntatore cambia: con il **clic destro** si apre una finestrella con la spiegazione e gli stessi pulsanti (Correggi, Ignora, Spiegazione). Fuori dalle parti sottolineate il clic destro apre il solito menu del browser."
     ]
   }
 }

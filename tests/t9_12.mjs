@@ -55,7 +55,7 @@ const pick = async typed => {
   await t.load('Title\n\nINT. CASA - GIORNO\n\nLuca parla.\n\nEST. BAR - NOTTE\n\nFine.\n\n');
   await t.caret((await t.src()).length);
   await t.type(typed); await t.page.waitForTimeout(300);
-  await t.press('Enter');
+  await t.press('Tab'); // 0.46: Tab accepts, Enter keeps what was typed
   const s = await t.src(); return s.slice(s.lastIndexOf('Fine.') + 7);
 };
 let out = await pick('EST. BAR -');
