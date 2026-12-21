@@ -48,7 +48,7 @@ try {
 
   // Unlock: numbering is free again, the highlight stays.
   await page.locator('#numberingLockBtn').click();
-  await page.getByRole('button', { name: 'Sblocca la numerazione', exact: true }).last().click();
+  await page.getByRole('button', { name: 'Sblocca pagine e scene', exact: true }).last().click();
   await page.locator('#numberingLockBtn').waitFor({ state: 'hidden' });
   const free = await labels();
   assert.deepEqual(free, free.map((_, i) => String(i + 1)));

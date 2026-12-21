@@ -8659,7 +8659,8 @@ async function startUpgrade() {
   function useRevisionTool(tool, swap = false) {
     if (!documentState || !writable) return;
     const apply = (swap ? (tool === 'mark' ? 'erase' : 'mark') : tool) === 'mark' ? markRevision : eraseRevision;
-    if (revisionRange()) { apply(); const range = revisionRange(); if (range) restoreSelection({ anchor: range[1], focus: range[1] }); setRevisionTool(tool); return; }
+    // A selection made before stays selected, ready for a comment or a format.
+    if (revisionRange()) { apply(); setRevisionTool(tool); return; }
     setRevisionTool(revisionTool === tool ? null : tool);
   }
   stage.addEventListener('pointerup', event => {
