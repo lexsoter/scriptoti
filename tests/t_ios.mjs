@@ -73,7 +73,8 @@ for (const [width, height] of [[390, 844], [844, 390]]) {
       if (how === 'chip') await t.page.locator('#completionPopup button[role=option]').first().tap();
       await input(how === 'linebreak' ? 'insertLineBreak' : 'insertParagraph');
     }
-    await dialogue('Return with completion (' + how + ')');
+    // 0.46: Return keeps the name as typed; only a tap on the chip accepts it.
+    await dialogue('Return with completion (' + how + ')', how === 'chip' ? 'MARTA' : 'MA');
   }
   await load('Marta cammina.'); await input('insertLineBreak');
   const actionBreak = await t.src(); await input('insertText', 'Poi si ferma.');

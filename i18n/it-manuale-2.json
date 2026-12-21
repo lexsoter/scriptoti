@@ -74,49 +74,51 @@
     ]
   },
   "revisioni": {
-    "title": "Registrare le revisioni",
-    "keys": "revisione revisioni registra modifiche bande grigie evidenzia evidenziatore segna gomma togli rimuovi cancella interruttore modalità manuale nuovo giro continua chiudi revisioni attori pagine segnate",
+    "title": "Revisioni: lucchetto, evidenziatore e gomma",
+    "keys": "revisione revisioni modifiche bande grigie evidenzia evidenziatore segna gomma togli rimuovi cancella lucchetto blocca nuovo giro attori pagine segnate alt option strumento cursore",
     "q": [
       "come segno le modifiche per gli attori",
-      "registra revisioni",
+      "come blocco pagine e scene",
       "nuovo giro di revisione",
       "come evidenzio una parte",
       "stampare solo le pagine modificate",
       "come tolgo una revisione",
       "come cancello una banda grigia",
-      "che cos è un giro di revisione",
-      "come chiudo le revisioni"
+      "come tolgo tutte le evidenziazioni",
+      "come uso l evidenziatore"
     ],
-    "short": "L’interruttore «Registra revisioni» nella barra (o [[Alt+Shift+R]]) evidenzia con una banda grigia ogni riga modificata, anche nel PDF, e blocca pagine e scene. L’evidenziatore segna a mano, la gomma toglie. Riaccendendo l’interruttore scegli se continuare il giro o iniziarne uno nuovo.",
+    "short": "Il lucchetto nella barra ([[Alt+Shift+R]]) blocca pagine e scene e segna in grigio le righe che cambi; se una riga torna com’era, la banda sparisce. Evidenziatore e gomma sono strumenti: li scegli e poi trascini sul testo. Con [[Alt]] premuto l’uno diventa l’altro. L’icona con la X toglie tutte le evidenziazioni.",
     "body": [
-      "L’interruttore **Registra revisioni** nella barra degli strumenti (anche **Revisione → Registra revisioni**, [[Alt+Shift+R]]) entra in modalità revisione: ogni riga modificata da quel momento ha una banda grigia, sullo schermo e nel PDF, e pagine e scene restano bloccate. Serve per comunicare le modifiche agli attori.",
+      "Il **lucchetto** nella barra degli strumenti (anche **Revisione → Blocca pagine e scene**, [[Alt+Shift+R]]) fa due cose insieme: blocca i numeri di pagina e di scena (vedi la voce successiva) e segna in grigio, sullo schermo e nel PDF, le righe che cambi. Serve per comunicare le modifiche agli attori.",
+      "- **Segni automatici**: ScripToti confronta il testo con com’era quando hai chiuso il lucchetto. Se una riga torna identica (cancellando a mano, con [[Mod+Z]] o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **sole pagine segnate** stampa solo le pagine cambiate davvero.",
+      "- **Evidenziatore** ([[Alt+Shift+H]]): premilo, poi trascina sul testo da segnare; il cursore prende la forma dell’evidenziatore. Se avevi già selezionato del testo viene segnato subito. Le bande messe a mano restano anche se il testo torna uguale.",
+      "- **Gomma** ([[Alt+Shift+G]]): premila, poi trascina sulle bande da togliere, messe a mano o automatiche.",
+      "- Tenendo premuto [[Alt]] (Option sul Mac) l’evidenziatore diventa gomma e la gomma evidenziatore: cambiano il cursore e l’icona. Lo strumento resta attivo finché non lo ripremi, premi [[Esc]] o riprendi a scrivere. Evidenziatore e gomma funzionano anche col lucchetto aperto.",
       "- **Mostra evidenziazioni** ([[Alt+Shift+V]]) le nasconde o mostra senza cancellarle (per esportare una copia pulita).",
-      "- **Evidenziatore** ([[Alt+Shift+H]]): segna come revisione il testo selezionato.",
-      "- **Gomma** ([[Alt+Shift+G]]): toglie la revisione dal testo selezionato, sia segnata a mano sia registrata. Senza selezione non fa niente.",
-      "- **Giri di revisione**: quando riaccendi l’interruttore e ci sono già evidenziazioni, ScripToti chiede se **continuare il giro** o **iniziarne uno nuovo**. Un giro corrisponde a una versione consegnata (in produzione di solito ha anche un colore di pagina: blu, rosa, giallo…). Con un nuovo giro le evidenziazioni di prima spariscono e si segnano solo le modifiche da quel momento; numeri di pagina e di scena restano bloccati.",
-      "- **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie tutte le evidenziazioni e libera pagine e scene, quando la fase di revisione è finita. [[Mod+Z]] rimette evidenziazioni e numerazione; per registrare di nuovo riaccendi l’interruttore.",
-      "- **Revisione → Sblocca la numerazione** libera pagine e scene e lascia le evidenziazioni.",
+      "- **Togli tutte le evidenziazioni di revisione** (l’icona con la X nella barra, anche nel menu Revisione) cancella tutte le bande. Col lucchetto chiuso pagine e scene restano bloccate e inizia un nuovo giro: il testo di quel momento diventa quello di partenza. Col lucchetto aperto pagine e scene sono libere e si rinumerano. [[Mod+Z]] rimette tutto.",
       "- **File → Esporta PDF · sole pagine segnate** stampa solo le pagine con modifiche.",
-      "Registra revisioni blocca da solo pagine e scene (vedi la voce successiva). Nei documenti condivisi le revisioni non sono ancora disponibili."
+      "Nella barra la lente (Trova e sostituisci) e l’omino (Evidenzia battute per attore) hanno un posto loro, fuori dal riquadro della revisione. Nei documenti condivisi le revisioni non sono ancora disponibili."
     ]
   },
   "blocco": {
     "title": "Bloccare pagine e scene (1A, 2B…)",
-    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1a 1b sblocca lucchetto pagine unite 2-5",
+    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1a 1b sblocca lucchetto pagine unite 2-5 tagliata omessa",
     "q": [
       "come blocco i numeri di pagina",
       "perché le pagine si chiamano 1A 1B",
       "perché una pagina si chiama 2-5",
       "numerazione di produzione",
-      "come sblocco le pagine"
+      "come sblocco le pagine",
+      "perché compare tagliata"
     ],
-    "short": "Con Registra revisioni, numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5») e le scene nuove diventano 12A. In basso a sinistra compare «Numerazione bloccata»: premilo, oppure usa Revisione → Sblocca la numerazione, per tornare alla numerazione libera senza perdere le evidenziazioni.",
+    "short": "Col lucchetto chiuso numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5»), le scene nuove diventano 12A e al posto di una scena tagliata compare «34 TAGLIATA». In basso a sinistra compare «Numerazione bloccata»: premilo, oppure riapri il lucchetto, per tornare alla numerazione libera senza perdere le evidenziazioni.",
     "body": [
-      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. L’interruttore **Registra revisioni** li fissa:",
+      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. Il **lucchetto** nella barra li fissa:",
       "- il testo che non entra più in una pagina va in pagine aggiuntive **1A, 1B…**, riempite prima di crearne altre;",
       "- se cancelli tutto il testo di una pagina, il suo numero si unisce alla pagina prima: togliendo il testo delle pagine 3, 4 e 5 resta la pagina **2-5**, e [[Backspace]] continua a risalire nel testo sopra;",
-      "- le scene nuove ricevono lettere (**12A**); quelle eliminate restano «omesse».",
-      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Il blocco resta anche quando spegni Registra revisioni: ScripToti chiede se tenerlo o sbloccare la numerazione. Per sbloccare in qualsiasi momento premi **Numerazione bloccata** oppure **Revisione → Sblocca la numerazione**: le evidenziazioni restano, pagine e scene si rinumerano dall’inizio. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie anche le evidenziazioni. [[Mod+Z]] annulla entrambi."
+      "- le scene nuove ricevono lettere: tra la 34 e la 35 viene la **34A**;",
+      "- al posto di una scena cancellata compare una riga col suo numero e **TAGLIATA** (per esempio «34 TAGLIATA»), sullo schermo e nel PDF, come nei copioni di produzione. La riga non entra nel testo Fountain e sparisce se sblocchi la numerazione.",
+      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Per sbloccare premilo oppure riapri il lucchetto: ScripToti chiede conferma, le evidenziazioni restano, pagine e scene si rinumerano dall’inizio e le righe che cambi non si segnano più da sole. [[Mod+Z]] blocca di nuovo."
     ]
   },
   "attori": {
@@ -127,9 +129,9 @@
       "copia per gli attori",
       "colorare i dialoghi di un personaggio"
     ],
-    "short": "Revisione → Evidenzia battute per attore… ([[Alt+Shift+A]]): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF.",
+    "short": "Revisione → Evidenzia battute per attore… ([[Alt+Shift+A]]): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF. Nella barra è l’icona dell’omino.",
     "body": [
-      "**Revisione → Evidenzia battute per attore…** ([[Alt+Shift+A]]) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore."
+      "**Revisione → Evidenzia battute per attore…** ([[Alt+Shift+A]]) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore. Nella barra degli strumenti lo stesso comando è l’icona dell’omino, nel gruppo della vista."
     ]
   },
   "commenti": {
@@ -141,11 +143,11 @@
       "dove vedo i commenti",
       "risolvere un commento"
     ],
-    "short": "Seleziona il testo e usa Commenti → Aggiungi commento ([[Mod+Alt+M]]). Commenti → Visualizza ([[Alt+Shift+C]]) apre il pannello con risposte e «Risolvi».",
+    "short": "Seleziona il testo e usa Commenti → Aggiungi commento ([[Mod+Alt+M]]). Commenti → Visualizza ([[Alt+Shift+C]]) apre la colonna: apri un commento per modificarlo, rispondere, risolverlo o cancellarlo.",
     "body": [
-      "Seleziona il testo e scegli **Commenti → Aggiungi commento** ([[Mod+Alt+M]]). Il testo commentato viene sottolineato.",
-      "**Commenti → Visualizza commenti** ([[Alt+Shift+C]]) apre il pannello: puoi rispondere, risolvere o riaprire una discussione; cliccando la citazione vai al punto del documento.",
-      "I commenti restano nel file e non vengono stampati. Nei documenti condivisi compaiono a tutti con il nome di chi li ha scritti."
+      "Seleziona il testo e scegli **Commenti → Aggiungi commento** ([[Mod+Alt+M]]). Il testo commentato viene sottolineato. In alto a destra del testo commentato compare un’iconcina: cliccala e sopra il testo si apre il commento, con le stesse azioni della colonna, mentre nella colonna lo stesso commento viene evidenziato.",
+      "**Commenti → Visualizza commenti** ([[Alt+Shift+C]]) apre la colonna dei commenti. Clicca un commento per aprirlo: puoi leggerlo, **modificarlo** (Modifica sotto il testo), rispondere, **risolverlo** o riaprirlo e **cancellarlo**. Prima di cancellare ScripToti chiede conferma; subito dopo, **Annulla** in basso lo rimette. In alto a destra del commento aperto la **×** lo chiude e la freccia porta al testo commentato: la pagina scorre fin lì e il testo viene selezionato.",
+      "I commenti restano nel file e non vengono stampati. Nei documenti condivisi compaiono a tutti con il nome di chi li ha scritti. Per allargare o stringere la colonna trascina il bordo tra la pagina e la colonna: ScripToti ricorda la larghezza. Sul telefono la colonna resta come prima."
     ]
   },
   "cerca": {
@@ -159,7 +161,7 @@
     "short": "[[Mod+F]] cerca; [[Mod+Alt+F]] cerca e sostituisce. Puoi distinguere maiuscole/minuscole e cercare parole intere. Nei nomi dei personaggi la sostituzione resta in maiuscolo.",
     "body": [
       "- [[Mod+F]] apre **Cerca**; [[Invio]] e [[Shift+Invio]] passano al risultato successivo e precedente.",
-      "- [[Mod+Alt+F]] apre **Trova e sostituisci**, con «Sostituisci» e «Sostituisci tutto».",
+      "- [[Mod+Alt+F]] apre **Trova e sostituisci**, con «Sostituisci» e «Sostituisci tutto». Nella barra degli strumenti è l’icona della lente.",
       "- Opzioni: maiuscole/minuscole, parole intere.",
       "La sostituzione rispetta le maiuscole di ogni punto: se cambi «giraffa» in «elefante», «Giraffa» a inizio frase diventa «Elefante» e «GIRAFFA» diventa «ELEFANTE».",
       "Nei nomi dei personaggi, nelle scene e nelle transizioni il testo sostitutivo resta in maiuscolo. Per cambiare il nome di un personaggio in tutto il documento è meglio «Cambia nome personaggio»."
@@ -252,7 +254,7 @@
     "body": [
       "**File → Esporta PDF** ([[Mod+P]]) apre la finestra di stampa del browser: come destinazione scegli **Salva come PDF**. Margini, interlinea, title page, bande di revisione e colori attore escono come nell’editor.",
       "Il nome proposto contiene titolo, versione e data, per esempio «Il mio film - v2 - 25-10-26».",
-      "**File → Esporta PDF · sole pagine segnate** stampa solo le pagine con revisioni."
+      "**File → Esporta PDF · sole pagine segnate** stampa solo le pagine con revisioni: le righe tornate come all’inizio del giro non contano. Le righe «TAGLIATA» delle scene cancellate escono anche nel PDF."
     ]
   },
   "conflitto": {
@@ -296,7 +298,7 @@
       "Se apri lo stesso file del disco in due schede del browser, la seconda mostra «File già aperto in un’altra scheda». Le modifiche fatte lì restano nella copia del browser. Usa **Salva con nome…** per salvarle in un altro file.",
       "Mentre scrivete vedete i cursori e i nomi degli altri; i commenti mostrano chi li ha scritti; [[Mod+Z]] annulla solo le tue modifiche. Il tuo nome si cambia nello stesso dialogo con **Salva nome**.",
       "Il testo viaggia cifrato: senza il file o il link nessuno può leggerlo, nemmeno il server. Chi ha il file può modificare. **Scollega questo file** trasforma la tua copia in un file normale.",
-      "Registra revisioni e blocco delle pagine non sono ancora disponibili nei documenti condivisi."
+      "Il blocco di pagine e scene e le revisioni non sono ancora disponibili nei documenti condivisi."
     ]
   },
   "led": {
@@ -356,7 +358,7 @@
       "- un paragrafo che inizia con «Il giorno dopo», «Più tardi», «Nel frattempo»… dentro una scena già avviata: di solito serve una nuova intestazione;",
       "- (MORE) scritto a mano; doppio dialogo (^) senza una battuta prima.",
       "Non vengono segnalati, perché sono corretti: (CONT’D) scritto a mano, le varie grafie delle estensioni ((VO), (voce fuori campo), (F.C.)…), intestazioni senza momento della giornata o senza INT./EST., intestazioni una dopo l’altra, parentetiche lunghe, V.O. di un personaggio presente in scena.",
-      "Le parti interessate vengono sottolineate. Il pannello **Avvisi** (Aiuto → Controllo della sintassi: avvisi…) spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento."
+      "Le parti interessate vengono sottolineate. Il pannello **Avvisi** (Aiuto → Controllo della sintassi: avvisi…) spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento. Passando il mouse su una parte sottolineata il puntatore cambia: con il **clic destro** si apre una finestrella con la spiegazione e gli stessi pulsanti (Correggi, Ignora, Spiegazione). Fuori dalle parti sottolineate il clic destro apre il solito menu del browser."
     ]
   }
 }

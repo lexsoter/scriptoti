@@ -74,11 +74,11 @@
     ]
   },
   "revisioni": {
-    "title": "Tracking revisions",
+    "title": "Revisions: lock, highlighter and eraser",
     "keys": "revision revisions track changes gray bands highlight highlighter mark eraser remove clear switch mode manual new pass continue close revisions actors revised pages",
     "q": [
       "how do I mark changes for actors",
-      "track revisions",
+      "lock pages and scenes",
       "start a new revision pass",
       "how do I highlight a passage",
       "print only revised pages",
@@ -87,17 +87,17 @@
       "what is a revision pass",
       "how do I close revisions"
     ],
-    "short": "The “Track revisions” switch in the toolbar (or [[Alt+Shift+R]]) marks every changed line with a gray band, including in the PDF, and locks pages and scene numbers. Use the highlighter to mark text manually and the eraser to remove marks. When you turn tracking back on, choose whether to continue the pass or start a new one.",
+    "short": "The lock in the toolbar ([[Alt+Shift+R]]) locks pages and scenes and marks the lines you change in gray; if a line goes back to how it was, the band disappears. Highlighter and eraser are tools: choose one, then drag over the text. Hold [[Alt]] to switch from one to the other. The icon with the X removes all highlights.",
     "body": [
-      "The **Track revisions** switch in the toolbar (also **Revisions → Track revisions**, [[Alt+Shift+R]]) turns on revision tracking. Every line changed from that point gets a gray band on screen and in the PDF. Pages and scene numbers stay locked. Use this to show actors what has changed.",
+      "The **lock** in the toolbar (also **Revisions → Lock pages and scenes**, [[Alt+Shift+R]]) does two things at once: it locks page and scene numbers (see the next topic) and marks the lines you change in gray, on screen and in the PDF. Use this to show actors what has changed.",
+      "- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with [[Mod+Z]] or by retyping the same words), its band disappears by itself. This way **marked pages only** prints only the pages that really changed.",
+      "- **Highlighter** ([[Alt+Shift+H]]): press it, then drag over the text to mark; the pointer takes the shape of the highlighter. Text you had already selected is marked at once. Bands added by hand stay even if the text goes back to how it was.",
+      "- **Eraser** ([[Alt+Shift+G]]): press it, then drag over the bands to remove, added by hand or automatically.",
+      "- Hold [[Alt]] (Option on a Mac) and the highlighter becomes the eraser and the eraser the highlighter: the pointer and the icon change. The tool stays on until you press it again, press [[Esc]] or start typing. Highlighter and eraser also work with the lock open.",
       "- **Show highlights** ([[Alt+Shift+V]]) hides or shows the marks without deleting them, so you can export a clean copy.",
-      "- **Highlighter** ([[Alt+Shift+H]]) marks the selected text as a revision.",
-      "- **Eraser** ([[Alt+Shift+G]]) removes revision marks from the selected text, whether added manually or tracked automatically. With no selection, it does nothing.",
-      "- **Revision passes**: when you turn tracking back on and highlights already exist, ScripToti asks whether to **continue the pass** or **start a new one**. A pass corresponds to a delivered version. In production, it usually has a revision color too: blue, pink, yellow, and so on. Starting a new pass clears the old highlights and marks only changes made from that point. Page and scene numbers stay locked.",
-      "- **Revisions → Close revisions and unlock numbering** removes all highlights and unlocks pages and scene numbers when the revision stage is over. [[Mod+Z]] restores the highlights and numbering. To track changes again, turn the switch back on.",
-      "- **Revisions → Unlock numbering** unlocks pages and scenes and keeps the highlights.",
+      "- **Remove all revision highlights** (the icon with the X in the toolbar, also in the Revisions menu) deletes every band. With the lock closed, pages and scenes stay locked and a new pass begins: the text at that moment becomes the starting point. With the lock open, pages and scenes are free and are renumbered. [[Mod+Z]] puts everything back.",
       "- **File → Export PDF · marked pages only** prints only pages with changes.",
-      "Track revisions automatically locks pages and scene numbers (see the next topic). Revisions are not yet available in shared documents."
+      "In the toolbar, the magnifying glass (Find and replace) and the person icon (Highlight dialogue by actor) have their own places, outside the revision box. Revisions are not yet available in shared documents."
     ]
   },
   "blocco": {
@@ -110,13 +110,14 @@
       "production numbering",
       "how do I unlock pages"
     ],
-    "short": "With Track revisions, page and scene numbers stay fixed: extra text goes onto pages 1A, 1B…, emptied pages are combined with the page before (“2-5”) and new scenes get numbers such as 12A. “Numbering locked” appears at the bottom left: select it, or choose Revisions → Unlock numbering, to unlock numbering and keep your highlights.",
+    "short": "With the lock closed, page and scene numbers stay fixed: extra text goes onto pages 1A, 1B…, emptied pages are combined with the page before (“2-5”), new scenes get numbers such as 12A and a cut scene shows as “34 OMITTED”. “Numbering locked” appears at the bottom left: select it, or open the lock, to unlock numbering and keep your highlights.",
     "body": [
-      "In production, page and scene numbers must not change after edits. The **Track revisions** switch locks them:",
+      "In production, page and scene numbers must not change after edits. The **lock** in the toolbar fixes them:",
       "- text that no longer fits on a page goes onto added pages, **1A, 1B…**. These are filled before more are created;",
       "- if you delete all the text on a page, its number is combined with the page before: deleting the text on pages 3, 4 and 5 leaves page **2-5**, and [[Backspace]] still moves up into the text above;",
-      "- new scenes get letter suffixes (**12A**); deleted scenes remain marked “omitted.”",
-      "While numbering is locked, **Numbering locked** appears at the bottom left. Locking stays in place when you turn off Track revisions: ScripToti asks whether to keep it or unlock numbering. To unlock at any time, select **Numbering locked** or choose **Revisions → Unlock numbering**: highlights stay, and pages and scenes are renumbered from the start. **Revisions → Close revisions and unlock numbering** also removes the highlights. [[Mod+Z]] undoes either one."
+      "- new scenes get letter suffixes: between 34 and 35 comes **34A**;",
+      "- a deleted scene leaves a line with its number and **OMITTED** (for example “34 OMITTED”), on screen and in the PDF, as in production scripts. The line is not part of the Fountain text and disappears if you unlock numbering.",
+      "While numbering is locked, **Numbering locked** appears at the bottom left. To unlock, select it or open the lock: ScripToti asks for confirmation, the highlights stay, pages and scenes are renumbered from the start and changed lines are no longer marked automatically. [[Mod+Z]] locks again."
     ]
   },
   "attori": {
@@ -127,9 +128,9 @@
       "prepare actor copies",
       "highlight one character's dialogue"
     ],
-    "short": "Revisions → Highlight dialogue by actor… ([[Alt+Shift+A]]): choose characters and a color. Their dialogue is highlighted in the PDF too.",
+    "short": "Revisions → Highlight dialogue by actor… ([[Alt+Shift+A]]): choose characters and a color. Their dialogue is highlighted in the PDF too. In the toolbar it is the person icon.",
     "body": [
-      "**Revisions → Highlight dialogue by actor…** ([[Alt+Shift+A]]) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor."
+      "**Revisions → Highlight dialogue by actor…** ([[Alt+Shift+A]]) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor. In the toolbar the same command is the person icon, in the view group."
     ]
   },
   "commenti": {
@@ -141,11 +142,11 @@
       "where can I see comments",
       "resolve a comment"
     ],
-    "short": "Select text and choose Comments → Add comment ([[Mod+Alt+M]]). Comments → Show ([[Alt+Shift+C]]) opens the panel, where you can reply or choose “Resolve.”",
+    "short": "Select text and choose Comments → Add comment ([[Mod+Alt+M]]). Comments → Show ([[Alt+Shift+C]]) opens the column: open a comment to edit it, reply, resolve it, or delete it.",
     "body": [
-      "Select text and choose **Comments → Add comment** ([[Mod+Alt+M]]). The commented text is underlined.",
-      "**Comments → Show comments** ([[Alt+Shift+C]]) opens the panel. You can reply, resolve a discussion, or reopen it. Click the quoted text to go to that point in the document.",
-      "Comments stay in the file and are not printed. In shared documents, everyone can see them with the author's name."
+      "Select text and choose **Comments → Add comment** ([[Mod+Alt+M]]). The commented text is underlined. A small icon appears at the top right of the commented text: click it to open the comment over the text, with the same actions as in the column, while the same comment is highlighted in the column.",
+      "**Comments → Show comments** ([[Alt+Shift+C]]) opens the comments column. Click a comment to open it: you can read it, **edit** it (Edit below the text), reply, **resolve** or reopen it, and **delete** it. ScripToti asks before deleting; right after, **Undo** at the bottom brings it back. At the top right of the open comment, **×** closes it and the arrow takes you to the commented text: the page scrolls there and the text is selected.",
+      "Comments stay in the file and are not printed. In shared documents, everyone can see them with the author's name. To widen or narrow the column, drag the edge between the page and the column: ScripToti remembers the width. On a phone, the column works as before."
     ]
   },
   "cerca": {
@@ -159,7 +160,7 @@
     "short": "[[Mod+F]] finds text; [[Mod+Alt+F]] finds and replaces it. You can match case and search for whole words. Replacement text in character cues stays uppercase.",
     "body": [
       "- [[Mod+F]] opens **Find**. [[Enter]] and [[Shift+Enter]] move to the next and previous results.",
-      "- [[Mod+Alt+F]] opens **Find and replace**, with “Replace” and “Replace all.”",
+      "- [[Mod+Alt+F]] opens **Find and replace**, with “Replace” and “Replace all.” In the toolbar it is the magnifying glass.",
       "- Options: match case, whole words.",
       "Replacement follows the capitalization at each match. If you replace “giraffe” with “elephant,” “Giraffe” at the start of a sentence becomes “Elephant,” and “GIRAFFE” becomes “ELEPHANT.”",
       "In character cues, scene headings, and transitions, replacement text stays uppercase. To rename a character throughout the document, use “Change character name” instead."
@@ -252,7 +253,7 @@
     "body": [
       "**File → Export PDF** ([[Mod+P]]) opens your browser's print dialog. Choose **Save as PDF** as the destination. Margins, line spacing, the title page, revision bands, and actor highlights appear as they do in the editor.",
       "The suggested name includes the title, version, and date, for example “My Film - v2 - 25-10-26.”",
-      "**File → Export PDF · marked pages only** prints only pages with revisions."
+      "**File → Export PDF · marked pages only** prints only pages with revisions: lines back to how they were at the start of the pass do not count. The “OMITTED” lines of deleted scenes are printed in the PDF too."
     ]
   },
   "conflitto": {
@@ -296,7 +297,7 @@
       "If you open the same file from disk in two browser tabs, the second says “File already open in another tab”. Changes there are kept in the browser copy. Use **Save As…** to save them in a separate file.",
       "As you write, you see each other's cursors and names. Comments show who wrote them. [[Mod+Z]] undoes only your own changes. To change your name, use **Save name** in the same dialog.",
       "The text is encrypted in transit. Without the file or link, no one can read it, not even the server. Anyone with the file can edit. **Disconnect this file** turns your copy into an ordinary file.",
-      "Track revisions and locked pages are not yet available in shared documents."
+      "Locked pages and scenes and revisions are not yet available in shared documents."
     ]
   },
   "led": {
@@ -356,7 +357,7 @@
       "- a paragraph starting with “The next day,” “Later,” or “Meanwhile” inside a scene already in progress: it usually needs a new heading;",
       "- (MORE) typed manually; dual dialogue (^) with no preceding speech.",
       "These are not flagged because they are valid: manually typed (CONT’D), alternative extension spellings ((VO), the Italian (voce fuori campo), (F.C.), and so on, headings without a time of day or INT./EXT. (INT./EST. in Italian), consecutive headings, long parentheticals, and V.O. for a character present in the scene.",
-      "The affected text is underlined. The **Warnings** panel (Help → Syntax check: warnings…) explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document."
+      "The affected text is underlined. The **Warnings** panel (Help → Syntax check: warnings…) explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document. When you point at underlined text, the pointer changes: **right-click** it to open a small box with the explanation and the same buttons (Fix, Ignore, Explanation). Anywhere else, right-click opens the browser’s usual menu."
     ]
   }
 }
