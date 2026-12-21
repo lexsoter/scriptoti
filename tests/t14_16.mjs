@@ -1,5 +1,5 @@
-// Points 14-16: highlighter and eraser, "Modalità revisione" switch, automatic
-// page and scene lock with the unlock only in the Revisione menu.
+// Points 14-16: highlighter and eraser, the lock that locks pages and scenes
+// and marks changed lines, unlock with a confirmation.
 import { open } from './lib.mjs';
 const t = await open();
 const page = t.page;
@@ -9,16 +9,18 @@ await t.load('Title\n\nINT. CASA - GIORNO\n\nLuca entra e si siede al tavolo.\n\
 
 const bar = await page.evaluate(() => {
   const g = document.querySelector('.revision-tools');
-  return { switch: !!g.querySelector('#revisionTrackingSwitch[role=switch]'), lock: !!g.querySelector('[data-command="productionLockBtn"]'), mark: !!g.querySelector('[data-command="manualRevisionBtn"]'), erase: !!g.querySelector('[data-command="eraseRevisionBtn"]'),
-    icons: [...g.querySelectorAll('[data-command="manualRevisionBtn"] svg.mark-face, [data-command="eraseRevisionBtn"] svg')].map(s => s.innerHTML), menuLock: !!document.querySelector('.menu-bar #closeRevisionsBtn'), menuErase: document.querySelector('.menu-bar #eraseRevisionBtn')?.textContent };
+  return { switch: !!g.querySelector('[data-command="revisionTrackingBtn"].revision-lock[aria-pressed]') && !g.querySelector('.revision-switch, [role=switch]'), lock: !!g.querySelector('[data-command="productionLockBtn"]'), mark: !!g.querySelector('[data-command="manualRevisionBtn"]'), erase: !!g.querySelector('[data-command="eraseRevisionBtn"]'),
+    icons: [...g.querySelectorAll('[data-command="manualRevisionBtn"] svg.mark-face, [data-command="eraseRevisionBtn"] svg.erase-face')].map(s => s.innerHTML), menuLock: !!document.querySelector('.menu-bar #closeRevisionsBtn'), menuErase: document.querySelector('.menu-bar #eraseRevisionBtn')?.textContent };
 });
-t.check('14/15/16 toolbar: switch, highlighter, eraser, no lock icon; lock still in the menu', bar.switch && bar.mark && bar.erase && !bar.lock && bar.icons.length === 2 && bar.icons[0] !== bar.icons[1] && bar.menuLock && bar.menuErase, JSON.stringify(bar));
+t.check('14/15/16 toolbar: lock, highlighter, eraser, no old switch; clearing still in the menu', bar.switch && bar.mark && bar.erase && !bar.lock && bar.icons.length === 2 && bar.icons[0] !== bar.icons[1] && bar.menuLock && bar.menuErase, JSON.stringify(bar));
 
 // 15/16 the switch starts recording and locks pages and scenes
-await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').click()); await page.waitForTimeout(300);
+const lock = () => page.locator('.editor-toolbar [data-command="revisionTrackingBtn"]').click().then(() => page.waitForTimeout(300));
+const pressed = () => page.evaluate(() => document.querySelector('.editor-toolbar [data-command="revisionTrackingBtn"]').getAttribute('aria-pressed') === 'true');
+await lock();
 let d = await docState();
-const sw = await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').checked);
-t.check('15 switch on: recording on, pages and scenes locked', d.tracking && d.locked && sw, JSON.stringify(d) + ' switch ' + sw);
+const sw = await pressed();
+t.check('15 lock closed: changed lines marked, pages and scenes locked', d.tracking && d.locked && sw, JSON.stringify(d) + ' lock ' + sw);
 await t.caretAfter('come stai oggi'); await t.type(' davvero');
 d = await docState();
 t.check('15 typing while recording leaves a revision band', d.ranges.length > 0, JSON.stringify(d.ranges));
@@ -43,15 +45,13 @@ await t.caret(s2.indexOf('Fine della')); await tool('eraseRevisionBtn'); await p
 const toast = await page.evaluate(() => Array.from(document.querySelectorAll('.toast')).map(n => n.textContent).join(' '));
 t.check('14 eraser without a selection does nothing', JSON.stringify(await docState()) === before, toast);
 
-await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').click()); await page.waitForTimeout(300);
-await page.evaluate(() => [...document.querySelectorAll('dialog[open] button')].find(b => b.textContent === 'Tieni bloccata')?.click()); await page.waitForTimeout(300);
+await lock();
+await page.evaluate(() => [...document.querySelectorAll('dialog[open] button')].find(b => b.textContent === 'Sblocca pagine e scene')?.click()); await page.waitForTimeout(300);
 d = await docState();
-t.check('15 switch off stops recording', !d.tracking && !(await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').checked)), JSON.stringify(d));
-// switching on again over existing bands asks; continue keeps them
-await page.evaluate(() => document.querySelector('#revisionTrackingSwitch').click()); await page.waitForTimeout(300);
-await page.evaluate(() => [...document.querySelectorAll('dialog[open] button')].find(b => b.textContent === 'Continua il giro')?.click()); await page.waitForTimeout(300);
+t.check('15 opening the lock (confirmed) frees the numbering and stops marking; bands stay', !d.tracking && !d.locked && !(await pressed()) && d.manual.length > 0, JSON.stringify(d));
+await lock();
 d = await docState();
-t.check('16 switching on again locks again', d.tracking && d.locked, JSON.stringify(d));
+t.check('16 closing the lock again locks without questions', d.tracking && d.locked && await pressed() && !(await page.evaluate(() => document.querySelector('dialog[open]'))), JSON.stringify(d));
 
 t.report();
 await t.close();

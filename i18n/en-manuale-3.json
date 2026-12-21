@@ -94,7 +94,7 @@
       "## Format",
       "- [[Alt+Shift+L]] align left · [[Alt+Shift+E]] center · [[Alt+Shift+J]] justify · [[Alt+Shift+I]] indent",
       "## Revisions",
-      "- [[Alt+Shift+R]] revision mode · [[Alt+Shift+V]] show highlights · [[Alt+Shift+H]] highlighter (hold [[Alt]]: eraser) · [[Alt+Shift+G]] eraser · [[Alt+Shift+A]] actor copies",
+      "- [[Alt+Shift+R]] lock pages and scenes · [[Alt+Shift+V]] show highlights · [[Alt+Shift+H]] highlighter · [[Alt+Shift+G]] eraser (hold [[Alt]] to switch between them) · [[Esc]] closes the tool · [[Alt+Shift+A]] actor copies",
       "## Comments and view",
       "- [[Mod+Alt+M]] add comment · [[Alt+Shift+C]] comments · [[Alt+Shift+N]] scene numbers · [[Alt+Shift+D]] dark theme",
       "## Help",

@@ -74,51 +74,51 @@
     ]
   },
   "revisioni": {
-    "title": "Modalità revisione",
-    "keys": "revisione revisioni registra modifiche bande grigie evidenzia evidenziatore segna gomma togli rimuovi cancella interruttore modalità manuale nuovo giro continua chiudi revisioni attori pagine segnate",
+    "title": "Revisioni: lucchetto, evidenziatore e gomma",
+    "keys": "revisione revisioni modifiche bande grigie evidenzia evidenziatore segna gomma togli rimuovi cancella lucchetto blocca nuovo giro attori pagine segnate alt option strumento cursore",
     "q": [
       "come segno le modifiche per gli attori",
-      "modalità revisione",
+      "come blocco pagine e scene",
       "nuovo giro di revisione",
       "come evidenzio una parte",
       "stampare solo le pagine modificate",
       "come tolgo una revisione",
       "come cancello una banda grigia",
-      "che cos è un giro di revisione",
-      "come chiudo le revisioni"
+      "come tolgo tutte le evidenziazioni",
+      "come uso l evidenziatore"
     ],
-    "short": "L’interruttore «Modalità revisione» nella barra (o [[Alt+Shift+R]]) segna con una banda grigia le righe diverse da com’erano all’inizio del giro, anche nel PDF, e blocca pagine e scene. Se una riga torna com’era, la banda sparisce. L’evidenziatore aggiunge una banda a mano; tenendo premuto [[Alt]] diventa gomma.",
+    "short": "Il lucchetto nella barra ([[Alt+Shift+R]]) blocca pagine e scene e segna in grigio le righe che cambi; se una riga torna com’era, la banda sparisce. Evidenziatore e gomma sono strumenti: li scegli e poi trascini sul testo. Con [[Alt]] premuto l’uno diventa l’altro. L’icona con la X toglie tutte le evidenziazioni.",
     "body": [
-      "L’interruttore **Modalità revisione** nella barra degli strumenti (anche **Revisione → Modalità revisione**, [[Alt+Shift+R]]) fa due cose insieme: segna in grigio le righe che cambi, sullo schermo e nel PDF, e blocca i numeri di pagina e di scena. Serve per comunicare le modifiche agli attori.",
-      "- **Segni automatici**: ScripToti confronta il testo con com’era all’inizio del giro di revisione. Se una riga torna identica (cancellando a mano, con [[Mod+Z]] o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **sole pagine segnate** stampa solo le pagine cambiate davvero.",
+      "Il **lucchetto** nella barra degli strumenti (anche **Revisione → Blocca pagine e scene**, [[Alt+Shift+R]]) fa due cose insieme: blocca i numeri di pagina e di scena (vedi la voce successiva) e segna in grigio, sullo schermo e nel PDF, le righe che cambi. Serve per comunicare le modifiche agli attori.",
+      "- **Segni automatici**: ScripToti confronta il testo con com’era quando hai chiuso il lucchetto. Se una riga torna identica (cancellando a mano, con [[Mod+Z]] o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **sole pagine segnate** stampa solo le pagine cambiate davvero.",
+      "- **Evidenziatore** ([[Alt+Shift+H]]): premilo, poi trascina sul testo da segnare; il cursore prende la forma dell’evidenziatore. Se avevi già selezionato del testo viene segnato subito. Le bande messe a mano restano anche se il testo torna uguale.",
+      "- **Gomma** ([[Alt+Shift+G]]): premila, poi trascina sulle bande da togliere, messe a mano o automatiche.",
+      "- Tenendo premuto [[Alt]] (Option sul Mac) l’evidenziatore diventa gomma e la gomma evidenziatore: cambiano il cursore e l’icona. Lo strumento resta attivo finché non lo ripremi, premi [[Esc]] o riprendi a scrivere. Evidenziatore e gomma funzionano anche col lucchetto aperto.",
       "- **Mostra evidenziazioni** ([[Alt+Shift+V]]) le nasconde o mostra senza cancellarle (per esportare una copia pulita).",
-      "- **Evidenziatore** ([[Alt+Shift+H]]): aggiunge una banda che ScripToti non ha messo. Le bande messe a mano restano anche se il testo torna uguale. Tenendo premuto [[Alt]] l’evidenziatore diventa gomma e l’icona cambia.",
-      "- **Gomma** ([[Alt+Shift+G]]): toglie una banda di troppo dal testo selezionato, sia messa a mano sia automatica. Senza selezione non fa niente. Evidenziatore e gomma funzionano anche a modalità revisione spenta.",
-      "- **Giri di revisione**: quando riaccendi l’interruttore e ci sono già evidenziazioni, ScripToti chiede se **continuare il giro** o **iniziarne uno nuovo**. Un giro corrisponde a una versione consegnata (in produzione di solito ha anche un colore di pagina: blu, rosa, giallo…). Con un nuovo giro le evidenziazioni di prima spariscono e il testo di quel momento diventa quello di partenza; numeri di pagina e di scena restano bloccati.",
-      "- **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie tutte le evidenziazioni e libera pagine e scene, quando la fase di revisione è finita. [[Mod+Z]] rimette evidenziazioni e numerazione; per un nuovo giro riaccendi «Modalità revisione».",
-      "- **Revisione → Sblocca la numerazione** libera pagine e scene e lascia le evidenziazioni.",
+      "- **Togli tutte le evidenziazioni di revisione** (l’icona con la X nella barra, anche nel menu Revisione) cancella tutte le bande. Col lucchetto chiuso pagine e scene restano bloccate e inizia un nuovo giro: il testo di quel momento diventa quello di partenza. Col lucchetto aperto pagine e scene sono libere e si rinumerano. [[Mod+Z]] rimette tutto.",
       "- **File → Esporta PDF · sole pagine segnate** stampa solo le pagine con modifiche.",
-      "La modalità revisione blocca da sola pagine e scene (vedi la voce successiva). Nella barra la lente (Trova e sostituisci) e l’omino (Evidenzia battute per attore) hanno un posto loro, fuori dal riquadro della revisione. Nei documenti condivisi le revisioni non sono ancora disponibili."
+      "Nella barra la lente (Trova e sostituisci) e l’omino (Evidenzia battute per attore) hanno un posto loro, fuori dal riquadro della revisione. Nei documenti condivisi le revisioni non sono ancora disponibili."
     ]
   },
   "blocco": {
     "title": "Bloccare pagine e scene (1A, 2B…)",
-    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1a 1b sblocca lucchetto pagine unite 2-5",
+    "keys": "blocca pagine scene numerazione bloccata produzione pagine aggiuntive suffisso lettere 12a 1a 1b sblocca lucchetto pagine unite 2-5 tagliata omessa",
     "q": [
       "come blocco i numeri di pagina",
       "perché le pagine si chiamano 1A 1B",
       "perché una pagina si chiama 2-5",
       "numerazione di produzione",
-      "come sblocco le pagine"
+      "come sblocco le pagine",
+      "perché compare tagliata"
     ],
-    "short": "Con la modalità revisione, numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5»), le scene nuove diventano 12A e al posto di una scena tagliata compare «34 TAGLIATA». In basso a sinistra compare «Numerazione bloccata»: premilo, oppure usa Revisione → Sblocca la numerazione, per tornare alla numerazione libera senza perdere le evidenziazioni.",
+    "short": "Col lucchetto chiuso numeri di pagina e di scena restano fissi: il testo in più va in pagine 1A, 1B…, le pagine svuotate si uniscono a quella prima («2-5»), le scene nuove diventano 12A e al posto di una scena tagliata compare «34 TAGLIATA». In basso a sinistra compare «Numerazione bloccata»: premilo, oppure riapri il lucchetto, per tornare alla numerazione libera senza perdere le evidenziazioni.",
     "body": [
-      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. L’interruttore **Modalità revisione** li fissa:",
+      "In produzione i numeri di pagina e di scena non devono cambiare dopo le modifiche. Il **lucchetto** nella barra li fissa:",
       "- il testo che non entra più in una pagina va in pagine aggiuntive **1A, 1B…**, riempite prima di crearne altre;",
       "- se cancelli tutto il testo di una pagina, il suo numero si unisce alla pagina prima: togliendo il testo delle pagine 3, 4 e 5 resta la pagina **2-5**, e [[Backspace]] continua a risalire nel testo sopra;",
       "- le scene nuove ricevono lettere: tra la 34 e la 35 viene la **34A**;",
       "- al posto di una scena cancellata compare una riga col suo numero e **TAGLIATA** (per esempio «34 TAGLIATA»), sullo schermo e nel PDF, come nei copioni di produzione. La riga non entra nel testo Fountain e sparisce se sblocchi la numerazione.",
-      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Il blocco resta anche quando spegni la modalità revisione: ScripToti chiede se tenerlo o sbloccare la numerazione. Per sbloccare in qualsiasi momento premi **Numerazione bloccata** oppure **Revisione → Sblocca la numerazione**: le evidenziazioni restano, pagine e scene si rinumerano dall’inizio. **Revisione → Chiudi le revisioni e sblocca la numerazione** toglie anche le evidenziazioni. [[Mod+Z]] annulla entrambi."
+      "Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione bloccata**. Per sbloccare premilo oppure riapri il lucchetto: ScripToti chiede conferma, le evidenziazioni restano, pagine e scene si rinumerano dall’inizio e le righe che cambi non si segnano più da sole. [[Mod+Z]] blocca di nuovo."
     ]
   },
   "attori": {
@@ -298,7 +298,7 @@
       "Se apri lo stesso file del disco in due schede del browser, la seconda mostra «File già aperto in un’altra scheda». Le modifiche fatte lì restano nella copia del browser. Usa **Salva con nome…** per salvarle in un altro file.",
       "Mentre scrivete vedete i cursori e i nomi degli altri; i commenti mostrano chi li ha scritti; [[Mod+Z]] annulla solo le tue modifiche. Il tuo nome si cambia nello stesso dialogo con **Salva nome**.",
       "Il testo viaggia cifrato: senza il file o il link nessuno può leggerlo, nemmeno il server. Chi ha il file può modificare. **Scollega questo file** trasforma la tua copia in un file normale.",
-      "La modalità revisione e il blocco delle pagine non sono ancora disponibili nei documenti condivisi."
+      "Il blocco di pagine e scene e le revisioni non sono ancora disponibili nei documenti condivisi."
     ]
   },
   "led": {
