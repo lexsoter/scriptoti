@@ -225,5 +225,6 @@
   "Questa copia è diversa dal file. In File → Confronta versioni… scegli quale tenere: fino ad allora il file non cambia.": "This copy is different from the file. In File → Compare versions… choose which one to keep: until then the file does not change.",
   "Il blocco di pagine e scene non è ancora disponibile nei documenti condivisi.": "Locked pages and scenes are not yet available in shared documents.",
   "Prima di condividere apri il lucchetto (Revisione → Blocca pagine e scene): nei documenti condivisi il blocco di pagine e scene non è ancora disponibile.": "Before sharing, open the lock (Revisions → Lock pages and scenes): locked pages and scenes are not yet available in shared documents.",
-  "Passa il dito di lato sul testo. In su e in giù la pagina scorre.": "Move your finger sideways over the text. Up and down, the page scrolls."
+  "Passa il dito di lato sul testo. In su e in giù la pagina scorre.": "Move your finger sideways over the text. Up and down, the page scrolls.",
+  "Pagine e scene sono bloccate: per cambiare i margini apri prima il lucchetto (Revisione → Blocca pagine e scene).": "Pages and scenes are locked: to change the margins, open the lock first (Revisions → Lock pages and scenes)."
 }

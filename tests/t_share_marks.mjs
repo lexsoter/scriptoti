@@ -66,5 +66,14 @@ try {
   check('the lock stays unavailable, with a notice', await a.evaluate(() => !DraftEditor.state().document.locks && /non è ancora disponibile|non sono ancora disponibili/.test(document.querySelector('.toast, #toast')?.textContent || document.body.innerText)));
   await b.reload(); await b.waitForFunction(() => window.DraftSafe?.shared?.joined);
   check('after a reload everything is still there', await hasMarks(b, ['La porta si apre.', 'Un cane abbaia.']) && await messages(b, [['Di che razza è?', 'Un bassotto.']]) && await source(a) === await source(b));
+
+  // A document shared by 0.46: each one's bands were only on their computer.
+  const c = await person(browser, relay, 'Carla', errors), d = await person(browser, relay, 'Dario', errors);
+  const link2 = await share(relay, c, S); await synced(c, S); await d.goto(link2); await synced(d, S); await d.waitForTimeout(2500);
+  await d.evaluate(() => { const s = DraftEditor.state(), at = s.source.indexOf('Ciao a tutti.'), next = structuredClone(s.document); next.revisions.manual = [{ start: at, end: at + 13 }]; DraftSafe.comments.document = next; DraftSafe.session.edit(DraftSafe.comments.serialize()); DraftEditor.remote(s.source, null, null, next); });
+  await d.evaluate(() => DraftSafe.persistAll()); await d.reload(); await d.waitForFunction(() => window.DraftSafe?.shared?.joined); await d.waitForTimeout(800);
+  check('the old local band is still there', JSON.stringify(await marks(d)) === '["Ciao a tutti."]', JSON.stringify(await marks(d)));
+  await select(c, 'Un cane abbaia.'); await press(c, 'manualRevisionBtn'); await c.keyboard.press('Escape');
+  check('the first shared band does not wipe the local ones', await hasMarks(d, ['Ciao a tutti.', 'Un cane abbaia.']) && await hasMarks(c, ['Ciao a tutti.', 'Un cane abbaia.']), JSON.stringify([await marks(c), await marks(d)]));
 } catch (error) { check('no exception', false, error.stack || error); }
 finish(results, errors); await browser.close(); await relay.close();
