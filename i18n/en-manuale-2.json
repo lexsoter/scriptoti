@@ -48,7 +48,7 @@
       "**Format → Page setup…** lets you change all four margins (from 1 to 8 cm). The preview shows how many characters fit on an Action line and how many lines fit on a page.",
       "- **Screenplay standard**: more space on the left (3.53 cm) for binding, 60 characters per line, and 59 lines per page.",
       "- **Equal left and right margins**: the same space on both sides, with the same text width.",
-      "The editor and PDF use the same margins, saved in the file. You cannot change them while pages and scene numbers are locked for revisions. First choose Revisions → Close revisions and unlock numbering."
+      "The editor and PDF use the same margins, saved in the file. You cannot change them while pages and scene numbers are locked for revisions. First open the lock (Revisions → Lock pages and scenes)."
     ]
   },
   "vista": {
@@ -93,11 +93,11 @@
       "- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with [[Mod+Z]] or by retyping the same words), its band disappears by itself. This way **marked pages only** prints only the pages that really changed.",
       "- **Highlighter** ([[Alt+Shift+H]]): press it, then drag over the text to mark; the pointer takes the shape of the highlighter. Text you had already selected is marked at once. Bands added by hand stay even if the text goes back to how it was.",
       "- **Eraser** ([[Alt+Shift+G]]): press it, then drag over the bands to remove, added by hand or automatically.",
-      "- Hold [[Alt]] (Option on a Mac) and the highlighter becomes the eraser and the eraser the highlighter: the pointer and the icon change. The tool stays on until you press it again, press [[Esc]] or start typing. Highlighter and eraser also work with the lock open.",
+      "- Hold [[Alt]] (Option on a Mac) and the highlighter becomes the eraser and the eraser the highlighter: the pointer and the icon change. The tool stays on until you press it again, press [[Esc]] or start typing. Highlighter and eraser also work with the lock open. **On phones and tablets**, move your finger sideways over the text; up and down, the page scrolls. A small box at the bottom switches between highlighter and eraser and, with ×, closes the tool.",
       "- **Show highlights** ([[Alt+Shift+V]]) hides or shows the marks without deleting them, so you can export a clean copy.",
       "- **Remove all revision highlights** (the icon with the X in the toolbar, also in the Revisions menu) deletes every band. With the lock closed, pages and scenes stay locked and a new pass begins: the text at that moment becomes the starting point. With the lock open, pages and scenes are free and are renumbered. [[Mod+Z]] puts everything back.",
       "- **File → Export PDF · marked pages only** prints only pages with changes.",
-      "In the toolbar, the magnifying glass (Find and replace) and the person icon (Highlight dialogue by actor) have their own places, outside the revision box. Revisions are not yet available in shared documents."
+      "In the toolbar, the magnifying glass (Find and replace) and the person icon (Highlight dialogue by actor) have their own places, outside the revision box. In shared documents the highlighter and eraser work for everyone; the lock is not available yet."
     ]
   },
   "blocco": {
@@ -117,7 +117,7 @@
       "- if you delete all the text on a page, its number is combined with the page before: deleting the text on pages 3, 4 and 5 leaves page **2-5**, and [[Backspace]] still moves up into the text above;",
       "- new scenes get letter suffixes: between 34 and 35 comes **34A**;",
       "- a deleted scene leaves a line with its number and **OMITTED** (for example “34 OMITTED”), on screen and in the PDF, as in production scripts. The line is not part of the Fountain text and disappears if you unlock numbering.",
-      "While numbering is locked, **Numbering locked** appears at the bottom left. To unlock, select it or open the lock: ScripToti asks for confirmation, the highlights stay, pages and scenes are renumbered from the start and changed lines are no longer marked automatically. [[Mod+Z]] locks again."
+      "While numbering is locked, **Numbering locked** appears at the bottom left. To unlock, select it or open the lock: ScripToti asks for confirmation (tick **Do not show this message again** to skip it from then on, on this device), the highlights stay, pages and scenes are renumbered from the start and changed lines are no longer marked automatically. [[Mod+Z]] locks again."
     ]
   },
   "attori": {
@@ -294,10 +294,10 @@
       "- **Download the file for collaborators** and send it by email, WhatsApp, or a Drive folder. Each person saves it wherever they like and opens it in ScripToti. Their file updates as you work, even if they reopen it years later.",
       "- **Copy link** to open it quickly in a browser.",
       "The status bar and the **Shared document** dialog show who started sharing, for example “Shared · started by Anna”. The name appears for documents shared from 0.40 onward.",
-      "If you open the same file from disk in two browser tabs, the second says “File already open in another tab”. Changes there are kept in the browser copy. Use **Save As…** to save them in a separate file.",
+      "If you open the same file from disk in two browser tabs, the second says “File already open in another tab”. Changes there are kept in the browser copy. Use **Save As…** to save them in a separate file. When you close the first tab, the copy links to the file again by itself and the message goes away. If the copy and the file differ, ScripToti writes nothing: open **File → Compare versions…** and choose which one to keep.",
       "As you write, you see each other's cursors and names. Comments show who wrote them. [[Mod+Z]] undoes only your own changes. To change your name, use **Save name** in the same dialog.",
       "The text is encrypted in transit. Without the file or link, no one can read it, not even the server. Anyone with the file can edit. **Disconnect this file** turns your copy into an ordinary file.",
-      "Locked pages and scenes and revisions are not yet available in shared documents."
+      "Comments, replies, edited comments and highlights reach everyone, as long as everyone uses version 0.47 or later. Locked pages and scenes are not available in shared documents yet: open the lock before sharing."
     ]
   },
   "led": {

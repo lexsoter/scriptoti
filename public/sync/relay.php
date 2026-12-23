@@ -157,10 +157,20 @@ if ($action === 'pull' && $method === 'GET') {
 
   $deadline = hrtime(true) + $seconds * 1000000000;
   $initial = $version;
+  // Between two looks nothing is read or locked unless a file was replaced;
+  // a full look every second notices who went away.
+  $stamp = function () use ($dir) {
+    clearstatcache(); $marks = [];
+    foreach (['state.json', 'presence.json'] as $name) { $s = @stat($dir . '/' . $name); $marks[] = $s ? $s['ino'] . ':' . $s['mtime'] . ':' . $s['size'] : ''; }
+    return implode('|', $marks);
+  };
+  $known = ''; $looked = 0;
   try {
     while (hrtime(true) < $deadline && !connection_aborted()) {
       usleep(100000);
-      clearstatcache();
+      $now = $stamp();
+      if ($now === $known && hrtime(true) - $looked < 1000000000) continue;
+      $known = $now; $looked = hrtime(true);
       $result = pull_result($dir, $after);
       $version = presence_version($result['presence']);
       if ($result['head'] > $after || $version !== $initial) break;
