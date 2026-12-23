@@ -1,6 +1,7 @@
 ---
 name: scriptoti
 description: Script doctor per sceneggiature in italiano e in inglese. Usare per affilare azione e dialoghi già scritti, trasformare appunti grezzi in pagine di copione, controllare o correggere il formato Fountain, fare una coverage (PSC), analizzare struttura, personaggi e statistiche di un copione, o rispondere su ScripToti e sulla prassi della sceneggiatura. Ottimizza il testo dell'autore, non inventa storie al suo posto. Script doctor for screenplays in Italian and English - sharpen action and dialogue, turn rough notes into script pages, check Fountain format, coverage, structure and character statistics, ScripToti help. Use whenever a .fountain file, a scene, a line of dialogue or a screenplay question appears.
+license: GPL-3.0 (vedi LICENSE)
 ---
 
 # ScripToti, script doctor

@@ -33,3 +33,5 @@ Lo script di analisi segnala nomi e luoghi quasi uguali, scene senza momento, bl
 - Per Final Draft (`.fdx`) serve un altro programma, per esempio Highland, Better Fountain o `screenplain --format fdx copione.fountain copione.fdx`. Dopo l'importazione rivedi i tipi di riga.
 - Non dire che un'esportazione è riuscita senza avere aperto il file.
 - Concorsi: formato, pagine, anonimato e nome del file li decide il regolamento. Il copione da proporre va senza numeri di scena.
+
+L'elenco dei controlli parte anche dalle skill `fountain-syntax` e `format-export` di bybren-llc/story-systems-template (licenza MIT), riscritte per ScripToti.
