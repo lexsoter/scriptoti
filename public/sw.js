@@ -1,6 +1,6 @@
 const CACHE = 'scriptoti-0.46.0';
-const BUILD = '54ad76bfb3156eeb147b3774fee17665aa1a722bedfc91729a18c561debb0e9b';
-const SHELL = 'b7cdbb6bc2d51490950cfed5e3e16238eac2f73c8f0bf4aae91a489889cc51ea';
+const BUILD = 'c7ac2371446b7dc6a1de22bbafe3a943e3aaeed9e76ab856a58b6c24da3e11f4';
+const SHELL = '179ed1745663c5bf01d6969b0bd25d62532df5a040f4525859feff886d2cbb09';
 const RELEASE = CACHE + '-' + BUILD;
 const VERSION = 'name="scriptoti-version" content="0.46.0"';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './icon-v021-192.png', './icon-v021-512.png', './icon-v021.svg', './icon-s2-32.png', './icon-s2-180.png', './icon-s2-192.png', './icon-s2-512.png', './icon-s2-mark.png', './logo-esteso-bianco.png', './logo-esteso-nero.png'];

@@ -3181,6 +3181,9 @@ const DraftSearch = (() => {
     if (Object.values(context?.commentDrafts || {}).some(written)) return true;
     if (!written(raw)) return false;
     if (raw === contentRaw) return contentValue;
+    // Any written text settles it, without decoding the comments block.
+    const at = raw.lastIndexOf('\n\n/* SCRIPTTOTI-COMMENTS-V1\n');
+    if ((at >= 0 || !raw.includes('SCRIPTTOTI-COMMENTS')) && written(at < 0 ? raw : raw.slice(0, at))) { contentRaw = raw; contentValue = true; return true; }
     try {
       const parsed = unpack(normalize(raw));
       contentValue = written(parsed.source) || parsed.threads.some(thread => thread.messages.some(message => written(message.text)));
@@ -3532,12 +3535,13 @@ const DraftSearch = (() => {
   function digest(source) { let hash = 2166136261; for (let i = 0; i < source.length; i++) { hash ^= source.charCodeAt(i); hash = Math.imul(hash, 16777619); } return source.length + ':' + (hash >>> 0).toString(16); }
   function encode(value) {
     const bytes = new TextEncoder().encode(JSON.stringify(value));
-    let binary = ''; for (const byte of bytes) binary += String.fromCharCode(byte);
+    let binary = ''; for (let i = 0; i < bytes.length; i += 8192) binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
     return btoa(binary);
   }
   function decode(value) {
-    const binary = atob(value);
-    return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(binary, char => char.charCodeAt(0))));
+    const binary = atob(value), bytes = new Uint8Array(binary.length);
+    for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+    return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
   }
   function validate(threads, source, strict = true) {
     if (!Array.isArray(threads) || threads.length > 2000) throw new Error('Metadati dei commenti non validi. Il file non è stato modificato.');
@@ -6031,19 +6035,22 @@ async function startUpgrade() {
     };
     if (owner.emergencyError) recover(); else owner.recoverTimer = setTimeout(recover, 200);
   }
+  // The page is written only where something changed: each write, even of the
+  // same value, makes the browser recompute styles at every keystroke.
+  const put = (node, key, value) => { if (node[key] !== value) node[key] = value; };
   function refresh() {
     if (!window.document?.querySelector('.app')) return;
     const present = Boolean(active.session), busy = actionBusy || saving || creating || opening || switching;
     document.querySelector('.app').classList.toggle('has-no-project', !present);
-    $('#emptyWorkspace').hidden = present;
+    put($('#emptyWorkspace'), 'hidden', present);
     editor.writable(present && ready && !actionBusy && !switching && (!active.shared || active.shared.joined));
-    $('#shareBtn').disabled = !present || busy;
-    $('#filename').textContent = present ? active.session.name : 'Nessun progetto'; $('#filename').title = present ? active.session.name : '';
-    $('#saveBtn').textContent = 'Salva'; $('#printBtn').textContent = 'Esporta PDF';
-    for (const selector of ['#newBtn', '#openBtn', '#openDriveBtn']) $(selector).disabled = !ready || busy;
-    $('#recentBtn').disabled = !ready || busy;
-    for (const selector of ['#saveBtn', '#newDraftBtn', '#renameFileBtn', '#closeProjectBtn']) $(selector).disabled = !present || busy;
-    if (!present) { $('#printBtn').disabled = true; $('#printRevisedBtn').disabled = true; $('#currentPage').textContent = ''; }
+    put($('#shareBtn'), 'disabled', !present || busy);
+    put($('#filename'), 'textContent', present ? active.session.name : 'Nessun progetto'); put($('#filename'), 'title', present ? active.session.name : '');
+    put($('#saveBtn'), 'textContent', 'Salva'); put($('#printBtn'), 'textContent', 'Esporta PDF');
+    for (const selector of ['#newBtn', '#openBtn', '#openDriveBtn']) put($(selector), 'disabled', !ready || busy);
+    put($('#recentBtn'), 'disabled', !ready || busy);
+    for (const selector of ['#saveBtn', '#newDraftBtn', '#renameFileBtn', '#closeProjectBtn']) put($(selector), 'disabled', !present || busy);
+    if (!present) { put($('#printBtn'), 'disabled', true); put($('#printRevisedBtn'), 'disabled', true); put($('#currentPage'), 'textContent', ''); }
     let status;
     if (!present) status = '';
     else if (!ready) status = 'Apertura…';
@@ -6062,7 +6069,7 @@ async function startUpgrade() {
     else if (active.downloadedRaw === active.session.source) status = 'Download richiesto';
     else status = active.session.recoveryError && active.emergencyError ? 'Recupero non disponibile' : active.session.recoveredSource === active.session.source ? 'Copia nel browser salvata' : 'Salvataggio nel browser…';
     const light = present && shareLight(active), led = $('#shareLed');
-    led.hidden = !light; led.className = 'share-led' + (light ? ' ' + light : ''); if (light) { led.title = shareLabel(active) + (light === 'yellow' && active.shared.joined && active.shared.status !== 'connecting' ? ' · connessione instabile' : ''); led.setAttribute('aria-label', 'Condivisione: ' + led.title); }
+    put(led, 'hidden', !light); put(led, 'className', 'share-led' + (light ? ' ' + light : '')); if (light) { put(led, 'title', shareLabel(active) + (light === 'yellow' && active.shared.joined && active.shared.status !== 'connecting' ? ' · connessione instabile' : '')); led.setAttribute('aria-label', 'Condivisione: ' + led.title); }
     if (present && active.shared?.joined && !shareName() && !active.shared.asked && !dialog.open && allowSwitch()) { active.shared.asked = true; queueMicrotask(askName); }
     if (present && active.shared) status = shareLabel(active) + (status ? ' · ' + status.charAt(0).toLowerCase() + status.slice(1) : '');
     const shareStatus = dialog.open && dialog.querySelector('.share-status');
@@ -6070,14 +6077,14 @@ async function startUpgrade() {
     if (active.shared?.deferred && allowSwitch()) queueMicrotask(() => remoteChanged(active));
     editor.status(status);
     const detail = active.saveError || (active.permissionNeeded || active.needsReconnect ? { code: 'permission', message: 'Premi Salva o Ctrl/Cmd+S per riconnettere il file e, se richiesto dal browser, consenti l’accesso in scrittura.' } : null);
-    $('#saveStatus').title = detail ? detail.message + ' [' + detail.code + ']' : active.disk ? active.disk.name : 'Recupero automatico in questo browser';
+    put($('#saveStatus'), 'title', detail ? detail.message + ' [' + detail.code + ']' : active.disk ? active.disk.name : 'Recupero automatico in questo browser');
     $('#saveStatus').dataset.state = !present ? 'empty' : active.permissionNeeded ? 'permission' : active.saveError ? 'error' : 'ready';
     const recoveryIssue = present && recoveryProblems()[0];
-    $('#recoveryIssueBtn').hidden = !recoveryIssue;
-    $('#recoveryIssueBtn').title = 'Recupero nel browser: ' + (recoveryIssue?.message || 'Una copia di recupero non è disponibile.');
-    conflictButton.hidden = active.disk?.phase !== 'conflict';
-    $('#addCommentBtn').disabled = !present || !ready || actionBusy;
-    $('#commentsBtn').disabled = !present;
+    put($('#recoveryIssueBtn'), 'hidden', !recoveryIssue);
+    put($('#recoveryIssueBtn'), 'title', 'Recupero nel browser: ' + (recoveryIssue?.message || 'Una copia di recupero non è disponibile.'));
+    put(conflictButton, 'hidden', active.disk?.phase !== 'conflict');
+    put($('#addCommentBtn'), 'disabled', !present || !ready || actionBusy);
+    put($('#commentsBtn'), 'disabled', !present);
     renderTabs();
     editor.syncToolbar?.();
     scheduleInvite();
@@ -6213,7 +6220,8 @@ async function startUpgrade() {
     let undoShared = null;
     try {
       active.comments.update(source); active.comments.document = window.DraftDocument.validate(presentation, source);
-      Files.validateRaw(active.comments.serialize());
+      // Too large for a file: refuse it before the others receive it.
+      if (active.shared) Files.validateRaw(active.comments.serialize());
       if (active.shared) undoShared = shareLocal(active, oldSource, source, active.comments.document, oldDocument);
       const raw = active.comments.serialize(); Files.validateRaw(raw);
       if (!active.session.edit(raw)) throw new Error('Modifica non disponibile.');
@@ -8491,7 +8499,7 @@ async function startUpgrade() {
   const pageOf = (label, total = lastPageNumber()) => T('Pagina {page} di {total}').replace('{page}', label).replace('{total}', total);
   function pageStat(label, total) {
     const stat = $('#currentPage'); if (!stat || stat.querySelector('input')) return;
-    stat.textContent = label === 'Title page' ? label : pageOf(label, total);
+    const text = label === 'Title page' ? label : pageOf(label, total); if (stat.textContent !== text) stat.textContent = text;
   }
   function goToPage() {
     const stat = $('#currentPage');
@@ -8532,7 +8540,7 @@ async function startUpgrade() {
     if (rect.bottom > viewport.bottom - 65) stage.scrollTop += rect.bottom - viewport.bottom + 85;
     else if (rect.top < viewport.top + 15) stage.scrollTop += rect.top - viewport.top - 35;
   }
-  function status(text) { $('#saveStatus').textContent = text; }
+  function status(text) { const node = $('#saveStatus'); if (node.textContent !== text) node.textContent = text; }
   function recover() {
     if (window.DRAFT_ONLINE || window.DRAFT_SAFE) return;
     try {
@@ -8900,43 +8908,46 @@ async function startUpgrade() {
   function syncToolbar() {
     for (const node of document.querySelectorAll('[data-command]')) {
       const target = $('#' + node.dataset.command); if (!target) continue;
-      node.disabled = target.disabled;
+      if (node.disabled !== target.disabled) node.disabled = target.disabled;
       const pressed = target.type === 'checkbox' ? String(target.checked) : target.getAttribute('aria-pressed');
-      if (pressed !== null) { node.setAttribute('aria-pressed', pressed); node.classList.toggle('active', pressed === 'true'); }
+      if (pressed !== null && pressed !== node.getAttribute('aria-pressed')) { node.setAttribute('aria-pressed', pressed); node.classList.toggle('active', pressed === 'true'); }
     }
   }
+  // Same reason as `put` in the file module: equal values are not rewritten.
+  const attr = (node, name, value) => { if (node.getAttribute(name) !== value) node.setAttribute(name, value); };
+  const prop = (node, key, value) => { if (node[key] !== value) node[key] = value; };
   function updateDocumentButtons(selection = null) {
     if (!documentState) return;
     selection ||= readSelection() || remembered;
     const canFormat = !selection?.titleKey && writable;
     const start = selection ? Math.min(selection.anchor, selection.focus) : doc?.bodyStart || 0;
     const end = selection ? Math.max(selection.anchor, selection.focus) : start;
-    $('#titlePageBtn').disabled = !writable;
-    if ($('#titlePageToggle')) { $('#titlePageToggle').disabled = !writable; $('#titlePageToggle').setAttribute('aria-pressed', String(documentState.layout.titleVisible)); $('#titlePageToggle').textContent = documentState.layout.titleVisible ? 'Nascondi Title page' : 'Mostra Title page'; }
+    prop($('#titlePageBtn'), 'disabled', !writable);
+    if ($('#titlePageToggle')) { prop($('#titlePageToggle'), 'disabled', !writable); attr($('#titlePageToggle'), 'aria-pressed', String(documentState.layout.titleVisible)); prop($('#titlePageToggle'), 'textContent', documentState.layout.titleVisible ? 'Nascondi Title page' : 'Mostra Title page'); }
     const selected = selectedParagraphs(selection), actions = selected.filter(p => p.kind === 'action');
     if ($('#lineSpacing')) {
       const range = selection && !selection.titleKey && selection.anchor !== selection.focus;
       const values = new Set(range ? selected.map(p => Presentation.paragraph(documentState, p.lineStart).lineSpacing ?? documentState.layout.lineSpacing) : [documentState.layout.lineSpacing]);
       $('#lineSpacing').value = values.size > 1 ? 'mixed' : String([...values][0] ?? documentState.layout.lineSpacing);
-      $('#lineSpacing').disabled = !writable || Boolean(selection?.titleKey);
-      $('#lineSpacing').setAttribute('aria-label', range ? 'Interlinea dei paragrafi selezionati' : 'Interlinea del documento');
-      $('#lineSpacing').title = range ? 'Applica ai paragrafi selezionati. Auto ripristina l’interlinea del documento.' : 'Applica al documento. Seleziona del testo per impostarne l’interlinea separatamente.';
+      prop($('#lineSpacing'), 'disabled', !writable || Boolean(selection?.titleKey));
+      attr($('#lineSpacing'), 'aria-label', range ? 'Interlinea dei paragrafi selezionati' : 'Interlinea del documento');
+      prop($('#lineSpacing'), 'title', range ? 'Applica ai paragrafi selezionati. Auto ripristina l’interlinea del documento.' : 'Applica al documento. Seleziona del testo per impostarne l’interlinea separatamente.');
     }
     for (const [id, align] of [['alignLeftBtn', 'left'], ['alignCenterBtn', 'center'], ['alignRightBtn', 'right'], ['alignJustifyBtn', 'justify'], ['paragraphIndentBtn', null]]) {
       const node = $('#' + id); if (!node) continue;
-      node.disabled = !canFormat || Boolean(align && !actions.length);
+      prop(node, 'disabled', !canFormat || Boolean(align && !actions.length));
       const active = align ? actions.length > 0 && actions.every(p => p.align === align) : documentState.layout.indent;
-      node.setAttribute('aria-pressed', String(active)); node.classList.toggle('active', active);
+      attr(node, 'aria-pressed', String(active)); node.classList.toggle('active', active);
     }
     for (const [id, property] of [['revisionTrackingBtn', 'tracking'], ['revisionVisibleBtn', 'visible']]) {
-      const node = $('#' + id); if (node) { const active = property === 'tracking' ? documentState.revisions.tracking || Boolean(documentState.locks) : documentState.revisions[property]; node.setAttribute('aria-pressed', String(active)); node.classList.toggle('active', active); node.disabled = !writable; }
+      const node = $('#' + id); if (node) { const active = property === 'tracking' ? documentState.revisions.tracking || Boolean(documentState.locks) : documentState.revisions[property]; attr(node, 'aria-pressed', String(active)); node.classList.toggle('active', active); prop(node, 'disabled', !writable); }
     }
-    for (const id of ['manualRevisionBtn', 'eraseRevisionBtn', 'clearManualBtn', 'closeRevisionsBtn', 'actorHighlightBtn']) if ($('#' + id)) $('#' + id).disabled = !writable;
+    for (const id of ['manualRevisionBtn', 'eraseRevisionBtn', 'clearManualBtn', 'closeRevisionsBtn', 'actorHighlightBtn']) if ($('#' + id)) prop($('#' + id), 'disabled', !writable);
     if (!writable && revisionTool) setRevisionTool(null);
-    if ($('#numberingLockBtn')) $('#numberingLockBtn').hidden = !documentState.locks;
-    if ($('#actorHighlightBtn')) $('#actorHighlightBtn').setAttribute('aria-pressed', String(documentState.actors.visible && documentState.actors.selections.length > 0));
-    if ($('#replaceOneBtn')) $('#replaceOneBtn').disabled = !writable;
-    if ($('#replaceAllBtn')) $('#replaceAllBtn').disabled = !writable;
+    if ($('#numberingLockBtn')) prop($('#numberingLockBtn'), 'hidden', !documentState.locks);
+    if ($('#actorHighlightBtn')) attr($('#actorHighlightBtn'), 'aria-pressed', String(documentState.actors.visible && documentState.actors.selections.length > 0));
+    if ($('#replaceOneBtn')) prop($('#replaceOneBtn'), 'disabled', !writable);
+    if ($('#replaceAllBtn')) prop($('#replaceAllBtn'), 'disabled', !writable);
     syncToolbar();
   }
   function toggleStyle(flag) {
