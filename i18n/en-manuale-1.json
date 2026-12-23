@@ -121,7 +121,7 @@
       "- After a dash, add the **time**: DAY, NIGHT, DAWN, SUNSET, CONTINUOUS, LATER. Suggestions follow the document's language: GIORNO/NOTTE for Italian scene headings, DAY/NIGHT for English ones.",
       "Just type `int.` at the start of a line: ScripToti recognizes it and makes it uppercase. Both the Italian `MONTAGGIO` and English `MONTAGE` are treated as scene headings because they mark a change of situation. When you press [[Enter]], ScripToti adds the hidden period automatically (`.MONTAGGIO` for the Italian form), so other Fountain programs also read it as a scene heading. Shots such as `ANGLE ON` or the Italian `SU MARTA` do not start new scenes: see **Shots**. For a different heading, such as “ANNA'S DREAM,” put a period in front: `.ANNA'S DREAM`. If you type a space after the period (`. EXT. CITY`), ScripToti removes it; in files from other programs the line stays as it is but still appears as a scene heading, in the PDF too.",
       "## When to start a new scene",
-      "Every change of **location** or **time** (the next day, later, that same evening) needs a new heading. Writing “The next day” inside Action instead is a common mistake. Syntax check flags it.",
+      "Every change of **location** or **time** (the next day, later, that same evening) needs a new heading. Writing “The next day” inside Action instead is a common mistake. Syntax check flags it. A heading is never left as the last line on a page: if at least the start of what follows does not fit below it, they move to the next page together.",
       "## Scene numbers",
       "**View → Scene numbers** ([[Alt+Shift+N]]) shows them in the margins. To set a number yourself, put it between `#` signs at the end: `INT. KITCHEN - NIGHT #12A#`. The space before the first `#` is optional: `INT. CAR - SUNSET#12#` also has number 12.",
       "As you type, ScripToti suggests locations already used in the document. Press [[Tab]] or click to accept a suggestion; press [[Esc]] to close the list."
@@ -281,7 +281,7 @@
       "- **Lyrics, songs**: put `~` at the start of each line; the text appears in italics.",
       "- **Dual dialogue** (two characters speaking at the same time): write the speeches one after the other and put `^` after the second name:",
       "> ANNA\n> Yes!\n>\n> MARCO ^\n> No!",
-      "- **A note that does not print**: `[[da controllare]]`.",
+      "- **A note that does not print**: `[[da controllare]]`. It takes no space on the page, even alone on a line.",
       "- **Excluded text** (boneyard): anything between `/*` and `*/` stays in the file but does not appear on the page.",
       "- **Page break**: `===` on its own line.",
       "- Lines starting with `#` (sections) or `=` (synopses) help you organize the document and are not printed."

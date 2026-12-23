@@ -11,7 +11,7 @@ Files to translate:
   only. Some entries are pieces of a longer sentence (for example
   `Nome salvato: «`), so translate them so that they still fit together.
   Some are already English or are code words: leave those as they are.
-- `it-manuale-1.json`, `it-manuale-2.json`, `it-manuale-3.json`: the user
+- `it-manuale-1.json`, `it-manuale-2.json`, `it-manuale-3.json`, `it-manuale-4.json`: the user
   manual. Each key is a page id. Translate `title`, `short`, every item of
   `body`, and, in the first file, every value of `_sections`.
 

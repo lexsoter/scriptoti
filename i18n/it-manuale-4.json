@@ -1,0 +1,1186 @@
+{
+  "g-guida": {
+    "title": "Regola, abitudine, eccezione: come leggere questa guida",
+    "keys": "guida regola abitudine eccezione prassi licenza tecnica standard norma obbligatorio sbagliato affidabilità fonti",
+    "q": [
+      "quali regole sono obbligatorie",
+      "si può non rispettare il formato",
+      "chi decide le regole della sceneggiatura",
+      "licenze tecniche"
+    ],
+    "short": "Quasi nessuna regola del copione è una legge: poche servono a tutti per lavorare, molte sono abitudini di un Paese o di un’epoca. La guida dice ogni volta quale delle due.",
+    "body": [
+      "Le voci di questa parte usano tre parole precise:",
+      "- **Regola**: se la ignori, chi legge o chi produce lavora male. Per esempio: ogni cambio di luogo o di tempo ha la sua intestazione.",
+      "- **Abitudine**: si fa quasi sempre così, ma esistono alternative accettate. Per esempio: il grassetto nelle intestazioni.",
+      "- **Eccezione** o licenza: si può rompere l’abitudine quando il lettore capisce subito e il racconto ci guadagna.",
+      "Una licenza funziona se è **chiara**, **coerente** in tutto il copione e **rara**. Se devi spiegarla, non sta funzionando.",
+      "Chi invia un copione a un concorso o a un bando segue sempre il regolamento, anche quando contraddice questa guida. Regolamenti, tariffe e scadenze cambiano: dove servono trovi la data del controllo.",
+      "Le percentuali vengono dall’analisi di circa mille copioni di lungometraggi e serie, quasi tutti in inglese: descrivono un uso, non un obbligo."
+    ]
+  },
+  "g-telefonata": {
+    "title": "Telefonate e INTERCUT",
+    "keys": "telefonata telefono chiamata cellulare intercut alternanza alternato montaggio alternato videochiamata due luoghi conversazione al telefono",
+    "q": [
+      "come scrivo una telefonata",
+      "come si usa intercut",
+      "telefonata tra due personaggi in due luoghi diversi",
+      "come scrivo una videochiamata",
+      "cosa vuol dire intercut"
+    ],
+    "short": "Se vediamo un solo lato, chi è all’altro capo è (V.O.). Se vediamo tutti e due i luoghi, presentali con la loro intestazione e poi scrivi INTERCUT: da lì il dialogo scorre senza ripetere le intestazioni.",
+    "body": [
+      "Prima decidi **che cosa vede il pubblico**. I casi sono tre.",
+      "- **Un solo lato, e non sentiamo l’altro**: scrivi solo le battute di chi è in scena, con le pause nell’Azione.",
+      "- **Un solo lato, ma sentiamo l’altro**: chi è all’altro capo è **(V.O.)**, perché non si trova nel luogo della scena.",
+      "> INT. CUCINA DI NORA - NOTTE\n>\n> Nora risponde al terzo squillo.\n>\n> DARIO (V.O.)\n> Sei sola?",
+      "- **Tutti e due i lati**: apri il primo luogo, apri il secondo, poi dichiara l’alternanza.",
+      "> EST. CABINA SUL MOLO - NOTTE\n>\n> Dario copre la cornetta con la mano.\n>\n> INTERCUT - CUCINA DI NORA / CABINA SUL MOLO\n>\n> NORA\n> Dove sei?\n>\n> DARIO\n> Dove mi hai lasciato.",
+      "**Regola**: i due luoghi devono avere già la loro intestazione, perché vanno girati tutti e due. **Abitudine**: con INTERCUT le estensioni (V.O.) spariscono. Per uscirne basta la nuova intestazione, oppure `FINE INTERCUT`.",
+      "**Eccezione**: se l’alternanza ha un ritmo preciso (un volto solo su una certa battuta), torna alle intestazioni complete per quel punto. La videochiamata segue la stessa logica: se il volto appare nello schermo, scrivilo nell’Azione e usa «(sullo schermo)» accanto al nome."
+    ]
+  },
+  "g-messaggi": {
+    "title": "Messaggi, chat ed email",
+    "keys": "messaggio messaggi sms chat whatsapp email mail testo cellulare schermo notifica social telefono schermata",
+    "q": [
+      "come scrivo un messaggio di testo",
+      "come scrivo una chat",
+      "come scrivo una email sullo schermo",
+      "come scrivo un sms",
+      "messaggi sul cellulare"
+    ],
+    "short": "Non esiste uno standard unico. Per un messaggio isolato basta l’Azione, con il testo tra virgolette. Per uno scambio lungo si impagina come un dialogo. Scegli un modo e tienilo fino alla fine.",
+    "body": [
+      "**Un messaggio solo** sta nell’Azione, tra virgolette:",
+      "> Il telefono di Ida vibra. Un messaggio di Teo: «Non salire.»",
+      "**Uno scambio** si legge meglio come dialogo, con l’indicazione accanto al nome:",
+      "> TEO (MESSAGGIO)\n> Non salire.\n>\n> IDA (MESSAGGIO)\n> Sono già davanti alla porta.",
+      "**Regola**: di’ una volta **come lo vede il pubblico**: sullo schermo del telefono (un inserto da girare) o in sovrimpressione accanto al personaggio (una grafica). Cambia il lavoro sul set e in postproduzione.",
+      "**Abitudine**: taglia tutto quello che non serve, come data, ora e saluti. Il pubblico deve leggere in pochi secondi: due righe brevi sono già molte.",
+      "**Eccezione**: se il personaggio legge ad alta voce, è un dialogo normale. Se sentiamo la voce di chi ha scritto, è (V.O.)."
+    ]
+  },
+  "g-scritte": {
+    "title": "Scritte sullo schermo: SUPER, cartelli, inserti",
+    "keys": "sovrimpressione super scritta cartello didascalia titolo chyron insert inserto lettera giornale insegna data luogo sullo schermo",
+    "q": [
+      "come metto una scritta in sovrimpressione",
+      "come scrivo super",
+      "come scrivo un cartello",
+      "come mostro una lettera o un giornale",
+      "come indico data e luogo sullo schermo",
+      "cosa vuol dire chyron"
+    ],
+    "short": "Una scritta aggiunta sopra l’immagine si introduce con SUPER: (o IN SOVRIMPRESSIONE:). Un cartello è testo su fondo unito. Un inserto è un oggetto vero, da inquadrare da vicino.",
+    "body": [
+      "- **SUPER:** o **IN SOVRIMPRESSIONE:** il testo sta sopra l’immagine. Aggiunto in postproduzione.",
+      "> Un porto coperto di neve.\n>\n> IN SOVRIMPRESSIONE: «Trieste, gennaio 1954»",
+      "- **CARTELLO:** (`CARD:` o `TITLE CARD:`) testo su nero o su fondo unito, senza immagine sotto.",
+      "- **INSERTO** (`INSERT`): una lettera, un giornale, un’insegna. Esiste davanti alla macchina da presa, quindi qualcuno deve costruirlo.",
+      "> INSERTO - LA LETTERA\n>\n> «Torna prima che geli.»\n>\n> Marta la piega in quattro.",
+      "**Regola**: riporta il testo **esatto**, tra virgolette. Chi prepara la grafica o l’oggetto lo copia da lì.",
+      "**Abitudine**: la data e il luogo si scrivono in sovrimpressione solo se il pubblico non può ricavarli in altro modo. L’intestazione della scena non si vede sullo schermo: se scrivi `GIORNO (1954)`, il pubblico non lo sa finché non glielo mostri.",
+      "In televisione si trova anche **CHYRON**, dal nome di una macchina per titoli: vale come SUPER."
+    ]
+  },
+  "g-sottotitoli": {
+    "title": "Lingue straniere e sottotitoli",
+    "keys": "lingua straniera sottotitoli sottotitolato dialetto inglese francese tradotto traduzione accento bilingue lingua dei segni",
+    "q": [
+      "come scrivo un dialogo in lingua straniera",
+      "come indico i sottotitoli",
+      "come scrivo un personaggio che parla dialetto",
+      "come scrivo la lingua dei segni"
+    ],
+    "short": "Scrivi la battuta nella lingua del copione e segnala fuori dal testo che si parla un’altra lingua: «(in tedesco; sottotitoli)». La battuta in lingua originale si mette solo se il suono conta o se è brevissima.",
+    "body": [
+      "La domanda da risolvere è una: **il pubblico deve capire le parole?**",
+      "- **Deve capire**: scrivi la battuta nella lingua del copione, con una parentetica.",
+      "> GRETA\n> (in tedesco; sottotitoli)\n> Il ponte non regge.",
+      "- **Non deve capire**: scrivi la frase straniera, o descrivila nell’Azione: «Greta grida qualcosa in tedesco. Nessuno capisce.»",
+      "- **Tutta la scena in un’altra lingua**: dillo una volta nell’Azione, «I dialoghi in tedesco sono sottotitolati», e poi non ripeterlo.",
+      "**Dialetti e accenti**: indica l’origine quando presenti il personaggio, scegli poche parole vere e lascia il resto leggibile. La trascrizione fonetica di ogni battuta stanca e spesso suona come una caricatura.",
+      "**Lingua dei segni**: si scrive come dialogo, con la parentetica «(in lingua dei segni)» e l’indicazione dei sottotitoli.",
+      "**Dove vale**: in Italia molte coproduzioni chiedono anche la versione inglese completa del copione. È una traduzione a parte, non un testo bilingue."
+    ]
+  },
+  "g-flashback": {
+    "title": "Flashback e salti nel tempo",
+    "keys": "flashback flashforward ricordo passato salto nel tempo anni prima fine flashback linee temporali torna al presente",
+    "q": [
+      "come scrivo un flashback",
+      "come segnalo che torno al presente",
+      "come scrivo un flash forward",
+      "come gestisco due linee temporali"
+    ],
+    "short": "Il salto si dichiara nell’intestazione, «INT. SCUOLA - GIORNO (FLASHBACK)», e si chiude con «FINE FLASHBACK» o con una nuova intestazione chiara. Se il film alterna due epoche, bastano gli anni nell’intestazione.",
+    "body": [
+      "> INT. SCUOLA - GIORNO (FLASHBACK)\n>\n> Vera, sette anni, nasconde un quaderno sotto il banco.\n>\n> FINE FLASHBACK\n>\n> INT. TRIBUNALE - GIORNO\n>\n> Vera adulta stringe lo stesso quaderno.",
+      "**Regola**: chi legge deve sapere **quando comincia e quando finisce**. Il modo di dirlo è un’abitudine: tra parentesi nell’intestazione, oppure su una riga a sé.",
+      "- **Più scene di seguito nel passato**: `INIZIO FLASHBACK` prima della prima, `FINE FLASHBACK` dopo l’ultima. Le intestazioni in mezzo restano normali.",
+      "- **Due epoche per tutto il film**: metti l’anno, `INT. SCUOLA - GIORNO (1987)`. Non sono flashback, sono due linee di racconto.",
+      "- **Un lampo di pochi secondi**: una riga di Azione, «FLASH: il quaderno che brucia», senza una scena nuova, se è materiale già visto o un’immagine sola.",
+      "**Quando usarlo**: se mostra qualcosa che cambia il presente. Se serve solo a spiegare il passato, prova prima a farlo emergere da un conflitto in scena.",
+      "In ScripToti `FINE FLASHBACK` e `TORNA AL PRESENTE` restano a sinistra, come Azione: vedi «Transizioni»."
+    ]
+  },
+  "g-sogno": {
+    "title": "Sogni, visioni e fantasie",
+    "keys": "sogno incubo visione allucinazione fantasia immaginazione onirico sequenza di sogno",
+    "q": [
+      "come scrivo una sequenza di sogno",
+      "come scrivo un incubo",
+      "come scrivo una allucinazione",
+      "devo dire subito che è un sogno"
+    ],
+    "short": "Se il pubblico deve saperlo subito, dillo nell’intestazione: «(SOGNO)». Se deve scoprirlo dopo, scrivi la scena come reale e rivelalo nel punto esatto in cui lo capisce il pubblico.",
+    "body": [
+      "**Regola**: il copione dà al lettore le informazioni nello **stesso ordine** in cui le riceve il pubblico. Vale anche per gli inganni.",
+      "- **Sogno dichiarato**:",
+      "> INT. ACQUARIO - NOTTE (SOGNO)\n>\n> I pesci nuotano fuori dalle vasche.",
+      "- **Sogno a sorpresa**: intestazione normale, poi la rivelazione al risveglio.",
+      "- **Visione dentro una scena reale**: resta nell’Azione. Di’ chi la vede: «Solo Bruno vede l’acqua salire.»",
+      "**Eccezione**: in un copione di produzione il reparto deve sapere che cosa prepara. Quando il testo passa alla lavorazione l’etichetta (SOGNO) si aggiunge anche se nella versione da leggere mancava.",
+      "**Rischio frequente**: il sogno che annulla quello che abbiamo appena visto. Funziona se lascia una conseguenza nel personaggio o nella storia."
+    ]
+  },
+  "g-montaggio": {
+    "title": "Montaggio e serie di inquadrature",
+    "keys": "montaggio montage series of shots serie di inquadrature sequenza di montaggio passare del tempo allenamento ellissi elenco immagini",
+    "q": [
+      "come si scrive un montaggio",
+      "differenza tra montage e series of shots",
+      "come mostro il passare del tempo",
+      "come scrivo una sequenza di montaggio"
+    ],
+    "short": "Il MONTAGGIO unisce immagini di tempi o luoghi diversi per condensare un processo. La SERIE DI INQUADRATURE mostra più dettagli di uno stesso momento. Si elencano le immagini, una per riga, e si dichiara la fine.",
+    "body": [
+      "> MONTAGGIO - ELSA IMPARA A GUIDARE\n>\n> - La macchina si spegne al semaforo. Clacson.\n>\n> - Elsa parcheggia tra due bidoni. Ne abbatte uno.\n>\n> - Autostrada. Elsa canta.\n>\n> FINE MONTAGGIO",
+      "**Montage o series of shots?** La distinzione classica è: il montaggio copre un **arco di tempo**, la serie di inquadrature sta **dentro un’unica azione**. Nella pratica i due termini si scambiano spesso: conta che le immagini siano chiare.",
+      "**Regola**: ogni immagine in un luogo diverso va comunque girata. In lavorazione i luoghi diventano scene con il loro numero.",
+      "**Abitudine**: da tre a sette immagini, ognuna con un piccolo cambiamento. Se togliendone una non manca niente, toglila.",
+      "**Eccezione**: puoi evitare la parola MONTAGGIO e scrivere una serie di intestazioni brevi. È la soluzione migliore quando in mezzo ci sono dialoghi.",
+      "In ScripToti `MONTAGGIO` e `MONTAGE` in maiuscolo aprono una scena: vedi «Intestazione di scena (slugline)»."
+    ]
+  },
+  "g-continuous": {
+    "title": "CONTINUO, PIÙ TARDI, STESSO MOMENTO",
+    "keys": "continuous continuo più tardi later moments later stesso momento same time contemporaneamente momento della giornata alba tramonto sera ora",
+    "q": [
+      "quando si usa continuous",
+      "come indico che è lo stesso momento",
+      "quando scrivo più tardi",
+      "posso scrivere alba o tramonto",
+      "cosa metto dopo il luogo"
+    ],
+    "short": "CONTINUO dice che l’azione passa da una scena all’altra senza interruzione. PIÙ TARDI: stesso luogo, tempo saltato. STESSO MOMENTO: altrove, nello stesso istante. In ogni altro caso basta GIORNO o NOTTE.",
+    "body": [
+      "**Regola**: GIORNO e NOTTE servono a chi organizza le riprese e la luce. Gli altri termini servono a chi legge.",
+      "- **CONTINUO** (`CONTINUOUS`): Lea esce dalla cucina e la seguiamo in corridoio, senza un secondo di stacco.",
+      "> INT. CORRIDOIO - CONTINUO\n>\n> Lea si toglie le scarpe e corre.",
+      "- **PIÙ TARDI** (`LATER`, `MOMENTS LATER`): stesso luogo, il tempo è passato.",
+      "- **STESSO MOMENTO** (`SAME TIME`): un altro luogo mentre succede la scena prima.",
+      "- **ALBA, TRAMONTO, SERA**: solo se la luce conta davvero. Alba e tramonto durano pochi minuti e costano: ogni volta è una richiesta alla produzione.",
+      "**Quanto si usa**: nei copioni analizzati circa quattro su dieci usano CONTINUOUS almeno una volta, e quasi un’intestazione su cinque non indica alcun momento.",
+      "**Eccezione**: se il momento è ovvio dalla scena prima, molti copioni recenti lo omettono. In lavorazione però va indicato: chi fa il piano di lavorazione legge le intestazioni una per una, fuori ordine. Alcune produzioni scrivono `GIORNO (CONTINUO)` proprio per questo."
+    ]
+  },
+  "g-auto": {
+    "title": "Auto, soglie e INT./EST.",
+    "keys": "auto macchina automobile in viaggio int/est interno esterno finestra porta soglia balcone treno barca seguire personaggio luogo dentro luogo",
+    "q": [
+      "come scrivo una scena in auto",
+      "quando si usa int est",
+      "scena a cavallo tra interno ed esterno",
+      "personaggio alla finestra"
+    ],
+    "short": "INT./EST. si usa quando la macchina da presa sta sia dentro sia fuori, come in un’auto in movimento. Se restiamo sempre nell’abitacolo è INT. AUTO, anche se fuori scorre la strada.",
+    "body": [
+      "> INT./EST. AUTO DI PIERO - NOTTE\n>\n> Piero guida a fari spenti. Fuori, la statale è deserta.",
+      "- **Sempre dentro**: `INT. AUTO DI PIERO - NOTTE`. Aggiungi «in movimento» nell’Azione, o nell’intestazione se cambia il modo di girarla.",
+      "- **Dentro e fuori**: `INT./EST.` (o `I/E`).",
+      "- **Alla finestra**: conta dove sta la macchina da presa. Se guardiamo con Ada dalla stanza è INT., se la spiamo dalla strada è EST.",
+      "- **Sulla soglia**, con metà scena da una parte e metà dall’altra: INT./EST. evita di spezzare il dialogo.",
+      "**Regola**: se il personaggio scende e la scena continua sulla strada, serve una nuova intestazione.",
+      "**Luogo dentro luogo**: dal generale al particolare, sempre nello stesso ordine: `INT. TRAGHETTO - CABINA 12 - NOTTE`. Usa lo stesso nome per tutto il copione: «CASA DI PIERO» e «APPARTAMENTO DI PIERO» diventano due luoghi nello spoglio."
+    ]
+  },
+  "g-presentare": {
+    "title": "Presentare un personaggio",
+    "keys": "presentare presentazione personaggio prima volta prima apparizione età descrizione nome maiuscolo entra in scena caratterizzare",
+    "q": [
+      "come presento un personaggio la prima volta",
+      "il nome va in maiuscolo la prima volta",
+      "come descrivo un personaggio",
+      "devo scrivere l età"
+    ],
+    "short": "Alla prima apparizione il nome va in MAIUSCOLO nell’Azione, con l’età e un tratto che si possa vedere o recitare. Dopo, il nome torna normale.",
+    "body": [
+      "> Una donna conta le monete sul bancone: OLGA FERRI, 60, cappotto buono, scarpe rotte.",
+      "**Regola**: descrivi quello che **si vede o si capisce dal comportamento**. «Ha perso il figlio due anni fa» non si può inquadrare.",
+      "- **Età**: precisa (`34`) o per fascia (`sui trent’anni`). Serve a chi fa il casting.",
+      "- **Un dettaglio che racconta** vale più di altezza e colore degli occhi, che vincolano la scelta di chi reciterà.",
+      "- **Parti minori**: un ruolo e un tratto bastano: «un BARISTA che non alza gli occhi».",
+      "**Eccezione**: una frase non filmabile è ammessa se dà un’indicazione di recitazione in poche parole: «Olga, 60, una che ha smesso di chiedere scusa». Una per personaggio, non di più.",
+      "**Dove vale**: il maiuscolo alla prima apparizione è una prassi americana diventata internazionale. Nei copioni italiani più vecchi spesso manca. Se un personaggio si sente prima di vederlo, il maiuscolo va alla prima volta che **si vede**."
+    ]
+  },
+  "g-maiuscole": {
+    "title": "Maiuscole, grassetto e sottolineato nell’azione",
+    "keys": "maiuscolo maiuscole caps grassetto sottolineato enfasi azione suoni oggetti importanti evidenziare parole",
+    "q": [
+      "quando si scrive in maiuscolo nell azione",
+      "i suoni vanno in maiuscolo",
+      "gli oggetti vanno in maiuscolo",
+      "posso usare il grassetto"
+    ],
+    "short": "Obbligatorio solo per intestazioni, nomi sopra le battute e transizioni. Nell’azione il maiuscolo segnala la prima apparizione di un personaggio e, con misura, un suono o un oggetto decisivo.",
+    "body": [
+      "- **Sempre**: intestazioni di scena, nome sopra la battuta, transizioni.",
+      "- **Di solito**: prima apparizione di un personaggio nell’Azione.",
+      "- **A scelta**: un suono, un effetto, un oggetto che il pubblico deve notare.",
+      "> Buio. Poi un COLPO, dal piano di sopra.",
+      "**Variazione storica**: nei copioni di lavorazione degli studi americani si mettevano in maiuscolo tutti i suoni, gli oggetti di scena e i movimenti di macchina, perché ogni reparto trovasse i suoi. Oggi quel lavoro lo fa lo spoglio, e in una stesura da leggere non serve più.",
+      "**Eccezione**: alcuni autori usano maiuscole e grassetto come ritmo, soprattutto nelle scene d’azione. È una scelta di stile accettata, se una pagina non ne contiene più di due o tre.",
+      "**Sitcom girate con più macchine**: l’Azione è tutta in maiuscolo, per regola del formato. Vedi «Sitcom: una macchina o più macchine»."
+    ]
+  },
+  "g-macchina": {
+    "title": "Movimenti di macchina: scriverli o no",
+    "keys": "movimenti di macchina macchina da presa camera regia regista carrello panoramica zoom primo piano campo lungo inquadrare dirigere sulla pagina",
+    "q": [
+      "posso scrivere i movimenti di macchina",
+      "posso scrivere primo piano",
+      "come suggerisco una inquadratura",
+      "posso dare indicazioni di regia"
+    ],
+    "short": "Di norma no: in una stesura da leggere suggerisci l’inquadratura con la scrittura. Un dettaglio isolato in una riga si legge già come un primo piano. Il termine tecnico si usa solo se senza non si capisce la storia.",
+    "body": [
+      "Confronta:",
+      "> PRIMO PIANO della mano di Rita. PANORAMICA fino alla chiave.",
+      "> La mano di Rita trema.\n>\n> Sotto le dita, una chiave.",
+      "Due righe separate fanno vedere due inquadrature, e la scelta di come girarle resta aperta.",
+      "- **Un paragrafo, un’immagine**: andare a capo equivale a uno stacco.",
+      "- **L’ordine delle parole** è l’ordine dello sguardo: quello che nomini per primo si vede per primo.",
+      "**Eccezione**: scrivi il movimento quando è **racconto**: «La macchina da presa arretra e scopriamo che la stanza è su un palcoscenico.»",
+      "**«Vediamo», «scopriamo»**: non sono vietati. Usali per rivelare qualcosa, non per introdurre ogni frase.",
+      "**Dove vale**: nei copioni di studio americani fino agli anni Cinquanta, e in Italia nella sceneggiatura tecnica, le inquadrature si scrivevano tutte. Oggi le aggiunge la regia, in un documento a parte. Chi scrive e dirige il proprio film può prendersi più libertà."
+    ]
+  },
+  "g-pov": {
+    "title": "Soggettiva (POV)",
+    "keys": "soggettiva pov punto di vista point of view sguardo binocolo spioncino vede con gli occhi",
+    "q": [
+      "come scrivo una soggettiva",
+      "cosa vuol dire pov",
+      "come mostro quello che vede il personaggio"
+    ],
+    "short": "La soggettiva mostra quello che vede un personaggio, dal suo punto esatto. Si dichiara con SOGGETTIVA DI… (o …’S POV), si descrive e si chiude tornando sulla scena.",
+    "body": [
+      "> Irma accosta l’occhio allo spioncino.\n>\n> SOGGETTIVA DI IRMA\n>\n> Il pianerottolo, deformato. Nessuno. Poi un guanto copre la lente.\n>\n> DI NUOVO SU IRMA\n>\n> che arretra.",
+      "**Regola**: resta nella stessa scena, quindi non è una nuova intestazione. Fa eccezione un luogo diverso, per esempio la casa di fronte vista col binocolo: se va girato a parte, in lavorazione avrà il suo numero.",
+      "**Quando serve**: solo se conta che lo sguardo sia **di quel personaggio**. Per il resto basta «Irma vede un guanto».",
+      "**Punto di vista narrativo** è un’altra cosa: significa che sappiamo solo ciò che sa quel personaggio. Si ottiene scegliendo le scene, senza scrivere POV.",
+      "Se ScripToti legge la riga tutta in maiuscolo come il nome di un personaggio, premi [[Tab]] fino ad Azione o metti `!` davanti."
+    ]
+  },
+  "g-suoni": {
+    "title": "Suoni, musica e canzoni",
+    "keys": "suono suoni rumore rumori musica canzone canzoni colonna sonora diegetica radio diritti musicali cantare versi musical",
+    "q": [
+      "come scrivo i suoni",
+      "come scrivo una canzone",
+      "come scrivo la musica",
+      "posso citare una canzone famosa",
+      "cosa vuol dire musica diegetica"
+    ],
+    "short": "I suoni si scrivono nell’Azione, solo quando raccontano qualcosa. La musica si indica se i personaggi la sentono o se la scena ne dipende. Citare un brano reale non dà il diritto di usarlo.",
+    "body": [
+      "- **Suono che racconta**: «Un cane abbaia. Poi smette di colpo.» Il traffico di sfondo non serve scriverlo.",
+      "- **Musica in scena** (diegetica): viene da una radio, da una banda, da un vicino. Va scritta, perché i personaggi reagiscono.",
+      "- **Musica di commento** (extradiegetica): di norma non si scrive. La sceglie chi monta e chi compone.",
+      "> Dalla radio, un valzer gracchia. Celso abbassa il volume.\n>\n> CELSO\n> ~Un giorno ancora, e poi la neve",
+      "**Brani esistenti**: nominarli è permesso, usarli nel film richiede i diritti sulla composizione e sulla registrazione. Meglio descrivere il tipo di brano, «un lento anni Sessanta», se quel titolo non è indispensabile. Non copiare il testo di una canzone protetta.",
+      "**Musical**: i versi cantati si impaginano come dialogo, spesso in corsivo o in maiuscolo. In ScripToti comincia ogni verso con `~`.",
+      "**Silenzio**: è un suono anche lui. «Silenzio. Solo il frigorifero.» funziona meglio di «non si sente nulla»."
+    ]
+  },
+  "g-beat": {
+    "title": "Beat: pausa e unità drammatica",
+    "keys": "beat pausa silenzio attimo unità drammatica battito beat sheet svolta",
+    "q": [
+      "cosa significa beat",
+      "come scrivo una pausa",
+      "cos è un beat sheet",
+      "differenza tra beat e pausa"
+    ],
+    "short": "Beat ha due significati. Sulla pagina è una breve pausa: «(pausa)» o un gesto nell’Azione. Nella struttura è la più piccola unità della storia, il punto in cui qualcosa cambia.",
+    "body": [
+      "**1. La pausa**",
+      "> SAVERIO\n> Certo che ti credo.\n> (pausa)\n> Perché non dovrei?",
+      "In italiano si scrive **pausa** o **un attimo**; in inglese `(beat)`. Spesso un gesto dice di più: «Saverio gira il cucchiaino. Il caffè è finito.»",
+      "**2. L’unità drammatica**. Dentro una scena cambia beat quando un personaggio cambia tattica: prima chiede, poi supplica, poi minaccia.",
+      "**3. Il beat sheet** è l’elenco dei punti di svolta di tutta la storia, una riga ciascuno. Viene prima della scaletta.",
+      "**Abitudine**: poche pause scritte. Se ogni battuta ne ha una, chi recita smette di leggerle."
+    ]
+  },
+  "g-mos": {
+    "title": "MOS e scene mute",
+    "keys": "mos muto senza sonoro senza audio ripresa muta motor only sync mit out sound acronimo sigla",
+    "q": [
+      "cosa vuol dire mos",
+      "come scrivo una scena senza audio",
+      "vediamo che parlano ma non sentiamo"
+    ],
+    "short": "MOS indica una ripresa senza suono in presa diretta: vediamo i personaggi parlare ma non li sentiamo. Nella stesura da leggere è più chiaro dirlo a parole.",
+    "body": [
+      "MOS è un termine di set americano. In un copione dice che le voci non si sentono:",
+      "> Oltre il vetro, Tullio e l’avvocato discutono. Non sentiamo le parole.",
+      "**Origine**: incerta. La storia del regista tedesco che diceva «mit out sound» è molto ripetuta ma non documentata. Tra le spiegazioni tecniche c’è «motor only sync».",
+      "**Dove vale**: Stati Uniti e set internazionali. In Italia si dice «ripresa muta» o «senza sonoro».",
+      "**Non confondere** MOS con una scena senza dialoghi: lì i suoni ci sono, nessuno parla."
+    ]
+  },
+  "g-azione-lunga": {
+    "title": "Quanto scrivere nell’azione: paragrafi e spazio bianco",
+    "keys": "lunghezza paragrafo azione righe spazio bianco densità leggibilità pagina fitta descrizione troppo lunga ritmo di lettura presente indicativo",
+    "q": [
+      "quanto deve essere lungo un paragrafo di azione",
+      "quante righe per paragrafo",
+      "le mie descrizioni sono troppo lunghe",
+      "in che tempo si scrive l azione"
+    ],
+    "short": "Al presente, solo ciò che si vede e si sente, in paragrafi di 3 o 4 righe al massimo. Ogni volta che lo sguardo cambia oggetto, vai a capo.",
+    "body": [
+      "**Regola**: tempo presente, terza persona, solo cose che si possono filmare o registrare.",
+      "**Abitudine**: tre o quattro righe per paragrafo. Un blocco di dieci righe viene saltato da chi legge in fretta, e chi seleziona copioni legge in fretta.",
+      "- **Prima**: «Mentre fuori sta cominciando a piovere, Livio, che è molto stanco, si sta avvicinando lentamente al tavolo.»",
+      "- **Dopo**: «Piove. Livio si trascina al tavolo.»",
+      "Cerca il **verbo preciso** al posto di verbo più avverbio: si trascina, sgattaiola, piomba.",
+      "**Eccezione**: una pagina densa può essere voluta, per rendere il peso o la lentezza di un luogo. Una pagina, non venti.",
+      "**Dove vale**: la stesura asciutta è la prassi americana di oggi. In Francia e in Italia è accettata una pagina più descrittiva, soprattutto nel cinema d’autore. I copioni degli studi degli anni Quaranta erano molto più minuziosi.",
+      "In media nei copioni analizzati poco più di metà delle righe è dialogo."
+    ]
+  },
+  "g-parentetiche": {
+    "title": "Quante parentetiche usare",
+    "keys": "parentetiche quante troppe indicazione recitazione tono attore wrylies eccesso evitare",
+    "q": [
+      "quante parentetiche posso usare",
+      "quando evitare la parentetica",
+      "gli attori leggono le parentetiche"
+    ],
+    "short": "Il meno possibile: solo quando la battuta, letta senza, si capirebbe al contrario, oppure per dire a chi si parla. Se la parentetica descrive un’azione lunga, spostala nell’Azione.",
+    "body": [
+      "**Serve** in tre casi: il tono è opposto alle parole, cambia la persona a cui si parla, c’è un piccolo gesto dentro la battuta.",
+      "> MIRTA\n> (sorridendo al cliente, a denti stretti a Pino)\n> Chiudi quella porta.",
+      "**Non serve** quando ripete la battuta: «(arrabbiata) Ti odio!».",
+      "**Prova**: toglila. Se il senso resta, lasciala fuori.",
+      "**Abitudine**: una riga breve, in minuscolo, senza punto finale. Mai alla fine della battuta nei copioni di cinema americani.",
+      "**Eccezione**: in animazione e in televisione se ne usano di più, perché le voci si registrano spesso una alla volta e chi recita non ha davanti la scena."
+    ]
+  },
+  "g-eta": {
+    "title": "Un personaggio con più età o più nomi",
+    "keys": "personaggio giovane vecchio età diverse bambino anziano cambia nome identità segreta travestimento doppio ruolo nome falso",
+    "q": [
+      "come cambia il nome di un personaggio da giovane a vecchio",
+      "personaggio con identità segreta",
+      "come chiamo un personaggio che non conosciamo ancora",
+      "due età dello stesso personaggio"
+    ],
+    "short": "Un attore, un nome. Se le età sono recitate da persone diverse, distinguile: «EMMA GIOVANE». Se il nome si scopre dopo, segnala il passaggio una volta con la barra e poi usa solo quello vero.",
+    "body": [
+      "**Regola**: il nome sopra la battuta serve a sapere **chi la recita**. Due interpreti, due nomi.",
+      "- **Età diverse**: `EMMA` per l’età principale, `EMMA GIOVANE` o `EMMA (10 ANNI)` per le altre.",
+      "- **Nome scoperto dopo**: chiamalo `UOMO COL CAPPELLO` finché il pubblico non sa altro, poi:",
+      "> L’uomo col cappello mostra un tesserino. È l’ISPETTORE GALLO.\n>\n> ISPETTORE GALLO\n> Si sieda.",
+      "- **Identità segreta**: se il pubblico la conosce già, usa sempre lo stesso nome. Se è una sorpresa, tieni i due nomi separati fino alla rivelazione.",
+      "**Eccezione**: se l’inganno è delicato e il copione va a molte persone, qualcuno tiene un solo nome neutro fino alla fine.",
+      "In ScripToti i filtri, il colore per attore e i suggerimenti lavorano sul nome: due grafie diverse sono due personaggi. Per unirle vedi «Cambiare nome a un personaggio»."
+    ]
+  },
+  "g-folla": {
+    "title": "Folla, gruppi e voci sovrapposte",
+    "keys": "folla gruppo coro comparse brusio vociare insieme sovrapposte sovrapporre parlano contemporaneamente ad lib walla voci",
+    "q": [
+      "come scrivo una folla che parla",
+      "come scrivo due personaggi che parlano insieme",
+      "come scrivo battute sovrapposte",
+      "cosa vuol dire ad lib"
+    ],
+    "short": "Se le parole contano, dai una battuta a un personaggio, anche senza nome proprio: «DONNA IN FILA». Se conta solo il rumore, basta l’Azione: «La folla protesta».",
+    "body": [
+      "- **Rumore di fondo**: resta nell’Azione. Lo si registra a parte.",
+      "- **Una voce che emerge**: `VOCE DALLA FOLLA`, `DONNA IN FILA`, `AGENTE 2`. Chi ha una battuta è un ruolo, non una comparsa, e la differenza ha un costo.",
+      "- **Tutti insieme**: `FOLLA` o `TUTTI` sopra la battuta.",
+      "- **Due persone insieme**: dialogo doppio, affiancato sulla pagina.",
+      "> LUPO\n> L’hai rotto tu!\n>\n> SARA ^\n> Era già rotto!",
+      "- **Si interrompono**: chiudi con un trattino lungo la battuta spezzata e attacca la successiva. I tre puntini indicano invece una voce che si spegne.",
+      "**Ad lib** (improvvisato) si scrive nell’Azione, «saluti a soggetto». Usalo per frasi di contorno, mai per qualcosa che la storia richiede.",
+      "Il dialogo doppio per una pagina intera si legge male: usalo nel punto dello scontro e poi torna al dialogo normale."
+    ]
+  },
+  "g-silenzio": {
+    "title": "Scene senza dialoghi",
+    "keys": "scena senza dialoghi muta silenziosa solo azione visiva mostrare non dire show don t tell",
+    "q": [
+      "come scrivo una scena senza dialoghi",
+      "mostrare invece di dire",
+      "quanto dura una scena solo di azione"
+    ],
+    "short": "Scrivi una catena di azioni, ognuna causata dalla precedente, in paragrafi brevi. Se il lettore può raccontare che cosa vuole il personaggio senza che nessuno parli, la scena funziona.",
+    "body": [
+      "> INT. CAMERA DI NILDE - MATTINA\n>\n> Nilde rifà il letto. Solo il suo lato.\n>\n> Liscia l’altro cuscino. Si ferma.\n>\n> Lo mette nell’armadio.",
+      "Tre azioni, un cambiamento, nessuna spiegazione.",
+      "**Regola pratica**: gli **oggetti** portano il senso. Un cuscino, una chiave, un piatto in più a tavola dicono quello che il personaggio non dice.",
+      "**Durata**: in queste scene l’equivalenza «una pagina, un minuto» salta facilmente. «Aspetta l’alba» è una riga e può durare un minuto. Se la durata conta, falla sentire andando a capo.",
+      "**Eccezione**: se un’intera sequenza è muta per scelta, dillo una volta all’inizio, «Tutta la sequenza è senza dialoghi»: chi legge non penserà a una dimenticanza."
+    ]
+  },
+  "g-transizioni-uso": {
+    "title": "Quando scrivere le transizioni",
+    "keys": "transizioni quando usare stacco cut to match cut smash cut dissolve dissolvenza significato fade in fade out troppe inutile",
+    "q": [
+      "devo scrivere cut to tra le scene",
+      "cosa vuol dire smash cut",
+      "cosa vuol dire match cut",
+      "quando si usa la dissolvenza",
+      "differenza tra cut to e smash cut"
+    ],
+    "short": "Quasi mai: una nuova intestazione è già uno stacco. Scrivi la transizione quando il modo di passare da una scena all’altra racconta qualcosa.",
+    "body": [
+      "- **CUT TO:** (STACCO SU:) lo stacco è implicito, si può sempre togliere.",
+      "- **SMASH CUT TO:** (STACCO NETTO:) urto improvviso: dal silenzio al fragore, dalla promessa alla smentita.",
+      "- **MATCH CUT TO:** due immagini legate da una forma, un gesto o un suono. Descrivi tutte e due le immagini, altrimenti il legame non si vede.",
+      "- **JUMP CUT TO:** salto in avanti nella stessa inquadratura.",
+      "- **DISSOLVE TO:** (DISSOLVENZA A:) una scena sfuma nell’altra: tempo che passa.",
+      "- **FADE OUT.** (DISSOLVENZA IN NERO.) chiusura di un blocco importante, o del film.",
+      "> Ugo lancia in aria la moneta.\n>\n> > MATCH CUT TO:\n>\n> EST. CAMPO - NOTTE\n>\n> La luna piena.",
+      "**Variazione storica**: fino agli anni Sessanta CUT TO: o DISSOLVE TO: chiudeva quasi ogni scena. Oggi una pagina con tre transizioni appare datata.",
+      "**Abitudine**: `FADE IN:` in apertura e `FADE OUT.` in chiusura restano comuni, ma non obbligatori."
+    ]
+  },
+  "g-split": {
+    "title": "Schermo diviso e azioni simultanee",
+    "keys": "split screen schermo diviso azioni simultanee contemporanee in parallelo montaggio parallelo nel frattempo",
+    "q": [
+      "come scrivo uno split screen",
+      "come scrivo due azioni contemporanee",
+      "montaggio parallelo"
+    ],
+    "short": "Lo schermo diviso si dichiara e si descrive lato per lato. Due azioni simultanee in luoghi diversi si scrivono di solito alternando scene brevi: il lettore le percepisce insieme.",
+    "body": [
+      "> SCHERMO DIVISO\n>\n> A SINISTRA: Agata prepara la valigia.\n>\n> A DESTRA: Renzo apparecchia per due.\n>\n> FINE SCHERMO DIVISO",
+      "- **Montaggio parallelo**: scene brevi con la loro intestazione, alternate. Accorciale man mano che cresce la tensione.",
+      "- **INTERCUT**: quando i luoghi sono due e lo scambio è fitto. Vedi «Telefonate e INTERCUT».",
+      "- **Nello stesso luogo**: un’azione in primo piano e una sullo sfondo. In inglese lo sfondo si abbrevia `b.g.`, il primo piano `f.g.`; in italiano scrivi «sullo sfondo».",
+      "**Regola**: anche nello schermo diviso ogni lato va girato, quindi i due luoghi devono essere riconoscibili."
+    ]
+  },
+  "g-titoli": {
+    "title": "Titoli di testa, di coda e scene nei titoli",
+    "keys": "titoli di testa titoli di coda credits crediti opening titles main title titolo del film scena dopo i titoli post credit",
+    "q": [
+      "come indico i titoli di testa",
+      "dove va il titolo del film",
+      "come scrivo una scena dopo i titoli di coda",
+      "devo mettere i credits"
+    ],
+    "short": "Di norma non si scrivono: la posizione dei titoli si decide al montaggio. Si indicano solo se le immagini sotto i titoli fanno parte del racconto, con INIZIO TITOLI e FINE TITOLI.",
+    "body": [
+      "> INIZIO TITOLI DI TESTA\n>\n> EST. FERROVIA - ALBA\n>\n> Una bicicletta senza nessuno in sella scende dalla massicciata.\n>\n> FINE TITOLI DI TESTA",
+      "- **Il titolo del film** in un punto preciso: `SUL NERO, IL TITOLO: …`, nell’Azione. È utile quando arriva come una battuta.",
+      "- **Scena durante o dopo i titoli di coda**: scrivila dopo la chiusura, dicendo dove cade.",
+      "- **Serie**: la sigla si indica con una riga, `SIGLA` (`MAIN TITLES`), dopo la scena d’apertura.",
+      "**Non confondere** i titoli del film con la pagina del titolo del copione, che riporta titolo, autori, versione e contatti: vedi «Title page (frontespizio)»."
+    ]
+  },
+  "g-scene-azione": {
+    "title": "Inseguimenti, combattimenti e scene d’azione",
+    "keys": "inseguimento combattimento lotta battaglia sparatoria scena d azione stunt esplosione violenza coreografia",
+    "q": [
+      "come scrivo un inseguimento",
+      "come scrivo un combattimento",
+      "come scrivo una battaglia",
+      "quanto dettaglio in una scena di lotta"
+    ],
+    "short": "Racconta le svolte, non i colpi. Frasi brevi, una per immagine, e a ogni paragrafo la situazione cambia: chi è in vantaggio, che cosa si è rotto, che cosa resta da perdere.",
+    "body": [
+      "> Il furgone taglia la curva. Bice è troppo larga.\n>\n> Sbanda. Il muro. Lo specchietto salta via.\n>\n> Davanti, il passaggio a livello comincia a scendere.",
+      "**Regola**: chiarezza dello spazio. Prima di partire, di’ in una riga dove sono tutti e quale via d’uscita c’è.",
+      "- **Un obiettivo semplice** (arrivare al treno) rende leggibile qualsiasi caos.",
+      "- **Luoghi diversi**: intestazioni brevi, anche senza il momento se resta lo stesso.",
+      "- **Combattimento**: tre o quattro momenti decisivi. La coreografia la fanno gli stunt.",
+      "**Attenzione**: «I due eserciti si scontrano» è una riga e sono dieci minuti di film. Se il copione serve a un preventivo, scrivi la scala: quante persone, quali mezzi.",
+      "**Eccezione**: nei film d’azione alcuni autori usano righe di una sola parola e maiuscole per dare ritmo. Funziona finché si capisce dove siamo."
+    ]
+  },
+  "g-scena-forte": {
+    "title": "Che cosa fa funzionare una scena",
+    "keys": "scena funziona debole migliorare obiettivo ostacolo conflitto cambiamento tagliare entrare tardi uscire presto valore drammaturgia",
+    "q": [
+      "come miglioro una scena",
+      "la mia scena è debole",
+      "cosa deve avere una scena",
+      "quando tagliare una scena",
+      "entrare tardi uscire presto"
+    ],
+    "short": "Qualcuno vuole qualcosa, qualcosa lo impedisce, alla fine la situazione è diversa. Se manca il cambiamento, la scena si può tagliare o fondere con un’altra.",
+    "body": [
+      "Quattro domande da fare a ogni scena:",
+      "- **Chi vuole che cosa**, qui e adesso?",
+      "- **Che cosa lo ostacola**: una persona, un luogo, se stesso?",
+      "- **Che cosa è diverso** all’uscita rispetto all’entrata?",
+      "- **Che cosa succederebbe togliendola?** Se la risposta è «niente», toglila.",
+      "**Entra tardi, esci presto**: comincia nel momento più vicino al conflitto e finisci prima che la tensione si sciolga. Saluti, caffè e «permesso?» di solito sono fuori.",
+      "**Eccezione**: esistono scene di pausa, di atmosfera, di lutto. Cambiano poco nella trama e molto in chi guarda. Valgono se arrivano **dopo** qualcosa.",
+      "**Dove vale**: l’idea che il motore sia sempre il conflitto è forte nella manualistica americana. Altre tradizioni lavorano di più su osservazione, attesa e contrasto: vedi «Strutture del racconto».",
+      "Questi sono strumenti per rileggere, non una ricetta: usali quando una scena non funziona."
+    ]
+  },
+  "g-tensione": {
+    "title": "Tensione, suspense e sorpresa",
+    "keys": "tensione suspense sorpresa colpo di scena mistero ironia drammatica teso paura attesa conto alla rovescia semina raccolta",
+    "q": [
+      "come rendo più tesa una scena",
+      "differenza tra suspense e sorpresa",
+      "come preparo un colpo di scena",
+      "cos è l ironia drammatica"
+    ],
+    "short": "La suspense nasce da quello che il pubblico sa e il personaggio no. La sorpresa da quello che nessuno sa. Per tendere una scena, dai prima l’informazione al pubblico e poi fallo aspettare.",
+    "body": [
+      "- **Suspense**: vediamo la valigia sotto il tavolo; chi mangia, no. Ogni frase banale diventa pericolosa.",
+      "- **Sorpresa**: la valigia esplode e nessuno sapeva. Dura un attimo.",
+      "- **Mistero**: il personaggio sa più di noi.",
+      "**Come tendere una scena che c’è già**: metti una scadenza; togli una via d’uscita; dai al personaggio qualcosa da nascondere; allunga l’attesa prima del gesto, non dopo.",
+      "> Lena sorride al poliziotto.\n>\n> Dietro di lei, dalla borsa, spunta un angolo della busta.\n>\n> POLIZIOTTO\n> Bella giornata.",
+      "**Semina e raccolta**: un colpo di scena regge se, ripensandoci, gli indizi c’erano. Mostra l’elemento due volte prima di usarlo, e la prima con un’altra scusa.",
+      "**Eccezione**: nella commedia lo stesso meccanismo fa ridere. Cambia solo che cosa si rischia."
+    ]
+  },
+  "g-dialogo": {
+    "title": "Dialogo: sottotesto, voce e informazioni",
+    "keys": "dialogo sottotesto dialoghi migliorare naturali finti spiegazione esposizione informazioni voce personaggio riconoscibile battute monologo",
+    "q": [
+      "come scrivo dialoghi migliori",
+      "cos è il sottotesto",
+      "i miei dialoghi sono finti",
+      "come do informazioni senza spiegare",
+      "come scrivo un monologo"
+    ],
+    "short": "I personaggi parlano per ottenere qualcosa, non per informare il pubblico. Quello che vogliono davvero resta sotto le parole. Copri i nomi: se non capisci chi parla, le voci sono troppo simili.",
+    "body": [
+      "**Sottotesto**: ciò che si dice è diverso da ciò che si intende.",
+      "> GINO\n> Hai cambiato tenda.\n>\n> PIA\n> Quella vecchia puzzava di fumo.\n>\n> GINO\n> Ho smesso.",
+      "Parlano di una tenda. Stanno parlando di tornare insieme.",
+      "- **Informazioni**: falle passare in un litigio, in una richiesta, in una bugia. «Come sai, sei mio fratello» lo dice solo chi scrive.",
+      "- **Lunghezza**: nei copioni analizzati una battuta occupa di solito circa due righe.",
+      "- **Voce propria**: ritmo, parole evitate, abitudine a rispondere o a sviare. Non serve un tic per ognuno.",
+      "- **Monologo**: funziona se chi parla cambia idea o scopre qualcosa mentre parla. Spezzalo con reazioni degli altri.",
+      "**Prova**: leggi ad alta voce. Dove inciampi tu, inciamperà chi recita.",
+      "**Eccezione**: in certe commedie, nel teatro filmato e in alcune serie i personaggi dicono tutto apertamente, e il piacere sta nella velocità."
+    ]
+  },
+  "g-struttura": {
+    "title": "Strutture del racconto",
+    "keys": "struttura tre atti cinque atti sequenze punto di svolta midpoint incidente scatenante climax viaggio dell eroe kishotenketsu paradigma atto primo secondo terzo",
+    "q": [
+      "cos è la struttura in tre atti",
+      "cos è un punto di svolta",
+      "cos è l incidente scatenante",
+      "devo usare i tre atti",
+      "strutture alternative ai tre atti"
+    ],
+    "short": "La più usata è in tre atti: impostazione, confronto, risoluzione, circa un quarto, metà, un quarto. È uno strumento per orientarsi, non un obbligo: esistono strutture a sequenze, a episodi, corali, circolari.",
+    "body": [
+      "- **Primo atto** (circa un quarto): il mondo, chi lo abita, l’**incidente scatenante** che rompe l’equilibrio.",
+      "- **Secondo atto** (circa metà): tentativi e ostacoli crescenti. A metà, spesso, una svolta cambia la domanda.",
+      "- **Terzo atto** (circa un quarto): la scelta più difficile, il **climax**, le conseguenze.",
+      "**Altre strutture**",
+      "- **A sequenze**: otto blocchi di 10-15 minuti, ognuno con un proprio obiettivo. Aiuta quando il secondo atto si sgonfia.",
+      "- **In quattro tempi** (il giapponese kishōtenketsu): introduzione, sviluppo, svolta inattesa, ricomposizione. Non richiede un antagonista.",
+      "- **A episodi, corale, circolare, a ritroso**: molto presenti nel cinema europeo, asiatico e latinoamericano.",
+      "**Variazione storica**: la divisione in tre atti dei manuali di sceneggiatura si diffonde dalla fine degli anni Settanta. Tanti film precedenti ci stanno dentro solo a posteriori.",
+      "**Dove vale**: lettori e produttori americani ragionano spesso in atti e pagine. In Europa si discute più di personaggi e punto di vista. Conoscere i tre atti serve anche a chi non li usa."
+    ]
+  },
+  "g-logline": {
+    "title": "Logline e pitch",
+    "keys": "logline pitch riassunto una frase presentare idea tagline concept",
+    "q": [
+      "cos è una logline",
+      "come scrivo una logline",
+      "differenza tra logline e tagline",
+      "come presento un idea in una frase"
+    ],
+    "short": "Una o due frasi che dicono chi è il protagonista, che cosa deve ottenere, che cosa glielo impedisce e che cosa rischia. Senza nomi propri e senza il finale.",
+    "body": [
+      "Schema di partenza: **quando** (evento), **un** (protagonista con un tratto che pesa) **deve** (obiettivo) **prima che / nonostante** (ostacolo e posta in gioco).",
+      "**Esempio**: «Quando il fiume sommerge l’archivio del paese, una notaia che ha falsificato un testamento deve recuperare un solo fascicolo prima dei soccorritori.»",
+      "- **Il tratto** del protagonista deve essere in tensione con l’obiettivo.",
+      "- **L’ironia** del rovesciamento è ciò che fa ricordare l’idea.",
+      "- **Il finale** non si svela nella logline. Nella sinossi invece sì.",
+      "**Tagline** è un’altra cosa: è lo slogan del manifesto, «L’acqua restituisce tutto».",
+      "**Pitch** è la presentazione a voce o scritta: logline, perché proprio questa storia, perché proprio tu, tono e riferimenti.",
+      "**Eccezione**: per un film corale o senza un obiettivo unico, la logline descrive la situazione e la domanda che la tiene insieme."
+    ]
+  },
+  "g-soggetto": {
+    "title": "Soggetto, sinossi, scaletta, trattamento",
+    "keys": "soggetto sinossi scaletta trattamento cartella cartelle differenza documenti fasi di scrittura outline treatment synopsis",
+    "q": [
+      "cos è il soggetto",
+      "cos è il trattamento",
+      "differenza tra soggetto e trattamento",
+      "cos è la scaletta",
+      "quanto è lunga una cartella",
+      "cos è una sinossi"
+    ],
+    "short": "Il soggetto racconta la storia in poche pagine. La sinossi la riassume, finale compreso. La scaletta la divide in scene. Il trattamento la racconta per esteso, quasi senza dialoghi. Poi viene la sceneggiatura.",
+    "body": [
+      "- **Soggetto**: la storia intera in prosa, al presente. Da poche pagine a una ventina, secondo chi lo chiede.",
+      "- **Sinossi**: mezza pagina o una pagina, **con il finale**.",
+      "- **Scaletta**: l’elenco delle scene in ordine, una o due righe ciascuna. È lo strumento per spostare e tagliare senza dolore.",
+      "- **Trattamento**: la storia scena per scena in prosa, con atmosfera, azioni e pochissimo dialogo. Spesso 20-40 pagine.",
+      "- **Sceneggiatura**: scene, azione e dialoghi completi.",
+      "**Cartella**: in Italia vale 1.800 battute, spazi compresi (30 righe da 60). Molti regolamenti contano così, non in pagine.",
+      "**Differenze tra Paesi**: in Italia il soggetto è un’opera riconosciuta, con un proprio autore nei titoli e per legge. Negli Stati Uniti il corrispondente è la `story`, e `treatment` indica testi di lunghezza molto variabile, anche solo di due pagine. Se ti chiedono un «treatment», domanda quante pagine.",
+      "**Esempio** (dicembre 2026): il Premio Solinas chiede ai finalisti una scaletta di almeno 40 punti. Le lunghezze cambiano a ogni edizione: leggi sempre il bando."
+    ]
+  },
+  "g-lunghezza": {
+    "title": "Quante pagine deve avere un copione",
+    "keys": "lunghezza quante pagine durata lungometraggio film pagine minime massime troppo lungo copione corto numero scene quante scene",
+    "q": [
+      "quante pagine deve avere una sceneggiatura",
+      "quanto è lungo un copione",
+      "il mio copione è troppo lungo",
+      "quante scene ha un film"
+    ],
+    "short": "Per un lungometraggio, di solito 90-120 pagine: commedia e horror verso 90-100, dramma verso 110-120. Sopra le 120 chi legge parte prevenuto, soprattutto se non ti conosce.",
+    "body": [
+      "**Nei copioni analizzati** la metà centrale sta tra 94 e 126 pagine, con il centro a 109. Le scene sono di solito tra 75 e 163, il centro a 120. Molti sono copioni di produzione di film già finanziati: chi esordisce ha meno margine.",
+      "- **Lungometraggio**: 90-120 pagine.",
+      "- **Episodio da un’ora**: 45-63. **Commedia da mezz’ora**: 22-35. Vedi «Serie TV: atti, teaser, tag».",
+      "- **Cortometraggio**: quante ne servono, meglio sotto le 15.",
+      "**Dove vale**: il numero di pagine ha senso solo con l’impaginazione standard. ScripToti usa il foglio A4, che contiene qualche riga più del Letter americano: lo stesso testo negli Stati Uniti risulta un po’ più lungo.",
+      "**Eccezione**: contano la reputazione e il genere. Un’epopea storica supera spesso le 130 pagine; un film quasi muto può averne 60.",
+      "**Concorsi**: il limite è scritto nel regolamento. Un esempio: le regole 2024 della borsa Nicholl dell’Academy ammettevano da 70 a 160 pagine."
+    ]
+  },
+  "g-minuto": {
+    "title": "Una pagina vale un minuto?",
+    "keys": "una pagina un minuto durata cronometrare tempo pagina minuto stimare durata del film",
+    "q": [
+      "una pagina vale davvero un minuto",
+      "come calcolo la durata del film",
+      "quanto dura una pagina di dialogo"
+    ],
+    "short": "È una media utile su un copione intero, falsa su una pagina sola. Il dialogo veloce dura meno di un minuto a pagina, l’azione descritta in poche parole molto di più.",
+    "body": [
+      "**Da dove viene**: dall’impaginazione americana, con un carattere a larghezza fissa e margini fissi. Per questo cambiare font o margini rende il conto inutile.",
+      "- **Dialogo serrato**: anche 40 secondi a pagina.",
+      "- **Azione, battaglie, paesaggi**: una riga può valere minuti.",
+      "- **Animazione televisiva**: spesso quasi due pagine per ogni minuto finito.",
+      "**Per avere una stima vera**: leggi il copione ad alta voce con un cronometro, recitando le pause e immaginando le azioni. Sul set lo fa chi si occupa dell’edizione: si chiama prelettura o cronometraggio.",
+      "**Dove vale**: nel formato a due colonne il rapporto è un altro. In Giappone, dove si scrive su fogli quadrettati, si contano i caratteri: di solito circa 400 per un minuto."
+    ]
+  },
+  "g-spec": {
+    "title": "Spec script, copione da leggere e copione di produzione",
+    "keys": "spec script shooting script copione di produzione prima stesura versione da leggere definitiva bianca lavorazione differenza",
+    "q": [
+      "cos è uno spec script",
+      "cos è uno shooting script",
+      "differenza tra spec e shooting script",
+      "cosa cambia nel copione di produzione"
+    ],
+    "short": "Lo spec script è scritto di propria iniziativa per essere letto e venduto: niente numeri di scena, niente tecnica. Lo shooting script è lo stesso testo approvato e bloccato per le riprese, con numeri, revisioni e pagine aggiunte.",
+    "body": [
+      "- **Spec script**: nessuno l’ha commissionato. Deve scorrere. Senza numeri di scena, senza (CONTINUED), con pochissime transizioni.",
+      "- **Copione su commissione**: stesso aspetto, ma con versioni e scadenze da contratto.",
+      "- **Shooting script** (copione di produzione, o definitivo): scene numerate, pagine e scene bloccate, modifiche segnate. È un documento di lavoro per tutti i reparti.",
+      "**Trappola frequente**: i copioni che si trovano in rete sono quasi sempre di produzione o trascrizioni. Imitarne i numeri e le sigle in una prima stesura è un errore da principianti. Tra quelli analizzati, circa tre su dieci hanno le scene numerate.",
+      "**In televisione** «spec» può indicare anche l’episodio di prova scritto per una serie che esiste già.",
+      "**Dove vale**: il mercato degli spec è soprattutto americano. In Italia e in gran parte d’Europa si parte più spesso da un soggetto, e la sceneggiatura si scrive dopo l’opzione o con un fondo di sviluppo.",
+      "In ScripToti passi alla fase di produzione chiudendo il lucchetto: vedi «Bloccare pagine e scene (1A, 2B…)»."
+    ]
+  },
+  "g-numeri": {
+    "title": "Quando numerare le scene",
+    "keys": "numerare scene numeri di scena prima stesura quando numerazione spec produzione lettere 12a",
+    "q": [
+      "devo numerare le scene nella prima stesura",
+      "quando si numerano le scene",
+      "perché le scene hanno le lettere"
+    ],
+    "short": "Nella stesura da leggere no. Si numerano quando il copione passa alla lavorazione, e da quel momento i numeri non cambiano più: le scene aggiunte prendono una lettera.",
+    "body": [
+      "**Perché aspettare**: un numero serve al piano di lavorazione, ai costumi, al suono, al montaggio. Finché sposti le scene, un numero che cambia crea solo confusione.",
+      "**Perché non cambia più**: se la scena 40 diventa la 41, tutti i fogli già stampati sono sbagliati. Per questo tra la 40 e la 41 nasce la **40A**, e una scena tolta lascia il suo posto vuoto.",
+      "**Dove vale**: è la prassi americana. In Italia e in Francia le scene si numerano spesso già dalle prime stesure, perché se ne parla in riunione per numero. Negli Stati Uniti in uno spec script i numeri sono considerati fuori posto.",
+      "**Eccezione**: chi autoproduce può numerare quando vuole, purché li blocchi prima di distribuire il copione alla troupe.",
+      "In ScripToti: [[Alt+Shift+N]] mostra o nasconde i numeri senza toccare il testo. Il lucchetto li blocca."
+    ]
+  },
+  "g-colori": {
+    "title": "Colori delle revisioni e pagine A",
+    "keys": "colori revisione pagine colorate blu rosa giallo verde goldenrod buff salmon cherry asterisco asterischi pagine aggiunte sostituire pagine revision colors",
+    "q": [
+      "colori delle pagine di revisione",
+      "in che ordine vanno i colori delle revisioni",
+      "cosa sono le pagine a",
+      "a cosa servono gli asterischi a margine"
+    ],
+    "short": "Dopo il blocco, ogni giro di modifiche esce su carta di un colore diverso: bianco, blu, rosa, giallo, verde, goldenrod, buff, salmon, cherry. Si distribuiscono solo le pagine cambiate.",
+    "body": [
+      "**Ordine più usato negli Stati Uniti**: bianco, blu, rosa, giallo, verde, goldenrod (ocra), buff (camoscio), salmon (salmone), cherry (ciliegia). Poi si ricomincia: secondo blu, secondo rosa…",
+      "**A che cosa serve**: chi ha il copione in mano vede subito se ha l’ultima versione. Un asterisco a margine indica la riga cambiata.",
+      "**Pagine A**: se la pagina 12 si allunga, il testo in più va in 12A, così la 13 resta la 13.",
+      "**Dove vale**: Stati Uniti e produzioni internazionali. Alcune serie usano un ordine proprio, e nel Regno Unito la sequenza può cambiare. In Italia spesso bastano versione e data. L’ordine giusto è quello scritto dalla produzione.",
+      "**Oggi** il copione viaggia in PDF: il colore si mette nell’intestazione o come sfondo, ma il principio resta.",
+      "In ScripToti le righe cambiate hanno una **banda grigia** al posto dell’asterisco, e puoi esportare le **sole pagine segnate**. Il colore della carta non è gestito: lo scegli in stampa. Vedi «Revisioni: lucchetto, evidenziatore e gomma»."
+    ]
+  },
+  "g-omitted": {
+    "title": "OMITTED, TAGLIATA e scene spostate",
+    "keys": "omitted omessa tagliata scena eliminata scena tolta scena spostata numero mancante",
+    "q": [
+      "cosa vuol dire omitted",
+      "come segno una scena tagliata",
+      "cosa succede al numero di una scena eliminata",
+      "come sposto una scena in produzione"
+    ],
+    "short": "OMITTED (in italiano OMESSA o TAGLIATA) tiene il posto di una scena tolta quando i numeri sono bloccati. Così nessuno la cerca pensando a un errore di stampa.",
+    "body": [
+      "**Regola**: il numero di una scena tolta **non si riusa** in quel copione. Se tornasse su una scena diversa, spoglio e materiale girato si confonderebbero.",
+      "**Scena spostata**: la prassi più sicura è segnare la vecchia come omessa e dare alla nuova posizione un numero nuovo con la lettera.",
+      "**Scena ripristinata**: riprende il suo numero di prima.",
+      "**Prima del blocco** non serve niente di tutto questo: cancelli la scena e basta.",
+      "In ScripToti, col lucchetto chiuso, al posto della scena cancellata compare da sola la riga «34 TAGLIATA», sullo schermo e nel PDF."
+    ]
+  },
+  "g-courier": {
+    "title": "Perché Courier 12, margini, A4 e Letter",
+    "keys": "courier 12 font carattere tipo di carattere macchina da scrivere margini a4 letter formato carta standard monospazio",
+    "q": [
+      "perché courier 12",
+      "posso usare un altro font",
+      "formato a4 o letter",
+      "che margini si usano",
+      "che carattere si usa per le sceneggiature"
+    ],
+    "short": "Courier 12 ha caratteri tutti larghi uguale: dieci per pollice, come la macchina da scrivere. Rende le pagine confrontabili tra loro. In Europa si usa il foglio A4, negli Stati Uniti il Letter.",
+    "body": [
+      "**Regola** per chi invia un copione: Courier (o un gemello come Courier Prime) corpo 12. È anche ciò che chiedono molti concorsi, compresa la borsa Nicholl.",
+      "- **Margine sinistro più largo**: circa 3,8 cm (1,5 pollici) nello standard americano, per i fermacampioni.",
+      "- **Dialogo**: una colonna stretta al centro, circa 35 caratteri.",
+      "- **Letter** (21,6 × 27,9 cm) è più largo e più corto dell’**A4** (21 × 29,7 cm). Un PDF A4 letto negli Stati Uniti non è un problema; stampato può risultare ridotto.",
+      "**Mai** stringere margini, interlinea o carattere per guadagnare pagine: chi legge copioni lo nota subito.",
+      "**Eccezione**: soggetti, trattamenti e bibbie di serie si scrivono con un carattere qualsiasi, purché leggibile.",
+      "ScripToti usa già carattere a larghezza fissa, foglio A4 e margini standard: vedi «Imposta pagina e margini». Il formato Letter oggi non è disponibile."
+    ]
+  },
+  "g-consegna": {
+    "title": "Consegnare un copione",
+    "keys": "consegnare inviare mandare copione produttore agente concorso pdf nome del file controllo finale refusi contatti versione checklist",
+    "q": [
+      "come mando un copione a un produttore",
+      "cosa controllare prima di inviare",
+      "che formato mando",
+      "cosa scrivo nella pagina del titolo"
+    ],
+    "short": "Un PDF, pagina del titolo con titolo, autori, contatti e data della versione, niente numeri di scena se è una prima lettura. Poi una rilettura solo per i refusi.",
+    "body": [
+      "- **PDF**, mai un file modificabile, a meno che te lo chiedano.",
+      "- **Nome del file** chiaro: `Titolo - Cognome - 2026-12.pdf`.",
+      "- **Pagina del titolo**: titolo, «Scritto da», autori, eventuale opera di partenza, contatti. Niente immagini, citazioni o numeri di registrazione, salvo richiesta.",
+      "- **Concorsi anonimi**: togli i nomi dalla pagina del titolo **e dal nome del file**.",
+      "**Ultima rilettura**",
+      "- nomi scritti sempre nello stesso modo, luoghi compresi;",
+      "- ogni cambio di luogo o tempo con la sua intestazione;",
+      "- le prime dieci pagine senza un refuso: sono quelle che decidono se si continua;",
+      "- commenti ed evidenziazioni di lavoro fuori dal PDF.",
+      "In ScripToti aiutano **Aiuto → Controllo della sintassi**, **Vista → Ortografia** e **File → Esporta PDF**."
+    ]
+  },
+  "g-spoglio": {
+    "title": "Spoglio, ottavi di pagina e costi nascosti",
+    "keys": "spoglio ottavi di pagina breakdown piano di lavorazione produzione costi budget location comparse quanto costa una scena",
+    "q": [
+      "cos è lo spoglio",
+      "cosa sono gli ottavi di pagina",
+      "come legge il copione la produzione",
+      "come rendo il copione meno costoso"
+    ],
+    "short": "Lo spoglio elenca scena per scena tutto ciò che serve: personaggi, comparse, oggetti, mezzi, effetti. La lunghezza di ogni scena si misura in ottavi di pagina, per stimare quanto si gira al giorno.",
+    "body": [
+      "**Ottavi**: la pagina si divide idealmente in otto strisce, circa 2,5 cm l’una. Una scena di mezza pagina è 4/8; una brevissima vale comunque 1/8.",
+      "**Che cosa pesa di più**: notti in esterno, bambini e animali, folle, acqua, veicoli in movimento, epoche storiche, e ogni **cambio di luogo**.",
+      "**Come alleggerire senza cambiare la storia**",
+      "- unisci due luoghi che fanno lo stesso lavoro;",
+      "- chiediti se la notte è necessaria;",
+      "- sposta un evento grande fuori campo, e racconta la reazione;",
+      "- dai a un personaggio già presente la battuta di una parte minore.",
+      "**Quando pensarci**: non nella prima stesura, a meno che tu non scriva per un budget dichiarato. In riscrittura, sempre.",
+      "**Regola**: un nome solo per ogni luogo e per ogni oggetto importante. Lo spoglio si fa cercando le parole."
+    ]
+  },
+  "g-bibbia": {
+    "title": "Bibbia di serie, concept e pilota",
+    "keys": "bibbia di serie serie tv concept episodio pilota pilot stagione archi dei personaggi format showrunner",
+    "q": [
+      "cos è la bibbia di una serie",
+      "cosa va in una bibbia",
+      "cos è un episodio pilota",
+      "come presento una serie"
+    ],
+    "short": "La bibbia spiega come funziona la serie: mondo, tono, personaggi, motore degli episodi, sviluppo della stagione. Il pilota è il primo episodio scritto per intero, e dimostra che funziona.",
+    "body": [
+      "**Che cosa contiene di solito**",
+      "- logline e concept in una pagina;",
+      "- tono, genere, formato (quanti episodi, quanto lunghi);",
+      "- personaggi: che cosa vogliono, che cosa nascondono, come sono legati;",
+      "- **motore**: perché può esserci un episodio dopo l’altro;",
+      "- soggetti brevi degli episodi e arco della stagione; un’idea per le successive.",
+      "**Lunghezza**: da 5 a 30 pagine. Per una prima presentazione, meglio corta.",
+      "**Dove vale**: in Italia e in Europa la bibbia si consegna spesso **prima** delle sceneggiature e serve a ottenere lo sviluppo. Negli Stati Uniti pesa di più il pilota scritto, accompagnato da un `pitch deck`; `series bible` indica anche il documento interno che tiene la continuità di una serie in corso.",
+      "**Errore frequente**: raccontare solo il passato del mondo. Chi legge vuole sapere che cosa succede **ogni settimana**."
+    ]
+  },
+  "g-agente": {
+    "title": "Farsi leggere: agenti, produttori, concorsi",
+    "keys": "agente agenzia agenti trovare rappresentanza produttore proporre vendere copione mail di presentazione query contatti esordiente primo lavoro mercato",
+    "q": [
+      "come trovo un agente",
+      "come vendo una sceneggiatura",
+      "a chi mando il mio copione",
+      "come contatto un produttore",
+      "serve un agente"
+    ],
+    "short": "Prima serve un copione finito e riscritto, meglio due. Poi una mail breve, mandata a chi ha già fatto cose simili. Concorsi, laboratori e corti girati aprono più porte di un invio a cento indirizzi.",
+    "body": [
+      "- **Copione pronto**: la richiesta più comune, dopo un sì, è «che altro hai?».",
+      "- **La mail**: chi sei in una riga, logline, perché proprio a loro, disponibilità a mandare il testo. Niente allegati non richiesti: molte società li cancellano senza aprirli, anche per evitare accuse di plagio.",
+      "- **A chi**: leggi i titoli di coda dei film vicini al tuo e segna produzioni, delegati e autori.",
+      "- **Concorsi e laboratori**: contano quelli con una giuria riconoscibile e incontri con produttori. Diffida di chi chiede quote alte e promette lettori «importanti» senza nomi.",
+      "**Dove vale**: negli Stati Uniti `agent` e `manager` sono figure diverse, il primo tratta i contratti, il secondo segue la carriera, e molte società leggono solo copioni inviati da loro. In Italia le agenzie sono meno numerose e il contatto diretto con la produzione è più frequente.",
+      "**Regola**: chi rappresenta guadagna una percentuale sui tuoi compensi, di solito il 10 per cento. Se ti chiede denaro in anticipo per leggere o rappresentarti, lascia perdere.",
+      "Prima di firmare un’opzione o una cessione fai leggere il contratto a chi conosce il diritto d’autore: durata, compenso, che cosa succede se il film non si fa."
+    ]
+  },
+  "g-crediti": {
+    "title": "Firme: soggetto di, sceneggiatura di, scritto da",
+    "keys": "firma firme crediti autore autori soggetto di sceneggiatura di scritto da written by screenplay by story by ampersand and coautori diritto d autore",
+    "q": [
+      "differenza tra scritto da e sceneggiatura di",
+      "cosa vuol dire la e commerciale nei crediti",
+      "come firmo un copione scritto in due",
+      "chi è autore di un film in italia"
+    ],
+    "short": "«Scritto da» unisce soggetto e sceneggiatura. Se sono di persone diverse si separano: «Soggetto di», «Sceneggiatura di». Nei crediti americani «&» indica una coppia che scrive insieme, «and» persone che hanno lavorato in momenti diversi.",
+    "body": [
+      "- **Scritto da** (`Written by`): stessa firma per storia e sceneggiatura.",
+      "- **Soggetto di** (`Story by`) e **Sceneggiatura di** (`Screenplay by`): firme separate.",
+      "- **Tratto da** (`Based on`): opera di partenza, con titolo e autore.",
+      "**Stati Uniti**: per i film sotto contratto WGA la firma finale la decide il sindacato, con regole proprie. «Anna Rossi **&** Ugo Bianchi» sono una squadra; «Anna Rossi **and** Ugo Bianchi» hanno scritto separatamente.",
+      "**Italia**: la legge sul diritto d’autore (633/1941, articolo 44) considera coautori di un’opera cinematografica chi ha scritto il soggetto, chi ha scritto la sceneggiatura, chi ha composto la musica e chi ha diretto il film. La distinzione tra «&» e «e» non ha un valore codificato.",
+      "**Consiglio pratico**: se scrivete in due, mettete per iscritto **prima** le quote e che cosa succede se una persona lascia. Per un contratto serve chi si occupa di diritto d’autore: questa voce dà solo un orientamento."
+    ]
+  },
+  "g-siae": {
+    "title": "Proteggere un’opera: SIAE e altri depositi",
+    "keys": "siae deposito depositare opera inedita proteggere tutela plagio diritto d autore registrare copyright data certa wga registry registro pubblico generale",
+    "q": [
+      "come deposito la sceneggiatura in siae",
+      "come proteggo il mio copione",
+      "devo depositare il soggetto",
+      "quanto costa il deposito siae",
+      "come dimostro che l ho scritto io"
+    ],
+    "short": "Il diritto d’autore nasce quando scrivi, senza registrare nulla. Il deposito serve a provare che in una certa data l’opera esisteva. In Italia il più usato è quello delle opere inedite della SIAE, valido cinque anni e rinnovabile.",
+    "body": [
+      "**SIAE, opere inedite**: aperto anche a chi non è iscritto. A dicembre 2026 la pagina ufficiale indica 72 € per chi è associato, 144 € per gli altri, 288 € per le società. Dura cinque anni. Controlla su `siae.it` prima di pagare: tariffe e modalità cambiano.",
+      "**Che cosa prova**: che quel testo esisteva a quella data. Non prova da solo chi l’ha scritto né quanto è originale.",
+      "**Alternative per avere una data certa**: marca temporale digitale, posta elettronica certificata inviata a sé stessi, servizi privati di deposito. Il Registro pubblico generale tenuto dal Ministero della Cultura segue regole proprie ed è pensato per le opere pubblicate.",
+      "**Stati Uniti**: il `Copyright Office` è la registrazione che conta in tribunale; il registro WGA prova soltanto una data.",
+      "**Le idee non si proteggono**, la forma sì: più il testo è sviluppato, più è difendibile.",
+      "**Abitudine utile**: tieni le versioni datate e le email di invio. In una disputa contano quanto un deposito.",
+      "Questa voce dà un orientamento, non un parere legale."
+    ]
+  },
+  "g-bando": {
+    "title": "Bandi e fondi per la scrittura",
+    "keys": "bando bandi ministero mic contributi selettivi fondo finanziamento scrittura sviluppo premio solinas film commission europa creativa media cnc",
+    "q": [
+      "come si scrive per un bando del ministero",
+      "fondi per scrivere una sceneggiatura",
+      "cosa chiede il bando mic",
+      "che documenti servono per un bando"
+    ],
+    "short": "Il bando conta più di qualsiasi manuale: lunghezze, documenti e dichiarazioni si seguono alla lettera. In Italia il riferimento nazionale sono i contributi selettivi del Ministero della Cultura, linea scrittura.",
+    "body": [
+      "**Ministero della Cultura, contributi selettivi 2026, scrittura** (controllato a dicembre 2026): da 10.000 a 20.000 € per progetti originali o adattamenti in italiano, per opere sopra i 52 minuti. Due finestre nell’anno, a giugno e a ottobre. Testo ufficiale su `cinema.cultura.gov.it`.",
+      "**Attenzione all’IA**: il bando 2026 esclude i progetti di scrittura realizzati con sistemi di intelligenza artificiale e chiede una dichiarazione. Leggi quel punto prima di usare qualunque assistente sul testo.",
+      "**Altri canali**: film commission regionali, premi (per esempio il Solinas), fondi europei per lo sviluppo, di solito richiesti da una società di produzione.",
+      "**Francia**: il CNC ha un aiuto alla scrittura, su sinossi o trattamento, e uno alla riscrittura, su una sceneggiatura completa in francese.",
+      "**Come si scrive un dossier che regge**",
+      "- la nota d’autore dice **perché questa storia e perché tu**, non riassume la trama;",
+      "- i documenti raccontano lo **stesso** film: stessi nomi, stesso finale, stesso tono;",
+      "- rispetta il limite di pagine: una pagina in più può escluderti;",
+      "- prepara tutto una settimana prima: i portali rallentano nelle ultime ore."
+    ]
+  },
+  "g-ia": {
+    "title": "Intelligenza artificiale e sceneggiatura",
+    "keys": "intelligenza artificiale ia ai chatgpt claude generativa scrivere con assistente dichiarare autore wga regole",
+    "q": [
+      "posso usare l intelligenza artificiale per scrivere",
+      "devo dichiarare l uso dell ia",
+      "chatgpt può essere autore",
+      "regole wga sull ia"
+    ],
+    "short": "Dipende da chi riceve il testo. Bandi, concorsi e contratti possono vietarla o chiedere una dichiarazione. In generale un sistema di IA non può risultare autore. Chiedi prima di consegnare.",
+    "body": [
+      "**Stati Uniti**: il contratto WGA dal 2023, confermato nel rinnovo 2026-2030, dice che un’IA non può essere considerata autore e che la produzione deve dichiarare se ti consegna materiale generato. Chi scrive può usarla solo con il consenso della società, e non può esservi obbligato.",
+      "**Italia**: il bando 2026 del Ministero della Cultura esclude i progetti di scrittura realizzati con l’IA. Le regole dei premi variano.",
+      "**Una distinzione utile**, che però ogni regolamento può tracciare altrove: correggere refusi, cercare informazioni o controllare la coerenza è diverso dal far generare scene e battute.",
+      "**Tre precauzioni**",
+      "- tieni le versioni datate: dimostrano il tuo lavoro;",
+      "- non incollare testi altrui o sotto contratto in servizi esterni senza permesso;",
+      "- se hai un dubbio, dichiara: una falsa dichiarazione costa più del dubbio.",
+      "«Chiedi a ScripToti» **non usa intelligenza artificiale**: cerca nel manuale sul tuo dispositivo e non manda a nessuno né la domanda né il copione."
+    ]
+  },
+  "g-usa-mondo": {
+    "title": "Stati Uniti e resto del mondo: che cosa cambia",
+    "keys": "differenza americana italiana europea stati uniti usa resto del mondo italia europa paesi internazionale standard hollywood copione inglese giappone spagna germania",
+    "q": [
+      "che differenza c è tra sceneggiatura americana e italiana",
+      "come si scrive una sceneggiatura in altri paesi",
+      "il formato americano vale anche in italia",
+      "devo scrivere int est in italiano o in inglese"
+    ],
+    "short": "L’impaginazione americana è ormai la più usata quasi ovunque, Italia compresa. Cambiano soprattutto i documenti che precedono il copione, i numeri di scena, il foglio e il peso dato alla pagina scritta.",
+    "body": [
+      "**Uguale quasi dappertutto**: intestazione con interno o esterno, luogo e momento; azione al presente; dialogo in colonna centrale.",
+      "**Che cosa cambia**",
+      "- **Da dove si parte**: negli Stati Uniti spesso da una sceneggiatura già scritta; in Italia e in Europa da un soggetto o da un trattamento, con fondi pubblici e coproduzioni.",
+      "- **Numeri di scena**: negli Stati Uniti solo in produzione; in Italia e in Francia spesso da subito.",
+      "- **Foglio**: Letter negli Stati Uniti e in Canada, A4 quasi ovunque altrove.",
+      "- **Descrizione**: più asciutta negli Stati Uniti, più libera nel cinema d’autore europeo.",
+      "- **Firma del regista**: in Europa chi dirige partecipa spesso alla scrittura e la pagina può contenere più indicazioni.",
+      "**Le sigle negli altri Paesi**: Francia `INT. / EXT.` con `JOUR / NUIT`; Spagna `INT. / EXT.` con `DÍA / NOCHE`; Germania `INNEN / AUSSEN` con `TAG / NACHT`; Italia `INT. / EST.` con `GIORNO / NOTTE`.",
+      "**Giappone**: la tradizione è diversa, con testo verticale su fogli quadrettati, una riga che indica il luogo, le azioni rientrate e i nomi sopra le battute.",
+      "**Quale usare**: la lingua e le sigle di chi leggerà. Non mescolare `EXT.` e `GIORNO` nello stesso copione, a meno che la produzione lo faccia."
+    ]
+  },
+  "g-due-colonne": {
+    "title": "Formato all’italiana, alla francese, all’americana",
+    "keys": "formato italiana due colonne francese americana impaginazione colonna sinistra destra visivo sonoro desueto audiovisivo pubblicità a/v",
+    "q": [
+      "cos è il formato all italiana a due colonne",
+      "cos è la sceneggiatura alla francese",
+      "differenza tra formato italiano francese e americano",
+      "come scrivo un copione a due colonne"
+    ],
+    "short": "All’italiana: due colonne, a sinistra ciò che si vede e a destra ciò che si sente. Alla francese: azione a tutta pagina e dialoghi a destra. All’americana: azione a tutta pagina e dialoghi al centro. Oggi si usa quasi solo l’ultimo.",
+    "body": [
+      "**All’italiana**: la pagina è divisa a metà. A sinistra luoghi e azioni, a destra dialoghi, rumori e musica. Tradizionalmente ogni scena comincia su una pagina nuova.",
+      "> INT. CASA - GIORNO |\n>                    |\n> Rosa apre          | Campane.\n> la finestra.       |\n>                    | ROSA\n>                    | Già l’una.",
+      "**Alla francese**: descrizione a tutta larghezza, dialoghi in una colonna spostata a destra. Le fonti non la descrivono tutte allo stesso modo.",
+      "**All’americana**: quella di ScripToti e di quasi tutti i programmi.",
+      "**Perché le due colonne sono sparite**: occupano molta carta, si leggono a salti e non danno l’equivalenza tra pagina e minuto. Hanno però un pregio: mostrano insieme immagine e suono.",
+      "**Dove vivono ancora**: pubblicità, video aziendali, documentari e servizi televisivi, col nome di copione **A/V**.",
+      "ScripToti non impagina a due colonne: per un copione A/V usa una tabella in un programma di scrittura."
+    ]
+  },
+  "g-regno-unito": {
+    "title": "Regno Unito",
+    "keys": "regno unito inglese britannico bbc uk inghilterra copione inglese studio giorno 1 day 1 teatro di posa",
+    "q": [
+      "come si scrive una sceneggiatura per la bbc",
+      "formato britannico",
+      "differenze tra copione inglese e americano",
+      "cosa vuol dire day 1 nell intestazione"
+    ],
+    "short": "Per cinema e fiction si usa l’impaginazione americana su foglio A4. Le sitcom girate in studio e la radio hanno formati propri. I lettori sono tolleranti sul formato, molto meno sulla chiarezza.",
+    "body": [
+      "- **Fiction e cinema**: stesso aspetto del copione americano, ortografia britannica.",
+      "- **Giorno della storia**: in televisione dopo il momento si trova spesso un numero, `DAY 1`, `NIGHT 3`: indica quale giorno del racconto è, e serve a costumi e trucco. È utile anche in Italia, in fase di produzione.",
+      "> INT. BAKERY - DAY 2",
+      "- **Atti**: gli episodi del servizio pubblico non hanno interruzioni pubblicitarie, quindi spesso non hanno atti segnati.",
+      "- **Sitcom in studio**: formato più largo, con spazio per le note delle macchine da presa. Vedi «Sitcom: una macchina o più macchine».",
+      "- **Radio**: impaginazione del tutto diversa. Vedi «Radio e podcast».",
+      "**Invio**: BBC Writers accetta copioni solo durante finestre annunciate, con numero minimo di pagine e regole proprie. Controlla il sito prima di preparare il file."
+    ]
+  },
+  "g-francia": {
+    "title": "Francia",
+    "keys": "francia francese cnc scenario sequenza séquence continuité dialoguée jour nuit coproduzione",
+    "q": [
+      "come si scrive una sceneggiatura in francia",
+      "cosa vuol dire continuité dialoguée",
+      "coproduzione con la francia"
+    ],
+    "short": "La sceneggiatura completa si chiama continuité dialoguée e le scene, chiamate spesso «séquences», sono di solito numerate da subito. L’aspetto è vicino a quello americano, con una scrittura più libera.",
+    "body": [
+      "> 12. INT. CUISINE - NUIT\n>\n> Odile rince un seul verre.",
+      "- **Synopsis, traitement, scénario**: gli stessi passaggi italiani, con nomi simili e usi diversi.",
+      "- **Séquence**: qui equivale spesso alla singola scena, mentre in italiano «sequenza» indica un gruppo di scene. In una coproduzione chiaritelo subito.",
+      "- **Note d’intention**: la nota d’autore ha un peso notevole nei dossier.",
+      "**Fondi**: il CNC distingue l’aiuto alla scrittura (sinossi, sinossi sviluppata o trattamento) da quello alla riscrittura (copione completo). Il testo va presentato in francese.",
+      "In ScripToti il numero si scrive in fondo, tra `#`: `INT. CUISINE - NUIT #12#`."
+    ]
+  },
+  "g-storia": {
+    "title": "Come è cambiato il copione: dagli anni Dieci a oggi",
+    "keys": "storia del copione evoluzione anni trenta 30 quaranta 40 cinquanta muto continuity script ince studio system master scene epoca storico vecchie sceneggiature",
+    "q": [
+      "come scrivevano le sceneggiature negli anni 30",
+      "storia della sceneggiatura",
+      "cos è un continuity script",
+      "cos è il formato master scene",
+      "perché i vecchi copioni sono diversi"
+    ],
+    "short": "Nel muto il copione era un elenco numerato di inquadrature. Negli anni Trenta e Quaranta gli studi aggiunsero i dialoghi e mantennero la tecnica. Dagli anni Sessanta si affermò la pagina di oggi, organizzata per scene e senza indicazioni di ripresa.",
+    "body": [
+      "- **1900-1910**: scenari di poche righe, una per quadro.",
+      "- **Anni Dieci e Venti**: il **continuity script**, legato al nome del produttore Thomas Ince. Ogni inquadratura numerata, con didascalie e indicazioni per il set. Serve a pianificare e a controllare i costi.",
+      "- **Dal 1927**: arriva il sonoro. Per qualche anno convivono impaginazioni diverse, alcune a colonne, altre prese dal teatro.",
+      "- **Anni Trenta-Cinquanta**: gli studi americani usano sia copioni per scene sia copioni con le inquadrature: `MED. SHOT`, `CLOSEUP`, `DISSOLVE TO:` quasi a ogni passaggio.",
+      "> 47   MED. SHOT - AT THE BAR\n>\n>      Harriet slides the glass back.",
+      "- **Dopo gli studi**: il copione deve convincere finanziatori e interpreti, quindi diventa più leggibile. Si afferma il **master scene**: una scena, un’intestazione, nessuna inquadratura. Gli storici non concordano su una data precisa.",
+      "- **Dagli anni Ottanta**: i programmi di scrittura fissano margini e stili. Fountain, il formato di ScripToti, è del 2012.",
+      "**In Italia** la sceneggiatura a due colonne resta comune per decenni, accanto a versioni scritte a molte mani, finché prevale l’impaginazione americana.",
+      "**Se scrivi oggi** prendi dai copioni d’epoca la drammaturgia, non la grafica."
+    ]
+  },
+  "g-serie": {
+    "title": "Serie TV: atti, teaser, tag",
+    "keys": "serie tv televisione episodio atti atto teaser cold open tag streaming pubblicità interruzioni un ora mezz ora drama pagine",
+    "q": [
+      "come formatto una serie tv con atti e teaser",
+      "quante pagine ha un episodio",
+      "cos è un cold open",
+      "cos è il teaser",
+      "nello streaming servono gli atti"
+    ],
+    "short": "Nella televisione americana con pubblicità l’episodio si divide in teaser, 4 o 5 atti e un tag, scritti al centro della pagina. Nello streaming e in gran parte d’Europa gli atti spesso non si segnano, ma le svolte restano.",
+    "body": [
+      "> > **TEASER** <\n>\n> INT. PRONTO SOCCORSO - NOTTE\n>\n> Una barella senza paziente.\n>\n> > **FINE TEASER** <\n>\n> ===\n>\n> > **ATTO PRIMO** <",
+      "- **Teaser** o cold open: 2-4 pagine prima della sigla. Pone la domanda dell’episodio.",
+      "- **Atti**: ognuno finisce su una svolta che fa tornare dopo la pubblicità. Ogni atto comincia su una pagina nuova.",
+      "- **Tag**: una o due pagine dopo il finale.",
+      "**Lunghezze orientative**: un’ora, 45-63 pagine; mezz’ora, 22-35. La televisione con pubblicità sta verso il basso, lo streaming verso l’alto.",
+      "**Dove vale**: in Italia un episodio di prima serata può durare 50 minuti o arrivare a 100; chiedi sempre alla produzione minutaggio e numero di pagine.",
+      "**Titolo**: nella pagina del titolo vanno il nome della serie, il titolo e il numero dell’episodio: `Episodio 103` vuol dire prima stagione, terzo episodio.",
+      "In ScripToti gli atti si scrivono tra `>` e `<`, e `===` apre una pagina nuova."
+    ]
+  },
+  "g-sitcom": {
+    "title": "Sitcom: una macchina o più macchine",
+    "keys": "sitcom multicamera multi camera single camera più macchine da presa pubblico in studio risate commedia mezz ora azione maiuscolo interlinea doppia",
+    "q": [
+      "come scrivo una sitcom multicamera",
+      "differenza tra single camera e multicamera",
+      "perché nelle sitcom l azione è in maiuscolo"
+    ],
+    "short": "La sitcom girata come un film (single camera) usa il formato normale. Quella girata in studio con più macchine ha un formato suo: azione tutta in maiuscolo, dialoghi a interlinea doppia, entrate e uscite sottolineate, e quasi il doppio delle pagine.",
+    "body": [
+      "**Più macchine da presa** (multicamera)",
+      "- azione in **MAIUSCOLO**, così si distingue subito dalle battute;",
+      "- dialoghi a **interlinea doppia**, per annotare le modifiche durante le prove;",
+      "- entrate, uscite e grandi movimenti **sottolineati**;",
+      "- spesso, sotto l’intestazione, l’elenco dei personaggi presenti;",
+      "- pochi luoghi fissi, scene lunghe, scene indicate con una lettera.",
+      "> INT. SALOTTO - SERA\n>\n> !NANDO ENTRA CON UNA TORTA. LA NASCONDE DIETRO LA SCHIENA.\n>\n> NANDO\n> Non ho niente dietro la schiena.",
+      "**Lunghezza**: 40-60 pagine per lo stesso tempo che in single camera ne prende 22-35.",
+      "**Abitudine**: ogni serie ha il suo modello. Se scrivi per una serie che esiste, procurati un copione vero e copia quello.",
+      "ScripToti impagina in formato cinema: l’interlinea doppia dei soli dialoghi non è disponibile. Per l’azione in maiuscolo metti `!` davanti, così non viene presa per un personaggio."
+    ]
+  },
+  "g-animazione": {
+    "title": "Animazione",
+    "keys": "animazione cartone animato cartoni film animato storyboard animatic voci doppiatori serie animata bambini",
+    "q": [
+      "come scrivo un cartone animato",
+      "differenze tra animazione e dal vero",
+      "quante pagine per un film di animazione"
+    ],
+    "short": "Il formato è lo stesso, ma si descrive di più: nulla esiste finché qualcuno non lo disegna. Espressioni, gag e gesti vanno scritti. Nelle serie televisive una pagina vale spesso circa mezzo minuto.",
+    "body": [
+      "- **Più azione visiva**: nel film dal vero un attore riempie il silenzio, qui lo si progetta.",
+      "- **Gag precise**: preparazione, attesa, esito. Il tempo comico sta nella pagina.",
+      "- **Versi e reazioni** (sospiri, sforzi, risate) si scrivono, perché vanno registrati.",
+      "- **Voci registrate prima**: battute chiare anche fuori contesto, con una parentetica quando serve.",
+      "> EST. TETTO - NOTTE\n>\n> Una lumaca con lo zaino misura la grondaia. Tre passi avanti. Uno scivolone lungo quanto i tre passi.\n>\n> LUMACA\n> (sforzo)\n> Nngh!",
+      "**Lunghezza**: i lungometraggi stanno di solito vicino a una pagina per minuto, spesso con copioni più corti di quelli dal vero. Per le serie le fonti danno valori diversi, tra una pagina e mezza e due per minuto: prendi come misura un episodio esistente.",
+      "**Processo**: dopo il copione vengono storyboard e animatic, e la storia si riscrive molto lì. Alcuni studi partono dallo storyboard e il copione nasce dopo."
+    ]
+  },
+  "g-corto": {
+    "title": "Cortometraggio",
+    "keys": "cortometraggio corto breve short film festival pochi minuti idea semplice",
+    "q": [
+      "come scrivo un cortometraggio",
+      "quante pagine per un corto",
+      "quanto dura un corto"
+    ],
+    "short": "Un’idea, uno o due personaggi, un solo cambiamento. Meglio sotto le 10-15 pagine: i festival mettono limiti di durata e un corto breve entra più facilmente in programma.",
+    "body": [
+      "- **Parti tardi**: la situazione deve essere chiara nella prima pagina.",
+      "- **Un solo rovesciamento**: il finale non deve per forza sorprendere, deve cambiare il senso di quello che abbiamo visto.",
+      "- **Un limite come motore**: un luogo, un oggetto, un’ora precisa. Aiuta la storia e il budget.",
+      "- **Pochi dialoghi**: gira bene anche nei festival di altri Paesi.",
+      "**Durata**: molti festival fissano il massimo a 15, 20 o 30 minuti, qualcuno a 40. Controlla il regolamento prima di scrivere.",
+      "**Errore frequente**: il corto come riassunto o prologo di un lungometraggio. Deve stare in piedi da solo.",
+      "**Eccezione**: se serve come prova per ottenere un film lungo (`proof of concept`), scegli una scena intera con un inizio e una fine, non un trailer."
+    ]
+  },
+  "g-documentario": {
+    "title": "Documentario",
+    "keys": "documentario documentari reale intervista interviste voce narrante materiale d archivio repertorio docufiction dossier",
+    "q": [
+      "come si scrive un documentario",
+      "serve una sceneggiatura per il documentario",
+      "come indico un intervista",
+      "come indico il materiale d archivio"
+    ],
+    "short": "Prima delle riprese si scrivono soggetto, trattamento e nota di regia: chi seguiamo, dove, perché ora. Il copione vero nasce al montaggio, dal materiale girato e dalle trascrizioni.",
+    "body": [
+      "**Prima**: descrivi le scene che ti aspetti di trovare, al presente, e chiarisci che sono ipotesi. Un trattamento di documentario convince con le persone e con l’accesso che hai a loro.",
+      "**Dopo**: un copione di montaggio, con interviste, archivio e voce narrante.",
+      "> REPERTORIO - LA DIGA, 1961\n>\n> Operai salutano la cinepresa.\n>\n> BRUNA (V.O.)\n> Mio padre è il terzo da sinistra.",
+      "- **Intervista**: `INTERVISTA - BRUNA`, con la battuta sotto il nome.",
+      "- **Repertorio** (`STOCK FOOTAGE`, `ARCHIVE`): indica fonte e anno, perché va pagato.",
+      "- **Ricostruzioni**: segnalale sempre come tali.",
+      "**Abitudine**: molti copioni di documentario usano ancora due colonne, immagine e suono.",
+      "**Esempio** (edizione 2025): il Premio Solinas per il documentario chiedeva un trattamento da 5 a 13 cartelle."
+    ]
+  },
+  "g-radio": {
+    "title": "Radio e podcast",
+    "keys": "radio podcast radiodramma audio audiodramma effetti sonori rumori fx atmos solo voce",
+    "q": [
+      "come scrivo un podcast di fiction",
+      "come scrivo un radiodramma",
+      "come indico gli effetti sonori",
+      "formato per la radio"
+    ],
+    "short": "Esiste solo ciò che si sente. Le intestazioni diventano ambienti sonori, l’azione diventa effetti, e in ogni momento chi ascolta deve sapere chi parla e dove.",
+    "body": [
+      "- **Ambiente** (`ATMOS`): il suono che dice dove siamo.",
+      "- **Effetto** (`FX`, `EFFETTO:`): un’azione udibile.",
+      "- **Musica** (`GRAMS` nella tradizione britannica, `MUSICA:`).",
+      "- **Distanza dal microfono**: «vicino», «lontano», «si allontana». È l’equivalente dell’inquadratura.",
+      "> AMBIENTE: cella di un faro. Vento contro i vetri.\n>\n> EFFETTO: chiave che gira a vuoto.\n>\n> DELIA\n> (vicino)\n> Non è questa la chiave, Ettore.",
+      "**Regola**: fai pronunciare presto i nomi, e non mettere nella stessa scena più di tre o quattro voci simili.",
+      "**Evita** la battuta che descrive («Vedo che hai in mano una pistola»): trova un suono, o fai reagire l’altro.",
+      "**Dove vale**: la BBC ha una lunga tradizione e modelli propri; per i podcast non c’è uno standard e molti usano il formato cinema. Mezz’ora corrisponde in genere a circa 5.000 parole in inglese."
+    ]
+  }
+}

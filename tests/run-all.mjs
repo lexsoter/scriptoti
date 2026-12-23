@@ -8,6 +8,8 @@ tests.push('t_share_latency');
 tests.push('t_drive', 't_drive_share');
 tests.push('t_comments', 't_layout_046', 't_completion_tab', 't_bare_cue', 't_revision_mode');
 tests.push('t_deleted_blank', 't_view_filter_marked', 't_file_relink', 't_share_marks', 't_touch_marks');
+tests.push('t_heading_page_end');
+tests.push('t_guide');
 // The English texts inside index.html must match i18n/en-*.json.
 const i18n = spawnSync(process.execPath, ['../i18n/build.mjs', '--check'], { cwd: import.meta.dirname, stdio: 'inherit' });
 if (i18n.status !== 0) failed.push('traduzioni');

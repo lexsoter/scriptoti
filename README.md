@@ -74,8 +74,9 @@ The format is called **Fountain**: a simple, open way to write screenplays as te
 - **Comments, find and replace, renaming a character** throughout the script.
 - **Syntax check**: it warns you when something will not be read the way you meant, for example a scene heading that is not recognised.
 - **A complete manual** inside the program, in the **Help** menu, in English and Italian.
+- **A professional guide** to screenwriting, and **Ask ScripToti**: practice, exceptions, documents, history and differences between countries. It works offline, without AI, and says so when it does not know.
 
-## Limits and known issues (version 0.47.0)
+## Limits and known issues (version 0.48.0)
 
 ScripToti is young and changes often. This list is updated with each version.
 
@@ -92,6 +93,7 @@ ScripToti is young and changes often. This list is updated with each version.
 - On iPhone, Return after a character name sometimes led to Action instead of the dialogue line. Fixed in 0.36, still to be confirmed on a real device.
 - Version 0.39 scales the page and its text together. Zoom still needs confirmation on a real iPad.
 - In 0.47 the row of paragraph types on iPhone stays attached to the title bar, and highlighter and eraser work with a finger. Still to be confirmed on real devices.
+- In the guide, facts that change (fees, calls, contracts) were checked in December 2026, from summaries of the official pages: check them at the source before you rely on them.
 
 **Not there yet**
 
@@ -194,9 +196,10 @@ Il formato si chiama **Fountain**: un modo semplice e aperto di scrivere scenegg
 - **Commenti, cerca e sostituisci, cambio del nome di un personaggio** in tutto il copione.
 - **Controllo della sintassi**: ti avvisa quando qualcosa non verrà letto come pensavi, per esempio una scena non riconosciuta.
 - **Manuale completo** dentro il programma, nel menu **Aiuto**, in italiano e in inglese.
+- **Una guida professionale** alla sceneggiatura, con **Chiedi a ScripToti**: prassi, eccezioni, documenti, storia e differenze tra Paesi. Funziona senza internet e senza IA, e quando non sa una cosa lo dice.
 - **In italiano o in inglese**: il programma segue la lingua del browser; si cambia da **Vista → Lingua / Language**.
 
-## Limiti e problemi noti (versione 0.47.0)
+## Limiti e problemi noti (versione 0.48.0)
 
 ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 
@@ -213,6 +216,7 @@ ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 - Su iPhone, Invio dopo il nome di un personaggio a volte portava in Azione invece che alla battuta. Corretto nella 0.36, da confermare su un dispositivo vero.
 - Nella 0.39 lo zoom ridimensiona insieme la pagina e il testo. Serve ancora una prova su un iPad vero.
 - Nella 0.47 la barra dei tipi di paragrafo su iPhone resta attaccata alla barra del titolo, ed evidenziatore e gomma si usano col dito. Da confermare su dispositivi veri.
+- Nella guida i dati che cambiano (tariffe, bandi, contratti) sono stati controllati a dicembre 2026 su riassunti delle pagine ufficiali: verificali alla fonte prima di usarli.
 
 **Non ancora presente**
 
