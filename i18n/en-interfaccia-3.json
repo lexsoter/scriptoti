@@ -226,5 +226,13 @@
   "Il blocco di pagine e scene non è ancora disponibile nei documenti condivisi.": "Locked pages and scenes are not yet available in shared documents.",
   "Prima di condividere apri il lucchetto (Revisione → Blocca pagine e scene): nei documenti condivisi il blocco di pagine e scene non è ancora disponibile.": "Before sharing, open the lock (Revisions → Lock pages and scenes): locked pages and scenes are not yet available in shared documents.",
   "Passa il dito di lato sul testo. In su e in giù la pagina scorre.": "Move your finger sideways over the text. Up and down, the page scrolls.",
-  "Pagine e scene sono bloccate: per cambiare i margini apri prima il lucchetto (Revisione → Blocca pagine e scene).": "Pages and scenes are locked: to change the margins, open the lock first (Revisions → Lock pages and scenes)."
+  "Pagine e scene sono bloccate: per cambiare i margini apri prima il lucchetto (Revisione → Blocca pagine e scene).": "Pages and scenes are locked: to change the margins, open the lock first (Revisions → Lock pages and scenes).",
+  "risposte dalla guida, senza internet": "answers from the guide, no internet needed",
+  "Ciao! Chiedimi come si scrive una scena, che cosa vuol dire un termine o come si usa ScripToti. Se non lo so, te lo dico. Per esempio:": "Hi! Ask me how to write a scene, what a term means or how to use ScripToti. If I don’t know, I will say so. For example:",
+  "Come scrivo una telefonata?": "How do I write a phone call?",
+  "Quante pagine deve avere un copione?": "How many pages should a script have?",
+  "Che cosa cambia tra Stati Uniti e Italia?": "What changes between the United States and Italy?",
+  "Non lo so: nella guida non trovo una risposta sicura a questa domanda. Le voci più vicine sono queste, ma potrebbero parlare d’altro:": "I don’t know: the guide has no reliable answer to this question. These are the closest entries, but they may be about something else:",
+  "Non lo so: nella guida non trovo niente su questo. Prova con altre parole, oppure sfoglia per argomento:": "I don’t know: the guide has nothing on this. Try other words, or browse by topic:",
+  "Argomenti": "Topics"
 }
