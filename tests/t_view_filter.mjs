@@ -53,7 +53,7 @@ const filter = (t, phone) => t.page.locator(phone ? '#viewFilterDialog' : '#view
 async function choose(t, names, phone = false) {
   if (phone) {
     await t.page.locator('#phoneMenuBtn').tap();
-    await t.page.locator('#phoneMenuPanel').getByRole('button', { name: 'Filtro della vista' }).tap();
+    await t.page.locator('#phoneMenuPanel').getByRole('button', { name: 'Mostra solo…' }).tap();
   } else await t.page.locator('#viewFilterBtn').click();
   for (const name of names) {
     const label = new RegExp('^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' \\(\\d+\\)$');
@@ -115,6 +115,7 @@ try {
     window.print = () => { window.printed = [...document.querySelectorAll('.script-page:not(.print-excluded)')].map(page => page.textContent); };
     document.querySelector('#printBtn').click();
   });
+  await t.page.getByRole('button', { name: 'Esporta tutto il copione', exact: true }).click();
   await t.page.locator('#exportDialog button[type="submit"]').click();
   assert.deepEqual(await t.page.evaluate(() => window.printed.length), 3);
   assert.match(await t.page.evaluate(() => window.printed.join('\n')), /LIA.*GIULIO.*MONTAGGIO/s);

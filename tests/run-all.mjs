@@ -6,7 +6,7 @@ tests.push('t_share_invite', 't_file_tabs', 't_share_speed', 't_cue_extension', 
 tests.push('t_recovery_space', 't_view_filter_en', 't_view_filter_panel', 't_view_filter_export', 't_guillemets', 't_locked_pages', 't_toolbar_fit');
 tests.push('t_share_latency');
 tests.push('t_drive', 't_drive_share');
-tests.push('t_comments', 't_layout_046', 't_completion_tab', 't_bare_cue', 't_revision_mode');
+tests.push('t_comments', 't_layout_046', 't_completion_tab', 't_bare_cue', 't_revision_mode', 't_menus_export');
 tests.push('t_deleted_blank', 't_view_filter_marked', 't_file_relink', 't_share_marks', 't_touch_marks');
 tests.push('t_heading_page_end');
 tests.push('t_guide', 't_manual', 't_skill');

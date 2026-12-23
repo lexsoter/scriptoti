@@ -77,7 +77,7 @@ try {
   const { page } = phone, panel = page.locator('#viewFilterDialog');
   await page.evaluate(source => DraftEditor.load(source), source);
   await page.locator('#phoneMenuBtn').tap();
-  await page.locator('#phoneMenuPanel').getByRole('button', { name: 'Filtro della vista' }).tap();
+  await page.locator('#phoneMenuPanel').getByRole('button', { name: 'Mostra solo…' }).tap();
   await option(panel, 'LIA', 1).check();
   await option(panel, 'Notte', 0).waitFor();
   assert.equal(await page.locator('#viewFilterPanel').isVisible(), false);

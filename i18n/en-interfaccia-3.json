@@ -1,5 +1,4 @@
 {
-  "Esporta PDF · vista filtrata": "Export PDF · filtered view",
   "Vista filtrata": "Filtered view",
   "Battute di {name}": "Dialogue by {name}",
   "Scena {number}": "Scene {number}",
@@ -9,7 +8,6 @@
   "Il documento continua a salvarsi nel Recupero del browser.": "Your document is still being saved to Browser Recovery.",
   "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.": "Close any documents you’ve finished working on and select Retry recovery. If storage is still full, save the document to a file.",
   "Lo stato del file è indicato nella barra.": "You can check the file’s save status in the toolbar.",
-  "Filtro della vista": "View filter",
   "Togli filtro": "Clear filter",
   "Documento filtrato": "Filtered document",
   "Elementi": "Elements",
@@ -37,7 +35,6 @@
   "PAGINA": "PAGE",
   "Salvato": "Saved",
   "di": "of",
-  "Includi la Title page": "Include the title page",
   "Tutte le pagine": "All pages",
   "Da pagina a pagina": "Page range",
   "Solo pagine segnate": "Marked pages only",
@@ -111,7 +108,6 @@
   "Nessun problema trovato. ✓": "No problems found. ✓",
   "Come scrivo STACCO SU?": "How do I write CUT TO?",
   "Email facoltativa": "Email (optional)",
-  "Scrivi allo sviluppatore": "Contact the developer",
   "Sceneggiatura Fountain": "Fountain screenplay",
   "Nessun progetto": "No project",
   "Download richiesto": "Download requested",
@@ -240,5 +236,17 @@
   "Apri nel manuale ↗": "Open in the manual ↗",
   "Leggi tutto": "Read it all",
   "Apri il manuale ↗": "Open the manual ↗",
-  "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito.": "The browser blocked the new tab: allow pop-ups for this site."
+  "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito.": "The browser blocked the new tab: allow pop-ups for this site.",
+  "Mostra solo…": "Show only…",
+  "Mostra solo": "Show only",
+  "Evidenziazioni di revisione": "Revision highlights",
+  "Cerca e controlla": "Find and check",
+  "Esporta PDF…": "Export PDF…",
+  "Includi": "Include",
+  "Colori delle battute per attore": "Dialogue colors by actor",
+  "Solo ciò che mostra il filtro": "Only what the filter shows",
+  "Il filtro è attivo: stai esportando solo una parte del copione.": "The filter is on: you are exporting only part of the script.",
+  "Esporta tutto il copione": "Export the whole script",
+  "Segnala un problema…": "Report a problem…",
+  "Segnala un problema": "Report a problem"
 }

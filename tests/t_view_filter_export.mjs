@@ -47,8 +47,10 @@ try {
   }, source);
   const saved = await file();
   await menu.click();
-  assert.equal(await page.locator('#printFilteredBtn').isVisible(), false);
-  await menu.click();
+  await page.locator('#printBtn').click();
+  assert.equal(await page.locator('#export-filtered').isVisible(), false);
+  assert.equal(await page.locator('.export-note').isVisible(), false);
+  await page.keyboard.press('Escape');
   await page.locator('#viewFilterBtn').click();
   await choose('Azione').check();
   await choose('NINA').check();
@@ -74,7 +76,10 @@ try {
   await choose('Notte').check();
   await page.evaluate(() => { window.print = () => {}; });
   await menu.click();
-  await page.getByRole('button', { name: 'Esporta PDF · vista filtrata', exact: true }).click();
+  await page.locator('#printBtn').click();
+  assert.equal(await page.locator('#export-filtered').isChecked(), true);
+  assert.equal(await page.locator('.export-note').isVisible(), true);
+  await page.locator('#exportDialog button[type="submit"]').click();
   assert.deepEqual(await refs.locator('span').allTextContents(), ['Scena 12A', 'Pagina 12A']);
   assert.equal(await page.locator('.filtered-print-criteria').textContent(), 'Battute di NINA · Notte');
   assert.equal(await page.locator('.filtered-print section').count(), 1);
@@ -91,6 +96,8 @@ try {
 
   await menu.click();
   await page.locator('#printBtn').click();
+  await page.getByRole('button', { name: 'Esporta tutto il copione', exact: true }).click();
+  assert.equal(await page.locator('.export-note').isVisible(), false);
   await page.locator('#exportDialog button[type="submit"]').click();
   await page.emulateMedia({ media: 'print' });
   assert.equal(await page.locator('.app').isVisible(), true);

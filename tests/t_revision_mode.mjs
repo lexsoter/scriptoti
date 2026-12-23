@@ -19,11 +19,11 @@ try {
     const box = document.querySelector('.editor-toolbar .revision-tools'), lock = box.querySelector('[data-command="revisionTrackingBtn"]');
     return { text: lock.textContent.trim(), aria: lock.getAttribute('aria-label'), title: lock.title, menu: document.querySelector('#revisionTrackingBtn').textContent, old: !!document.querySelector('#revisionTrackingSwitch, .revision-switch'),
       inside: [...box.querySelectorAll('[data-command]')].map(n => n.dataset.command),
-      lens: !!document.querySelector('.editor-toolbar .tool-group:not(.revision-tools) [data-command="replaceMenuBtn"]'), actor: !!document.querySelector('.editor-toolbar .tool-group:not(.revision-tools) [data-command="actorHighlightBtn"]') };
+      lens: !!document.querySelector('.editor-toolbar .tool-group:not(.revision-tools) [data-command="replaceMenuBtn"]'), actor: !!document.querySelector('.editor-toolbar [data-command="actorHighlightBtn"]') };
   });
   t.check('lock icon without text, «Blocca pagine e scene» as its name and in the menu', bar.text === '' && bar.aria === 'Blocca pagine e scene' && bar.menu === 'Blocca pagine e scene' && !bar.old, JSON.stringify(bar));
   t.check('lock tooltip explains locked numbers, grey lines, 12A and TAGLIATA', bar.title.startsWith('Blocca i numeri di pagina e di scena e segna in grigio le righe che cambi: le scene nuove diventano 12A, quelle tagliate restano come TAGLIATA.'), bar.title);
-  t.check('30 revision box: lock, highlighter, eraser, clear, eye; lens and actor elsewhere', JSON.stringify(bar.inside) === JSON.stringify(['revisionTrackingBtn', 'manualRevisionBtn', 'eraseRevisionBtn', 'closeRevisionsBtn', 'revisionVisibleBtn']) && bar.lens && bar.actor, JSON.stringify(bar));
+  t.check('30 revision box: lock, highlighter, eraser, clear, eye; lens elsewhere, actor only in the menus', JSON.stringify(bar.inside) === JSON.stringify(['revisionTrackingBtn', 'manualRevisionBtn', 'eraseRevisionBtn', 'closeRevisionsBtn', 'revisionVisibleBtn']) && bar.lens && !bar.actor, JSON.stringify(bar));
 
   await tool('revisionTrackingBtn').click(); await page.waitForTimeout(300);
   let r = await revisions();
