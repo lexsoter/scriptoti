@@ -23,7 +23,7 @@ for (const width of [1700, 1440, 1200, 1000, 820]) {
       // A command inside «Altro» works and closes the menu.
       await page.click('.tb-more-btn');
       await page.locator('.tb-more-panel').waitFor();
-      await page.locator('.tb-more-panel [data-command="sceneNumbersToggle"]').click();
+      await page.locator('.tb-more-panel [data-command="revisionVisibleBtn"]').click();
       await page.locator('.tb-more-panel').waitFor({ state: 'hidden' });
       // The folded alignments: one button, four choices.
       await t.caretAfter('Lia entra.');

@@ -1,22 +1,22 @@
 {
   "filtro-vista": {
-    "title": "Filtro della vista",
+    "title": "Mostra solo… (filtro)",
     "keys": "filtro vista imbuto personaggi dialoghi azione scene interno esterno giorno notte alba tramonto rilettura",
     "q": [
       "come filtro la vista",
       "come vedo solo le battute di Marta",
       "come rileggo le scene di notte"
     ],
-    "short": "Apri il pannello a sinistra con l’imbuto nella barra degli strumenti. Sul telefono scegli Filtro della vista nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.",
+    "short": "Apri il pannello a sinistra con l’imbuto nella barra degli strumenti o dal menu (Vista → Mostra solo…). Sul telefono scegli Mostra solo… nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.",
     "body": [
-      "Sul computer, premi l’**imbuto** nella barra degli strumenti per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Filtro della vista** nel menu per aprirlo a tutto schermo.",
+      "Sul computer, premi l’**imbuto** nella barra degli strumenti, o scegli **Vista → Mostra solo…**, per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Mostra solo…** nel menu per aprirlo a tutto schermo.",
       "- In **Elementi** puoi mostrare le intestazioni di scena, l’Azione o tutti i dialoghi. In **Personaggi** scegli uno o più nomi per vedere le loro battute.",
       "- In **Luogo** scegli interni o esterni. Una scena `INT./EST.` vale per entrambi. In **Momento** scegli Giorno, Notte o Altri momenti, per esempio alba, tramonto e sera. In **Revisioni**, **Parti evidenziate** mostra solo i blocchi con almeno una riga segnata, a mano o dal lucchetto.",
       "Puoi combinare i criteri, per esempio le battute di Marta nelle scene esterne di notte, oppure le sole battute di Marta cambiate in questo giro. `ANGLE ON`, `CLOSE ON` e `SU MARTA` seguono il luogo e il momento della scena in corso. `MONTAGE` e `MONTAGGIO` sono intestazioni di scena.",
       "Il numero tra parentesi indica quanti blocchi vedrai selezionando anche quella voce. Le voci con (0) appaiono attenuate e puoi comunque selezionarle. I numeri seguono le scelte e il testo mentre scrivi.",
       "Accanto a ogni blocco trovi la scena e la pagina del documento intero, anche con numeri bloccati come 12A. Puoi correggere un blocco visibile alla volta. In Azione e Dialogo, [[Invio]] apre una riga provvisoria quando è vuota. La riga entra nel documento appena scrivi e [[Backspace]] la chiude finché è vuota. I numeri di pagina restano uguali per le righe provvisorie. Annulla, Ripeti, revisioni e commenti restano disponibili.",
       "Usa l’imbuto o **Chiudi** per richiudere il pannello e tenere il filtro. **Togli filtro** o [[Esc]] nel pannello riportano la vista completa.",
-      "Con un filtro attivo, **File → Esporta PDF · vista filtrata** stampa i blocchi visibili, con i criteri in cima e la scena e la pagina di ogni blocco. **File → Esporta PDF** stampa il documento intero."
+      "Con un filtro attivo, **File → Esporta PDF…** parte da **Solo ciò che mostra il filtro**: stampa i blocchi visibili, con i criteri in cima e la scena e la pagina di ogni blocco. Un avviso ricorda che è solo una parte: **Esporta tutto il copione** torna al documento intero."
     ]
   },
   "p-recupero-spazio": {
@@ -44,9 +44,9 @@
       "come contatto l assistenza",
       "come scrivo allo sviluppatore"
     ],
-    "short": "Aiuto → Scrivi allo sviluppatore…: descrivi cosa è successo; l’email è facoltativa, serve solo se vuoi essere ricontattato. Ogni segnalazione viene letta e valutata.",
+    "short": "Aiuto → Segnala un problema…: descrivi cosa è successo; l’email è facoltativa, serve solo se vuoi essere ricontattato. Ogni segnalazione viene letta e valutata.",
     "body": [
-      "**Aiuto → Scrivi allo sviluppatore…** apre un breve modulo: scegli se è un problema, un suggerimento o una domanda e descrivi cosa è successo, cosa ti aspettavi e, se puoi, i passaggi per ripeterlo.",
+      "**Aiuto → Segnala un problema…** apre un breve modulo: scegli se è un problema, un suggerimento o una domanda e descrivi cosa è successo, cosa ti aspettavi e, se puoi, i passaggi per ripeterlo.",
       "- L’**email è facoltativa**: lasciala solo se vuoi essere ricontattato per chiarimenti o per una risposta.",
       "- Vengono allegati, se vuoi, i **dati tecnici** (versione, browser, sistema). Il testo dei documenti non viene mai inviato.",
       "- Senza connessione la segnalazione resta salvata e parte da sola appena possibile.",
@@ -242,11 +242,11 @@
       "Sul telefono il testo si adatta allo schermo, senza divisori di pagina. I tipi Fountain e grassetto, corsivo e sottolineato restano visibili; i simboli di formattazione restano nascosti. Quando scorri per rileggere, la vista resta dove la lasci. Torna al cursore quando riprendi a scrivere o modificare.",
       "La barra in alto contiene menu, nome del documento, pagina visibile, pagine totali e parole del documento. Mentre scorri, la pagina segue la prima riga visibile sotto le barre; quando riprendi a scrivere segue il cursore. Le etichette sono quelle stampate, anche 12A. Trovi anche Vai a, Annulla, Ripeti e Anteprima. Se il documento è condiviso, il pallino accanto al nome usa gli stessi stati verde, giallo e rosso della versione per computer; toccalo per aprire Condivisione.",
       "Mentre scrivi, subito sotto la barra in alto trovi **SmartTab**, con il simbolo ⇥: toccalo per cambiare tipo, tienilo premuto per scegliere dall’elenco. Alla fine del nome di un personaggio o di una riga di dialogo compare **( )** per aggiungere una parentetica nella stessa battuta. Dopo una battuta, SmartTab passa da Azione a Personaggio, Transizione, Scena e di nuovo Azione. Seguono B, I, U e Aa per grassetto, corsivo, sottolineato e maiuscolo/minuscolo, poi il commento e la lente per cercare e sostituire. I suggerimenti di scene e personaggi prendono il posto dei pulsanti dopo SmartTab finché puoi sceglierli: toccane uno per accettarlo. La barra scompare quando chiudi la tastiera.",
-      "Tocca **☰**: il menu si apre **da sinistra**. Contiene gli interruttori Tema scuro, Numeri di scena e Revisioni visibili, che mostrano lo stato effettivo, poi Grandezza del testo e Lingua / Language. Sotto trovi Nuovo documento, Apri altro documento, Title page, Filtro della vista, Cerca e sostituisci, Commenti, Evidenziatore, Gomma, Condivisione, Controllo della sintassi, Chiedi a ScripToti e Manuale. Con Evidenziatore o Gomma passa il dito di lato sul testo. Tocca fuori dal pannello o **scorri verso sinistra** per chiuderlo. La grandezza del testo, da 14 a 26 px, resta su questo dispositivo e non cambia il PDF.",
+      "Tocca **☰**: il menu si apre **da sinistra**. Contiene gli interruttori Tema scuro, Numeri di scena e Revisioni visibili, che mostrano lo stato effettivo, poi Grandezza del testo e Lingua / Language. Sotto trovi Nuovo documento, Apri altro documento, Title page, Mostra solo…, Cerca e sostituisci, Commenti, Evidenziatore, Gomma, Condivisione, Controllo della sintassi, Chiedi a ScripToti e Manuale. Con Evidenziatore o Gomma passa il dito di lato sul testo. Tocca fuori dal pannello o **scorri verso sinistra** per chiuderlo. La grandezza del testo, da 14 a 26 px, resta su questo dispositivo e non cambia il PDF.",
       "**Vai a** elenca Scene, Pagine e Personaggi. Scrivi `pagina 12A`, `scena 7` o una parola e premi Invio. Inizio, Ultima modifica e Fine ti riportano ai punti utili del documento. I numeri restano quelli delle pagine stampate, anche senza divisori nella scrittura.",
       "**Anteprima** mostra le vere pagine stampate e non permette di modificare il testo. Scorri tra i fogli e usa due dita per ingrandire. La lente cerca nel testo, senza sostituire; **Vai a** elenca le pagine e offre Inizio e Fine. La X, «Chiudi l’anteprima», torna alla scrittura. L’icona classica di condivisione, con la freccia che esce dal riquadro, apre Esporta PDF (stampa o salva) e Invia il file. L’invio prepara una copia Fountain con le informazioni del documento: usa la condivisione del dispositivo, oppure scarica la copia se non è disponibile.",
       "**Title page** apre un modulo a schermo intero con titolo, credito, autore, versione, data e contatti. Salva per applicare i campi e tornare al documento. Scrittura, salvataggio automatico, commenti e condivisione usano gli stessi comandi della versione per computer.",
-      "**Esporta PDF** permette di includere la Title page e scegliere tutte le pagine oppure un intervallo, usando le etichette effettive, come 12A. Se ci sono revisioni puoi scegliere solo le pagine segnate. Le opzioni valgono anche sul computer e con [[Mod+P]]. I tablet mantengono la vista a pagine della versione per computer."
+      "**Esporta PDF** permette di includere o no la Title page e i numeri di scena, e di scegliere tutte le pagine oppure un intervallo, usando le etichette effettive, come 12A. Se ci sono revisioni puoi scegliere solo le pagine segnate. Le opzioni valgono anche sul computer e con [[Mod+P]]. I tablet mantengono la vista a pagine della versione per computer."
     ]
   },
   "rinomina-file": {

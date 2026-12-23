@@ -1,4 +1,4 @@
-# ScripToti manual (0.49.0)
+# ScripToti manual (0.50.0)
 
 Generated from the manual in the program: do not edit by hand. Read “Mod” as Cmd on a Mac, Ctrl elsewhere.
 
@@ -35,7 +35,7 @@ The top bar shows the menu, file name, visible page, total pages and document wo
 
 While you type, **SmartTab**, with the ⇥ symbol, sits right under the top bar. Tap to change type, or press and hold to choose from the list. At the end of a character cue or dialogue line, **( )** adds a parenthetical within the same speech. After a speech, SmartTab cycles through Action, Character, Transition, Scene heading and back to Action. Next are B, I, U and Aa for bold, italic, underline and uppercase/lowercase, then a comment button and the magnifying glass for find and replace. Scene and character suggestions replace the buttons after SmartTab while you can choose one. Tap a suggestion to accept it. The strip disappears when you close the keyboard.
 
-Tap **☰**: the menu slides in **from the left**. It has Dark theme, Scene numbers and Revision highlights switches that show their actual state, followed by Text size and Lingua / Language. Below are New document, Open another document, Title page, View filter, Find and replace, Comments, Highlighter, Eraser, Sharing, Syntax check, Ask ScripToti, and Manual. With Highlighter or Eraser, move your finger sideways over the text. Tap outside the panel or **swipe left** to close it. Text size, from 14 to 26 px, is remembered on this device and does not change the PDF.
+Tap **☰**: the menu slides in **from the left**. It has Dark theme, Scene numbers and Revision highlights switches that show their actual state, followed by Text size and Lingua / Language. Below are New document, Open another document, Title page, Show only…, Find and replace, Comments, Highlighter, Eraser, Sharing, Syntax check, Ask ScripToti, and Manual. With Highlighter or Eraser, move your finger sideways over the text. Tap outside the panel or **swipe left** to close it. Text size, from 14 to 26 px, is remembered on this device and does not change the PDF.
 
 **Go to** lists Scenes, Pages and Characters. Type `page 12A`, `scene 7` or a word, then press Enter. Start, Last edit and End take you to useful places in the document. Page labels still match the printed pages, even though the writing view has no dividers.
 
@@ -43,7 +43,7 @@ Tap **☰**: the menu slides in **from the left**. It has Dark theme, Scene numb
 
 **Title page** opens a full-screen form with title, credit, author, draft, date and contact fields. Save to apply the fields and return to the document. Writing, autosave, comments and sharing use the same commands as on the computer.
 
-**Export PDF** lets you include the title page and choose all pages or a range, using the actual labels, such as 12A. If there are revisions, you can choose marked pages only. These options also work on the computer and with Mod+P. Tablets keep the computer’s page view.
+**Export PDF** lets you include or leave out the title page and scene numbers, and choose all pages or a range, using the actual labels, such as 12A. If there are revisions, you can choose marked pages only. These options also work on the computer and with Mod+P. Tablets keep the computer’s page view.
 
 ### What is ScripToti?
 
@@ -389,11 +389,11 @@ Alignment and justification apply **only to Action**. Character cues, dialogue, 
 
 ### Title page
 
-Format → Edit title page… opens the fields for title, author, contact details, and more. Format → Show/Hide title page shows or hides it without deleting the fields.
+Format → Edit title page… opens the fields for title, author, contact details, and more. Format → Show/Hide title page shows or hides it without deleting the fields. The same commands are in the View menu.
 
 **Format → Edit title page…** opens a form with fields for the title, credit (“Written by”), authors, original story, version, date, contact details, notes, and copyright. Empty fields are not printed.
 
-**Format → Show/Hide title page** shows or hides it. Hiding it keeps all the fields. In new documents, it is hidden by default.
+**Format → Show/Hide title page**, or the **View → Title page** switch, shows or hides it. Hiding it keeps all the fields. In new documents, it is hidden by default.
 
 You can also write it directly at the start of the file in Fountain format: `Title: My Film` and `Author: …`, followed by a blank line.
 
@@ -427,15 +427,15 @@ The lock in the toolbar (Alt+Shift+R) locks pages and scenes and marks the lines
 
 The **lock** in the toolbar (also **Revisions → Lock pages and scenes**, Alt+Shift+R) does two things at once: it locks page and scene numbers (see the next topic) and marks the lines you change in gray, on screen and in the PDF. Use this to show actors what has changed.
 
-- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with Mod+Z or by retyping the same words), its band disappears by itself. This way **marked pages only** prints only the pages that really changed.
+- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with Mod+Z or by retyping the same words), its band disappears by itself. This way **Marked pages only**, in the Export PDF window, prints only the pages that really changed.
 - **Highlighter** (Alt+Shift+H): press it, then drag over the text to mark; the pointer takes the shape of the highlighter. Text you had already selected is marked at once. Bands added by hand stay even if the text goes back to how it was.
 - **Eraser** (Alt+Shift+G): press it, then drag over the bands to remove, added by hand or automatically.
 - Hold Alt (Option on a Mac) and the highlighter becomes the eraser and the eraser the highlighter: the pointer and the icon change. The tool stays on until you press it again, press Esc or start typing. Highlighter and eraser also work with the lock open. **On phones and tablets**, move your finger sideways over the text; up and down, the page scrolls. A small box at the bottom switches between highlighter and eraser and, with ×, closes the tool.
 - **Show highlights** (Alt+Shift+V) hides or shows the marks without deleting them, so you can export a clean copy.
 - **Remove all revision highlights** (the icon with the X in the toolbar, also in the Revisions menu) deletes every band. With the lock closed, pages and scenes stay locked and a new pass begins: the text at that moment becomes the starting point. With the lock open, pages and scenes are free and are renumbered. Mod+Z puts everything back.
-- **File → Export PDF · marked pages only** prints only pages with changes.
+- **File → Export PDF… → Marked pages only** prints only pages with changes.
 
-In the toolbar, the magnifying glass (Find and replace) and the person icon (Highlight dialogue by actor) have their own places, outside the revision box. In shared documents the highlighter and eraser work for everyone; the lock is not available yet.
+In the toolbar, the magnifying glass (Find and replace), the funnel (Show only…), the person with a pencil (Change character name) and the syntax check sit together, outside the revision box. A command that is also in the toolbar has the same icon in the menu. In shared documents the highlighter and eraser work for everyone; the lock is not available yet.
 
 ### Locking pages and scene numbers (1A, 2B…)
 
@@ -452,9 +452,9 @@ While numbering is locked, **Numbering locked** appears at the bottom left. To u
 
 ### Actor copies (highlighted dialogue)
 
-Revisions → Highlight dialogue by actor… (Alt+Shift+A): choose characters and a color. Their dialogue is highlighted in the PDF too. In the toolbar it is the person icon.
+Revisions → Highlight dialogue by actor… (Alt+Shift+A): choose characters and a color. Their dialogue is highlighted in the PDF too. The same command is in the View menu.
 
-**Revisions → Highlight dialogue by actor…** (Alt+Shift+A) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor. In the toolbar the same command is the person icon, in the view group.
+**Revisions → Highlight dialogue by actor…** (Alt+Shift+A) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor. The same command is also in the **View** menu. In the Export PDF window you can leave the colors out of a single PDF.
 
 ## Comments, search, and tools
 
@@ -480,11 +480,11 @@ Replacement follows the capitalization at each match. If you replace “giraffe�
 
 In character cues, scene headings, and transitions, replacement text stays uppercase. To rename a character throughout the document, use “Change character name” instead.
 
-### View filter
+### Show only… (filter)
 
-Click the funnel in the toolbar to open the left panel. On a phone, choose View filter from the menu. The numbers in parentheses show how many blocks you’ll see when you add a choice.
+Click the funnel in the toolbar, or choose View → Show only…, to open the left panel. On a phone, choose Show only… from the menu. The numbers in parentheses show how many blocks you’ll see when you add a choice.
 
-On a computer, click the **funnel** in the toolbar to open the panel on the left. You can read and write on the right while the panel stays open. On a phone, choose **View filter** from the menu to open it full screen.
+On a computer, click the **funnel** in the toolbar, or choose **View → Show only…**, to open the panel on the left. You can read and write on the right while the panel stays open. On a phone, choose **Show only…** from the menu to open it full screen.
 
 - In **Elements**, choose scene headings, Action or all dialogue. In **Characters**, choose one or more names to see their lines.
 - In **Location**, choose interiors or exteriors. `INT./EXT.` and `INT./EST.` count as both. In **Time of day**, choose Day, Night or Other times, such as dawn, dusk and evening. In **Revisions**, **Highlighted parts** shows only the blocks with at least one marked line, by hand or by the lock.
@@ -497,13 +497,13 @@ Each block shows its scene and page in the full document, including locked label
 
 Click the funnel or **Close** to close the panel and keep the filter. Select **Clear filter** or press Esc in the panel to return to the full view.
 
-With a filter active, **File → Export PDF · filtered view** prints the visible blocks with the criteria at the top and the scene and page for each block. **File → Export PDF** prints the whole document.
+With a filter active, **File → Export PDF…** starts from **Only what the filter shows**: it prints the visible blocks with the criteria at the top and the scene and page for each block. A notice reminds you that it is only a part: **Export the whole script** returns to the full document.
 
 ### Renaming a character
 
-Edit → Change character name…: choose the character and the new name. ScripToti shows each occurrence for you to approve. If you want, it also suggests gender changes such as he/she.
+Edit → Change character name… (in the toolbar, the person with a pencil): choose the character and the new name. ScripToti shows each occurrence for you to approve. If you want, it also suggests gender changes such as he/she.
 
-**Edit → Change character name…** lists every occurrence of the name in dialogue and action, with its context. You can exclude occurrences or edit them individually.
+**Edit → Change character name…**, or the person with a pencil in the toolbar, lists every occurrence of the name in dialogue and action, with its context. You can exclude occurrences or edit them individually.
 
 If the old name has an article before it, the article is removed: “the fisherman” becomes “Giorgio,” not “the Giorgio.” In Italian, combined prepositions and articles are adjusted too: “del pescatore” becomes “di Giorgio,” and “al pescatore” becomes “a Giorgio.” These occurrences are flagged for review. Other articles in the sentence stay where they are.
 
@@ -566,13 +566,13 @@ A file opened from Drive is shared like any other with **Share**: what the other
 
 ### Exporting to PDF
 
-File → Export PDF (Mod+P) opens your browser's print dialog. Choose “Save as PDF.” The suggested name is “Title - vN - date.” You can also export only marked pages.
+File → Export PDF… (Mod+P): choose what to include (title page, scene numbers, highlights) and which pages; it starts from what the View menu shows. Then your browser's print dialog opens: choose “Save as PDF.” The suggested name is “Title - vN - date.”
 
-**File → Export PDF** (Mod+P) opens your browser's print dialog. Choose **Save as PDF** as the destination. Margins, line spacing, the title page, revision bands, and actor highlights appear as they do in the editor.
+**File → Export PDF…** (Mod+P) opens a window that always starts from what the **View** menu shows: title page, scene numbers, revision highlights and dialogue colors. What you change there applies to that PDF only and leaves the editor as it is. Then your browser's print dialog opens: choose **Save as PDF** as the destination. Margins and line spacing appear as they do in the editor; the paper is always white.
 
 The suggested name includes the title, version, and date, for example “My Film - v2 - 25-10-26.”
 
-**File → Export PDF · marked pages only** prints only pages with revisions: lines back to how they were at the start of the pass do not count. The “OMITTED” lines of deleted scenes are printed in the PDF too.
+**Marked pages only** prints only pages with revisions: lines back to how they were at the start of the pass do not count. The “OMITTED” lines of deleted scenes are printed in the PDF too.
 
 ### File conflicts
 
@@ -677,9 +677,9 @@ The affected text is underlined. The **Syntax warnings** window (Edit menu, or i
 
 ### Reporting a problem or suggestion
 
-Help → Contact the developer…: describe what happened. Your email is optional; include it only if you want a reply. Every report is read and considered.
+Help → Report a problem…: describe what happened. Your email is optional; include it only if you want a reply. Every report is read and considered.
 
-**Help → Contact the developer…** opens a short form. Choose whether you are reporting a problem, making a suggestion, or asking a question. Describe what happened, what you expected, and, if possible, the steps to reproduce it.
+**Help → Report a problem…** opens a short form. Choose whether you are reporting a problem, making a suggestion, or asking a question. Describe what happened, what you expected, and, if possible, the steps to reproduce it.
 
 - Your **email is optional**. Include it only if you want to be contacted for more details or a reply.
 - If you choose, the report includes **technical details** (version, browser, and system). Your document text is never sent.

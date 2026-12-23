@@ -76,7 +76,7 @@ The format is called **Fountain**: a simple, open way to write screenplays as te
 - **A complete manual** on a page of its own, with a guide to screenwriting, in English and Italian: **Help → Manual**.
 - **A professional guide** to screenwriting, and **Ask ScripToti**: practice, exceptions, documents, history and differences between countries. It works offline, without AI, and says so when it does not know.
 
-## Limits and known issues (version 0.49.0)
+## Limits and known issues (version 0.50.0)
 
 ScripToti is young and changes often. This list is updated with each version.
 
@@ -112,7 +112,7 @@ ScripToti is young and changes often. This list is updated with each version.
 
 **Which browser do I need?** It works best with Chrome or Edge, which can save straight to the files on your computer.
 
-**I found a bug or I have an idea.** From the program: **Help → Contact the developer…**
+**I found a bug or I have an idea.** From the program: **Help → Report a problem…**
 
 ---
 
@@ -201,7 +201,7 @@ Il formato si chiama **Fountain**: un modo semplice e aperto di scrivere scenegg
 - **Una guida professionale** alla sceneggiatura, con **Chiedi a ScripToti**: prassi, eccezioni, documenti, storia e differenze tra Paesi. Funziona senza internet e senza IA, e quando non sa una cosa lo dice.
 - **In italiano o in inglese**: il programma segue la lingua del browser; si cambia da **Vista → Lingua / Language**.
 
-## Limiti e problemi noti (versione 0.49.0)
+## Limiti e problemi noti (versione 0.50.0)
 
 ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 
@@ -237,7 +237,7 @@ ScripToti è giovane e cambia spesso. Questo elenco si aggiorna a ogni versione.
 
 **Quale browser serve?** Funziona al meglio con Chrome o Edge, che permettono di salvare direttamente sui file del computer.
 
-**Ho trovato un errore o ho un'idea.** Dal programma: **Aiuto → Scrivi allo sviluppatore…**
+**Ho trovato un errore o ho un'idea.** Dal programma: **Aiuto → Segnala un problema…**
 
 ---
 

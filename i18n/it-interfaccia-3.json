@@ -1,5 +1,4 @@
 {
-  "Esporta PDF · vista filtrata": "Esporta PDF · vista filtrata",
   "Vista filtrata": "Vista filtrata",
   "Battute di {name}": "Battute di {name}",
   "Scena {number}": "Scena {number}",
@@ -9,7 +8,6 @@
   "Il documento continua a salvarsi nel Recupero del browser.": "Il documento continua a salvarsi nel Recupero del browser.",
   "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.": "Chiudi i documenti che hai finito di usare e premi Riprova recupero. Se lo spazio resta pieno, salva il documento su un file.",
   "Lo stato del file è indicato nella barra.": "Lo stato del file è indicato nella barra.",
-  "Filtro della vista": "Filtro della vista",
   "Togli filtro": "Togli filtro",
   "Documento filtrato": "Documento filtrato",
   "Elementi": "Elementi",
@@ -37,7 +35,6 @@
   "PAGINA": "PAGINA",
   "Salvato": "Salvato",
   "di": "di",
-  "Includi la Title page": "Includi la Title page",
   "Tutte le pagine": "Tutte le pagine",
   "Da pagina a pagina": "Da pagina a pagina",
   "Solo pagine segnate": "Solo pagine segnate",
@@ -111,7 +108,6 @@
   "Nessun problema trovato. ✓": "Nessun problema trovato. ✓",
   "Come scrivo STACCO SU?": "Come scrivo STACCO SU?",
   "Email facoltativa": "Email facoltativa",
-  "Scrivi allo sviluppatore": "Scrivi allo sviluppatore",
   "Sceneggiatura Fountain": "Sceneggiatura Fountain",
   "Nessun progetto": "Nessun progetto",
   "Download richiesto": "Download richiesto",
@@ -240,5 +236,17 @@
   "Apri nel manuale ↗": "Apri nel manuale ↗",
   "Leggi tutto": "Leggi tutto",
   "Apri il manuale ↗": "Apri il manuale ↗",
-  "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito.": "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito."
+  "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito.": "Il browser ha bloccato la nuova scheda: consenti le finestre a comparsa per questo sito.",
+  "Mostra solo…": "Mostra solo…",
+  "Mostra solo": "Mostra solo",
+  "Evidenziazioni di revisione": "Evidenziazioni di revisione",
+  "Cerca e controlla": "Cerca e controlla",
+  "Esporta PDF…": "Esporta PDF…",
+  "Includi": "Includi",
+  "Colori delle battute per attore": "Colori delle battute per attore",
+  "Solo ciò che mostra il filtro": "Solo ciò che mostra il filtro",
+  "Il filtro è attivo: stai esportando solo una parte del copione.": "Il filtro è attivo: stai esportando solo una parte del copione.",
+  "Esporta tutto il copione": "Esporta tutto il copione",
+  "Segnala un problema…": "Segnala un problema…",
+  "Segnala un problema": "Segnala un problema"
 }

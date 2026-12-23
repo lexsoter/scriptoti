@@ -75,7 +75,7 @@ async function exports(t, label) {
   t.check(`${label}: afterprint restores every excluded sheet`, await t.page.locator('.print-excluded,.print-last').count() === 0);
   await exportPages(t, { title:false, mode:'range', from:labels[2], to:labels[0] });
   t.check(`${label}: invalid range stays in the dialog without printing`, await t.page.locator('#exportError').isVisible() && await t.page.evaluate(() => window.printCalls) === 2);
-  await t.page.locator('#exportDialog button[type=button]').click();
+  await t.page.locator('#exportDialog .dialog-actions button[type=button]').click();
   await t.page.evaluate(() => {
     const s = DraftEditor.state(), d = s.document, p = document.querySelectorAll('#scriptEditor>.script-page')[1];
     const gs = [...p.querySelectorAll('.editable-region')].flatMap(n => n._draft.glyphs).filter(g => !g.generated);
@@ -232,8 +232,8 @@ for (const [width, height, locale] of [[390,844,'it-IT'],[844,390,'en-US']]) {
     await t.page.locator('#phoneMenuPanel').evaluate(async n => { await Promise.all(n.getAnimations().map(a => a.finished)); });
     const menuBox = await t.page.locator('#phoneMenuPanel').boundingBox();
     const menuCommands = t.page.locator('.phone-menu-body>button:not([role=switch])');
-    const viewFilter = t.page.locator('#phoneMenuPanel').getByRole('button', { name: locale === 'en-US' ? 'View filter' : 'Filtro della vista', exact: true });
-    t.check(`${label}: one left side menu (under ☰) contains settings and the document commands, syntax check and manual included, with View filter, highlighter and eraser`,
+    const viewFilter = t.page.locator('#phoneMenuPanel').getByRole('button', { name: locale === 'en-US' ? 'Show only…' : 'Mostra solo…', exact: true });
+    t.check(`${label}: one left side menu (under ☰) contains settings and the document commands, syntax check and manual included, with «Show only…», highlighter and eraser`,
       Math.abs(menuBox.width - width * .85) < 1 && Math.abs(menuBox.x) < 1 && await menuCommands.count() === 12 && await t.page.locator('[data-phone-command=lintPanelBtn] svg').count() === 1 && await t.page.locator('[data-phone-command=helpManualBtn] svg').count() === 1 &&
       await viewFilter.isVisible() && await t.page.locator('#phoneSettingsBtn').count() === 0);
     t.check(`${label}: menu rows use the existing desktop icons and 17px text`, await t.page.locator('[data-phone-command=commentsBtn]').evaluate(n => getComputedStyle(n).fontSize === '17px' && n.querySelector('svg').outerHTML === document.querySelector('.editor-toolbar [data-command=commentsBtn] svg').outerHTML));
@@ -282,7 +282,7 @@ for (const [width, height, locale] of [[390,844,'it-IT'],[844,390,'en-US']]) {
     t.check(`${label}: preview has an X and a top Share icon, without bottom buttons`, await t.page.locator('#phoneWriteBtn').getAttribute('aria-label') === (locale === 'it-IT' ? "Chiudi l'anteprima" : 'Close preview') && await t.page.locator('#phoneWriteBtn svg').count() === 1 && await t.page.locator('.phone-preview-foot').count() === 0 && await t.page.locator('#phonePreviewShare').isVisible());
     await t.page.locator('#phonePreviewShare').tap(); await settle(t);
     t.check(`${label}: preview Share opens a small sheet with the two existing export actions`, await t.page.locator('.phone-send-sheet').isVisible() && await t.page.locator('.phone-send-sheet').evaluate(n => n.getBoundingClientRect().height < visualViewport.height) && await t.page.locator('.phone-menu-body>button').count() === 2);
-    await t.page.locator('#phonePreviewPdf').tap(); t.check(`${label}: preview PDF opens the common export dialog`, await t.page.locator('#exportDialog').isVisible()); await t.page.locator('#exportDialog button[type=button]').click();
+    await t.page.locator('#phonePreviewPdf').tap(); t.check(`${label}: preview PDF opens the common export dialog`, await t.page.locator('#exportDialog').isVisible()); await t.page.locator('#exportDialog .dialog-actions button[type=button]').click();
     await t.page.evaluate(() => { navigator.canShare = () => true; navigator.share = async data => { window.phoneSent = { name:data.files[0].name, text:await data.files[0].text() }; }; });
     await t.page.locator('#phonePreviewShare').tap(); await t.page.locator('#phoneSendFile').tap(); await settle(t);
     t.check(`${label}: Send file shares a Fountain copy of the current script`, await t.page.evaluate(() => window.phoneSent.name.endsWith('.fountain') && window.phoneSent.text.includes('Il nuovo titolo')));
@@ -318,8 +318,8 @@ const desktop = await open();
 try {
   await exports(desktop, 'desktop');
   await desktop.page.keyboard.press('Control+p');
-  desktop.check('desktop: Ctrl+P opens export options', await desktop.page.locator('#exportDialog').isVisible()); await desktop.page.locator('#exportDialog button[type=button]').click();
-  await desktop.page.keyboard.press('Meta+p'); desktop.check('desktop: Cmd+P opens the same dialog', await desktop.page.locator('#exportDialog').isVisible()); await desktop.page.locator('#exportDialog button[type=button]').click();
+  desktop.check('desktop: Ctrl+P opens export options', await desktop.page.locator('#exportDialog').isVisible()); await desktop.page.locator('#exportDialog .dialog-actions button[type=button]').click();
+  await desktop.page.keyboard.press('Meta+p'); desktop.check('desktop: Cmd+P opens the same dialog', await desktop.page.locator('#exportDialog').isVisible()); await desktop.page.locator('#exportDialog .dialog-actions button[type=button]').click();
   desktop.check('desktop: no phone view or controls are shown', !await desktop.page.locator('#phoneWriter').isVisible() && !await desktop.page.locator('#phoneGotoBtn').isVisible() && await desktop.page.locator('.editor-toolbar').isVisible());
 } finally { desktop.report(); await desktop.close(); }
 

@@ -27,10 +27,10 @@
       "title page",
       "how do I hide the title page"
     ],
-    "short": "Format → Edit title page… opens the fields for title, author, contact details, and more. Format → Show/Hide title page shows or hides it without deleting the fields.",
+    "short": "Format → Edit title page… opens the fields for title, author, contact details, and more. Format → Show/Hide title page shows or hides it without deleting the fields. The same commands are in the View menu.",
     "body": [
       "**Format → Edit title page…** opens a form with fields for the title, credit (“Written by”), authors, original story, version, date, contact details, notes, and copyright. Empty fields are not printed.",
-      "**Format → Show/Hide title page** shows or hides it. Hiding it keeps all the fields. In new documents, it is hidden by default.",
+      "**Format → Show/Hide title page**, or the **View → Title page** switch, shows or hides it. Hiding it keeps all the fields. In new documents, it is hidden by default.",
       "You can also write it directly at the start of the file in Fountain format: `Title: My Film` and `Author: …`, followed by a blank line."
     ]
   },
@@ -90,14 +90,14 @@
     "short": "The lock in the toolbar ([[Alt+Shift+R]]) locks pages and scenes and marks the lines you change in gray; if a line goes back to how it was, the band disappears. Highlighter and eraser are tools: choose one, then drag over the text. Hold [[Alt]] to switch from one to the other. The icon with the X removes all highlights.",
     "body": [
       "The **lock** in the toolbar (also **Revisions → Lock pages and scenes**, [[Alt+Shift+R]]) does two things at once: it locks page and scene numbers (see the next topic) and marks the lines you change in gray, on screen and in the PDF. Use this to show actors what has changed.",
-      "- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with [[Mod+Z]] or by retyping the same words), its band disappears by itself. This way **marked pages only** prints only the pages that really changed.",
+      "- **Automatic marks**: ScripToti compares the text with how it was when you closed the lock. If a line becomes identical again (deleting by hand, with [[Mod+Z]] or by retyping the same words), its band disappears by itself. This way **Marked pages only**, in the Export PDF window, prints only the pages that really changed.",
       "- **Highlighter** ([[Alt+Shift+H]]): press it, then drag over the text to mark; the pointer takes the shape of the highlighter. Text you had already selected is marked at once. Bands added by hand stay even if the text goes back to how it was.",
       "- **Eraser** ([[Alt+Shift+G]]): press it, then drag over the bands to remove, added by hand or automatically.",
       "- Hold [[Alt]] (Option on a Mac) and the highlighter becomes the eraser and the eraser the highlighter: the pointer and the icon change. The tool stays on until you press it again, press [[Esc]] or start typing. Highlighter and eraser also work with the lock open. **On phones and tablets**, move your finger sideways over the text; up and down, the page scrolls. A small box at the bottom switches between highlighter and eraser and, with ×, closes the tool.",
       "- **Show highlights** ([[Alt+Shift+V]]) hides or shows the marks without deleting them, so you can export a clean copy.",
       "- **Remove all revision highlights** (the icon with the X in the toolbar, also in the Revisions menu) deletes every band. With the lock closed, pages and scenes stay locked and a new pass begins: the text at that moment becomes the starting point. With the lock open, pages and scenes are free and are renumbered. [[Mod+Z]] puts everything back.",
-      "- **File → Export PDF · marked pages only** prints only pages with changes.",
-      "In the toolbar, the magnifying glass (Find and replace) and the person icon (Highlight dialogue by actor) have their own places, outside the revision box. In shared documents the highlighter and eraser work for everyone; the lock is not available yet."
+      "- **File → Export PDF… → Marked pages only** prints only pages with changes.",
+      "In the toolbar, the magnifying glass (Find and replace), the funnel (Show only…), the person with a pencil (Change character name) and the syntax check sit together, outside the revision box. A command that is also in the toolbar has the same icon in the menu. In shared documents the highlighter and eraser work for everyone; the lock is not available yet."
     ]
   },
   "blocco": {
@@ -128,9 +128,9 @@
       "prepare actor copies",
       "highlight one character's dialogue"
     ],
-    "short": "Revisions → Highlight dialogue by actor… ([[Alt+Shift+A]]): choose characters and a color. Their dialogue is highlighted in the PDF too. In the toolbar it is the person icon.",
+    "short": "Revisions → Highlight dialogue by actor… ([[Alt+Shift+A]]): choose characters and a color. Their dialogue is highlighted in the PDF too. The same command is in the View menu.",
     "body": [
-      "**Revisions → Highlight dialogue by actor…** ([[Alt+Shift+A]]) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor. In the toolbar the same command is the person icon, in the view group."
+      "**Revisions → Highlight dialogue by actor…** ([[Alt+Shift+A]]) opens the character list. Check the characters you want to highlight and choose a color. Their dialogue is highlighted on screen and in the PDF, so you can prepare a copy for each actor. The same command is also in the **View** menu. In the Export PDF window you can leave the colors out of a single PDF."
     ]
   },
   "commenti": {
@@ -174,9 +174,9 @@
       "rename a character",
       "change a character's gender"
     ],
-    "short": "Edit → Change character name…: choose the character and the new name. ScripToti shows each occurrence for you to approve. If you want, it also suggests gender changes such as he/she.",
+    "short": "Edit → Change character name… (in the toolbar, the person with a pencil): choose the character and the new name. ScripToti shows each occurrence for you to approve. If you want, it also suggests gender changes such as he/she.",
     "body": [
-      "**Edit → Change character name…** lists every occurrence of the name in dialogue and action, with its context. You can exclude occurrences or edit them individually.",
+      "**Edit → Change character name…**, or the person with a pencil in the toolbar, lists every occurrence of the name in dialogue and action, with its context. You can exclude occurrences or edit them individually.",
       "If the old name has an article before it, the article is removed: “the fisherman” becomes “Giorgio,” not “the Giorgio.” In Italian, combined prepositions and articles are adjusted too: “del pescatore” becomes “di Giorgio,” and “al pescatore” becomes “a Giorgio.” These occurrences are flagged for review. Other articles in the sentence stay where they are.",
       "If you specify the current and new gender, ScripToti also suggests words to change, such as he/she or boy/girl. You always approve these changes manually."
     ]
@@ -247,13 +247,14 @@
     "q": [
       "how do I make a PDF",
       "how do I print",
-      "export my script"
+      "export my script",
+      "export a PDF without scene numbers"
     ],
-    "short": "File → Export PDF ([[Mod+P]]) opens your browser's print dialog. Choose “Save as PDF.” The suggested name is “Title - vN - date.” You can also export only marked pages.",
+    "short": "File → Export PDF… ([[Mod+P]]): choose what to include (title page, scene numbers, highlights) and which pages; it starts from what the View menu shows. Then your browser's print dialog opens: choose “Save as PDF.” The suggested name is “Title - vN - date.”",
     "body": [
-      "**File → Export PDF** ([[Mod+P]]) opens your browser's print dialog. Choose **Save as PDF** as the destination. Margins, line spacing, the title page, revision bands, and actor highlights appear as they do in the editor.",
+      "**File → Export PDF…** ([[Mod+P]]) opens a window that always starts from what the **View** menu shows: title page, scene numbers, revision highlights and dialogue colors. What you change there applies to that PDF only and leaves the editor as it is. Then your browser's print dialog opens: choose **Save as PDF** as the destination. Margins and line spacing appear as they do in the editor; the paper is always white.",
       "The suggested name includes the title, version, and date, for example “My Film - v2 - 25-10-26.”",
-      "**File → Export PDF · marked pages only** prints only pages with revisions: lines back to how they were at the start of the pass do not count. The “OMITTED” lines of deleted scenes are printed in the PDF too."
+      "**Marked pages only** prints only pages with revisions: lines back to how they were at the start of the pass do not count. The “OMITTED” lines of deleted scenes are printed in the PDF too."
     ]
   },
   "conflitto": {

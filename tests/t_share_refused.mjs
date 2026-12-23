@@ -30,7 +30,12 @@ const shared = await B.p.evaluate(() => window.DraftSafe.shared?.text);
 check('the refused paste is not in Bruno\'s editor nor in the shared text', (await src(B.p)) === '!Originale.\n' && shared === '!Originale.\n', `editor ${(await src(B.p)).length} shared ${shared?.length}`);
 await B.c.unroute('**/sync/relay.php**'); await B.p.waitForTimeout(8000);
 await A.p.evaluate(() => { window.DraftEditor.focus(); window.DraftEditor.selectAbsolute({ anchor: 1, focus: 1 }); }); await A.p.keyboard.type('Z');
-await toEnd(B.p); await B.p.keyboard.type(' Ciao.'); await A.p.waitForTimeout(7000);
+await toEnd(B.p); await B.p.keyboard.type(' Ciao.'); const typed = Date.now();
+// A slow machine may need more than a few seconds; text that never arrives is
+// still a failure. Then the copies must stay the same.
+while (Date.now() - typed < 30000 && !((await src(A.p)).includes('Ciao') && (await src(A.p)) === (await src(B.p)))) await A.p.waitForTimeout(250);
+console.log('Copie uguali dopo ' + (Date.now() - typed) + ' ms');
+await A.p.waitForTimeout(4000);
 const a = await src(A.p), b = await src(B.p);
 check('back online: Anna never receives it, both copies stay identical', a === b && !a.includes('senza rete') && a.includes('Z') && a.includes('Ciao'), JSON.stringify(a.slice(0, 80)) + ' / ' + JSON.stringify(b.slice(0, 80)));
 finish(results, errors);

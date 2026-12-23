@@ -1,4 +1,4 @@
-# Manuale di ScripToti (0.49.0)
+# Manuale di ScripToti (0.50.0)
 
 Generato dal manuale del programma: non modificare a mano. In «Mod» leggi Cmd su Mac, Ctrl altrove.
 
@@ -35,7 +35,7 @@ La barra in alto contiene menu, nome del documento, pagina visibile, pagine tota
 
 Mentre scrivi, subito sotto la barra in alto trovi **SmartTab**, con il simbolo ⇥: toccalo per cambiare tipo, tienilo premuto per scegliere dall’elenco. Alla fine del nome di un personaggio o di una riga di dialogo compare **( )** per aggiungere una parentetica nella stessa battuta. Dopo una battuta, SmartTab passa da Azione a Personaggio, Transizione, Scena e di nuovo Azione. Seguono B, I, U e Aa per grassetto, corsivo, sottolineato e maiuscolo/minuscolo, poi il commento e la lente per cercare e sostituire. I suggerimenti di scene e personaggi prendono il posto dei pulsanti dopo SmartTab finché puoi sceglierli: toccane uno per accettarlo. La barra scompare quando chiudi la tastiera.
 
-Tocca **☰**: il menu si apre **da sinistra**. Contiene gli interruttori Tema scuro, Numeri di scena e Revisioni visibili, che mostrano lo stato effettivo, poi Grandezza del testo e Lingua / Language. Sotto trovi Nuovo documento, Apri altro documento, Title page, Filtro della vista, Cerca e sostituisci, Commenti, Evidenziatore, Gomma, Condivisione, Controllo della sintassi, Chiedi a ScripToti e Manuale. Con Evidenziatore o Gomma passa il dito di lato sul testo. Tocca fuori dal pannello o **scorri verso sinistra** per chiuderlo. La grandezza del testo, da 14 a 26 px, resta su questo dispositivo e non cambia il PDF.
+Tocca **☰**: il menu si apre **da sinistra**. Contiene gli interruttori Tema scuro, Numeri di scena e Revisioni visibili, che mostrano lo stato effettivo, poi Grandezza del testo e Lingua / Language. Sotto trovi Nuovo documento, Apri altro documento, Title page, Mostra solo…, Cerca e sostituisci, Commenti, Evidenziatore, Gomma, Condivisione, Controllo della sintassi, Chiedi a ScripToti e Manuale. Con Evidenziatore o Gomma passa il dito di lato sul testo. Tocca fuori dal pannello o **scorri verso sinistra** per chiuderlo. La grandezza del testo, da 14 a 26 px, resta su questo dispositivo e non cambia il PDF.
 
 **Vai a** elenca Scene, Pagine e Personaggi. Scrivi `pagina 12A`, `scena 7` o una parola e premi Invio. Inizio, Ultima modifica e Fine ti riportano ai punti utili del documento. I numeri restano quelli delle pagine stampate, anche senza divisori nella scrittura.
 
@@ -43,7 +43,7 @@ Tocca **☰**: il menu si apre **da sinistra**. Contiene gli interruttori Tema s
 
 **Title page** apre un modulo a schermo intero con titolo, credito, autore, versione, data e contatti. Salva per applicare i campi e tornare al documento. Scrittura, salvataggio automatico, commenti e condivisione usano gli stessi comandi della versione per computer.
 
-**Esporta PDF** permette di includere la Title page e scegliere tutte le pagine oppure un intervallo, usando le etichette effettive, come 12A. Se ci sono revisioni puoi scegliere solo le pagine segnate. Le opzioni valgono anche sul computer e con Mod+P. I tablet mantengono la vista a pagine della versione per computer.
+**Esporta PDF** permette di includere o no la Title page e i numeri di scena, e di scegliere tutte le pagine oppure un intervallo, usando le etichette effettive, come 12A. Se ci sono revisioni puoi scegliere solo le pagine segnate. Le opzioni valgono anche sul computer e con Mod+P. I tablet mantengono la vista a pagine della versione per computer.
 
 ### Che cos’è ScripToti
 
@@ -389,11 +389,11 @@ Allineamenti e giustificazione valgono **solo per l’Azione**: personaggi, dial
 
 ### Title page (frontespizio)
 
-Formato → Modifica Title page… apre i campi (titolo, autore, contatti…). Formato → Mostra/Nascondi Title page la attiva o la nasconde senza cancellare i campi.
+Formato → Modifica Title page… apre i campi (titolo, autore, contatti…). Formato → Mostra/Nascondi Title page la attiva o la nasconde senza cancellare i campi. Gli stessi comandi sono anche nel menu Vista.
 
 **Formato → Modifica Title page…** apre un modulo con titolo, credit («Scritto da»), autori, soggetto originale, versione, data, contatti, note e copyright. I campi vuoti non vengono stampati.
 
-**Formato → Mostra/Nascondi Title page** la attiva o la nasconde: nascosta, i campi restano conservati. Nei nuovi documenti parte nascosta.
+**Formato → Mostra/Nascondi Title page**, oppure l’interruttore **Vista → Title page**, la attiva o la nasconde: nascosta, i campi restano conservati. Nei nuovi documenti parte nascosta.
 
 Si può anche scrivere direttamente all’inizio del file in formato Fountain: `Title: Il mio film` e `Author: …`, seguiti da una riga vuota.
 
@@ -427,15 +427,15 @@ Il lucchetto nella barra (Alt+Shift+R) blocca pagine e scene e segna in grigio l
 
 Il **lucchetto** nella barra degli strumenti (anche **Revisione → Blocca pagine e scene**, Alt+Shift+R) fa due cose insieme: blocca i numeri di pagina e di scena (vedi la voce successiva) e segna in grigio, sullo schermo e nel PDF, le righe che cambi. Serve per comunicare le modifiche agli attori.
 
-- **Segni automatici**: ScripToti confronta il testo con com’era quando hai chiuso il lucchetto. Se una riga torna identica (cancellando a mano, con Mod+Z o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **sole pagine segnate** stampa solo le pagine cambiate davvero.
+- **Segni automatici**: ScripToti confronta il testo con com’era quando hai chiuso il lucchetto. Se una riga torna identica (cancellando a mano, con Mod+Z o riscrivendo le stesse parole) la sua banda sparisce da sola. Così **Solo pagine segnate**, nella finestra Esporta PDF, stampa solo le pagine cambiate davvero.
 - **Evidenziatore** (Alt+Shift+H): premilo, poi trascina sul testo da segnare; il cursore prende la forma dell’evidenziatore. Se avevi già selezionato del testo viene segnato subito. Le bande messe a mano restano anche se il testo torna uguale.
 - **Gomma** (Alt+Shift+G): premila, poi trascina sulle bande da togliere, messe a mano o automatiche.
 - Tenendo premuto Alt (Option sul Mac) l’evidenziatore diventa gomma e la gomma evidenziatore: cambiano il cursore e l’icona. Lo strumento resta attivo finché non lo ripremi, premi Esc o riprendi a scrivere. Evidenziatore e gomma funzionano anche col lucchetto aperto. **Su telefono e tablet** passa il dito di lato sul testo; in su e in giù la pagina scorre. Un riquadro in basso passa da evidenziatore a gomma e, con ×, chiude lo strumento.
 - **Mostra evidenziazioni** (Alt+Shift+V) le nasconde o mostra senza cancellarle (per esportare una copia pulita).
 - **Togli tutte le evidenziazioni di revisione** (l’icona con la X nella barra, anche nel menu Revisione) cancella tutte le bande. Col lucchetto chiuso pagine e scene restano bloccate e inizia un nuovo giro: il testo di quel momento diventa quello di partenza. Col lucchetto aperto pagine e scene sono libere e si rinumerano. Mod+Z rimette tutto.
-- **File → Esporta PDF · sole pagine segnate** stampa solo le pagine con modifiche.
+- **File → Esporta PDF… → Solo pagine segnate** stampa solo le pagine con modifiche.
 
-Nella barra la lente (Trova e sostituisci) e l’omino (Evidenzia battute per attore) hanno un posto loro, fuori dal riquadro della revisione. Nei documenti condivisi evidenziatore e gomma valgono per tutti; il lucchetto non è ancora disponibile.
+Nella barra la lente (Trova e sostituisci), l’imbuto (Mostra solo…), la persona con la matita (Cambia nome personaggio) e il controllo della sintassi stanno insieme, fuori dal riquadro della revisione. Un comando che è anche nella barra ha la stessa icona nel menu. Nei documenti condivisi evidenziatore e gomma valgono per tutti; il lucchetto non è ancora disponibile.
 
 ### Bloccare pagine e scene (1A, 2B…)
 
@@ -452,9 +452,9 @@ Finché la numerazione è bloccata, in basso a sinistra c’è **Numerazione blo
 
 ### Copia per gli attori (battute colorate)
 
-Revisione → Evidenzia battute per attore… (Alt+Shift+A): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF. Nella barra è l’icona dell’omino.
+Revisione → Evidenzia battute per attore… (Alt+Shift+A): scegli i personaggi e un colore; le loro battute vengono evidenziate anche nel PDF. Lo stesso comando è nel menu Vista.
 
-**Revisione → Evidenzia battute per attore…** (Alt+Shift+A) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore. Nella barra degli strumenti lo stesso comando è l’icona dell’omino, nel gruppo della vista.
+**Revisione → Evidenzia battute per attore…** (Alt+Shift+A) apre l’elenco dei personaggi: spunta quelli da evidenziare e scegli un colore. Le battute vengono colorate sullo schermo e nel PDF, utile per preparare la copia di ciascun attore. Lo stesso comando è anche nel menu **Vista**. Nella finestra Esporta PDF puoi togliere i colori per un solo PDF.
 
 ## Commenti, ricerca e strumenti
 
@@ -480,11 +480,11 @@ La sostituzione rispetta le maiuscole di ogni punto: se cambi «giraffa» in «e
 
 Nei nomi dei personaggi, nelle scene e nelle transizioni il testo sostitutivo resta in maiuscolo. Per cambiare il nome di un personaggio in tutto il documento è meglio «Cambia nome personaggio».
 
-### Filtro della vista
+### Mostra solo… (filtro)
 
-Apri il pannello a sinistra con l’imbuto nella barra degli strumenti. Sul telefono scegli Filtro della vista nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.
+Apri il pannello a sinistra con l’imbuto nella barra degli strumenti o dal menu (Vista → Mostra solo…). Sul telefono scegli Mostra solo… nel menu. I numeri tra parentesi indicano quanti blocchi vedrai aggiungendo un criterio.
 
-Sul computer, premi l’**imbuto** nella barra degli strumenti per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Filtro della vista** nel menu per aprirlo a tutto schermo.
+Sul computer, premi l’**imbuto** nella barra degli strumenti, o scegli **Vista → Mostra solo…**, per aprire il pannello a sinistra. Puoi leggere e scrivere a destra mentre il pannello è aperto. Sul telefono scegli **Mostra solo…** nel menu per aprirlo a tutto schermo.
 
 - In **Elementi** puoi mostrare le intestazioni di scena, l’Azione o tutti i dialoghi. In **Personaggi** scegli uno o più nomi per vedere le loro battute.
 - In **Luogo** scegli interni o esterni. Una scena `INT./EST.` vale per entrambi. In **Momento** scegli Giorno, Notte o Altri momenti, per esempio alba, tramonto e sera. In **Revisioni**, **Parti evidenziate** mostra solo i blocchi con almeno una riga segnata, a mano o dal lucchetto.
@@ -497,13 +497,13 @@ Accanto a ogni blocco trovi la scena e la pagina del documento intero, anche con
 
 Usa l’imbuto o **Chiudi** per richiudere il pannello e tenere il filtro. **Togli filtro** o Esc nel pannello riportano la vista completa.
 
-Con un filtro attivo, **File → Esporta PDF · vista filtrata** stampa i blocchi visibili, con i criteri in cima e la scena e la pagina di ogni blocco. **File → Esporta PDF** stampa il documento intero.
+Con un filtro attivo, **File → Esporta PDF…** parte da **Solo ciò che mostra il filtro**: stampa i blocchi visibili, con i criteri in cima e la scena e la pagina di ogni blocco. Un avviso ricorda che è solo una parte: **Esporta tutto il copione** torna al documento intero.
 
 ### Cambiare nome a un personaggio
 
-Modifica → Cambia nome personaggio…: scegli il personaggio e il nuovo nome; ScripToti mostra ogni occorrenza da approvare e, se vuoi, propone anche i cambi di genere (lui/lei…).
+Modifica → Cambia nome personaggio… (nella barra, la persona con la matita): scegli il personaggio e il nuovo nome; ScripToti mostra ogni occorrenza da approvare e, se vuoi, propone anche i cambi di genere (lui/lei…).
 
-**Modifica → Cambia nome personaggio…** elenca ogni occorrenza del nome, nei dialoghi e nell’azione, con il contesto. Puoi escluderne alcune o modificarle una per una.
+**Modifica → Cambia nome personaggio…**, o l’icona della persona con la matita nella barra, elenca ogni occorrenza del nome, nei dialoghi e nell’azione, con il contesto. Puoi escluderne alcune o modificarle una per una.
 
 Se il vecchio nome è preceduto da un articolo, l’articolo se ne va: «il pescatore» diventa «Giorgio», non «il Giorgio». Con le preposizioni articolate «del pescatore» diventa «di Giorgio», «al pescatore» «a Giorgio»: queste righe sono segnalate da controllare. Gli altri articoli della frase restano dove sono.
 
@@ -566,13 +566,13 @@ Un file aperto da Drive si condivide come gli altri con **Condividi**: quello ch
 
 ### Esportare in PDF
 
-File → Esporta PDF (Mod+P) apre la stampa del browser: scegli «Salva come PDF». Il nome proposto è «Titolo - vN - data». Esiste anche l’esportazione delle sole pagine segnate.
+File → Esporta PDF… (Mod+P): scegli cosa includere (Title page, numeri di scena, evidenziazioni) e quali pagine; all’inizio è come nel menu Vista. Poi si apre la stampa del browser: scegli «Salva come PDF». Il nome proposto è «Titolo - vN - data».
 
-**File → Esporta PDF** (Mod+P) apre la finestra di stampa del browser: come destinazione scegli **Salva come PDF**. Margini, interlinea, title page, bande di revisione e colori attore escono come nell’editor.
+**File → Esporta PDF…** (Mod+P) apre una finestra che parte sempre da ciò che mostra il menu **Vista**: Title page, numeri di scena, evidenziazioni di revisione e colori delle battute. Quello che cambi lì vale solo per quel PDF e non tocca l’editor. Poi si apre la stampa del browser: come destinazione scegli **Salva come PDF**. Margini e interlinea escono come nell’editor; il foglio è sempre bianco.
 
 Il nome proposto contiene titolo, versione e data, per esempio «Il mio film - v2 - 25-10-26».
 
-**File → Esporta PDF · sole pagine segnate** stampa solo le pagine con revisioni: le righe tornate come all’inizio del giro non contano. Le righe «TAGLIATA» delle scene cancellate escono anche nel PDF.
+**Solo pagine segnate** stampa solo le pagine con revisioni: le righe tornate come all’inizio del giro non contano. Le righe «TAGLIATA» delle scene cancellate escono anche nel PDF.
 
 ### Conflitto sul file
 
@@ -677,9 +677,9 @@ Le parti interessate vengono sottolineate. La finestra **Avvisi di sintassi** (m
 
 ### Segnalare un problema o un suggerimento
 
-Aiuto → Scrivi allo sviluppatore…: descrivi cosa è successo; l’email è facoltativa, serve solo se vuoi essere ricontattato. Ogni segnalazione viene letta e valutata.
+Aiuto → Segnala un problema…: descrivi cosa è successo; l’email è facoltativa, serve solo se vuoi essere ricontattato. Ogni segnalazione viene letta e valutata.
 
-**Aiuto → Scrivi allo sviluppatore…** apre un breve modulo: scegli se è un problema, un suggerimento o una domanda e descrivi cosa è successo, cosa ti aspettavi e, se puoi, i passaggi per ripeterlo.
+**Aiuto → Segnala un problema…** apre un breve modulo: scegli se è un problema, un suggerimento o una domanda e descrivi cosa è successo, cosa ti aspettavi e, se puoi, i passaggi per ripeterlo.
 
 - L’**email è facoltativa**: lasciala solo se vuoi essere ricontattato per chiarimenti o per una risposta.
 - Vengono allegati, se vuoi, i **dati tecnici** (versione, browser, sistema). Il testo dei documenti non viene mai inviato.
