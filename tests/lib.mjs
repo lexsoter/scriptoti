@@ -22,7 +22,7 @@ const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '
 export async function open({ root = ROOT, width = 1280, height = 900, locale = "it-IT", hasTouch = false, isMobile = false } = {}) {
   const state = { root };
   const server = http.createServer((q, r) => {
-    const file = path.join(state.root, q.url === '/' ? 'index.html' : decodeURIComponent(q.url.split('?')[0]));
+    const file = path.join(state.root, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'));
     fs.readFile(file, (e, d) => {
       if (e) { r.writeHead(404); r.end(); return; }
       r.writeHead(200, { 'content-type': types[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-cache' }); r.end(d);

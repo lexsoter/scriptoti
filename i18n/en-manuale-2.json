@@ -346,9 +346,9 @@
       "automatic correction",
       "how do I dismiss a warning"
     ],
-    "short": "Help → Syntax check flags only actual formatting errors, such as a parenthetical beside a name, an unrecognized transition, or INTERIOR written out in full. It underlines them, and the Suggestions panel explains them with Go to, Fix, and Ignore. Correct text is not flagged.",
+    "short": "Edit → Syntax check flags only actual formatting errors, such as a parenthetical beside a name, an unrecognized transition, or INTERIOR written out in full. It underlines them, and the Suggestions panel explains them with Go to, Fix, and Ignore. Correct text is not flagged.",
     "body": [
-      "**Help → Syntax check** flags only **actual errors**: text that Fountain reads or prints incorrectly, or that breaks a clear screenplay rule. Correct text is never flagged, even if ScripToti would write it differently.",
+      "**Edit → Syntax check** flags only **actual errors**: text that Fountain reads or prints incorrectly, or that breaks a clear screenplay rule. Correct text is never flagged, even if ScripToti would write it differently.",
       "- a parenthetical beside the name instead of below it;",
       "- (V.O.) or (O.S.) on a separate line, as though it were a parenthetical;",
       "- a parenthetical at the end of a speech;",
@@ -357,7 +357,7 @@
       "- a paragraph starting with “The next day,” “Later,” or “Meanwhile” inside a scene already in progress: it usually needs a new heading;",
       "- (MORE) typed manually; dual dialogue (^) with no preceding speech.",
       "These are not flagged because they are valid: manually typed (CONT’D), alternative extension spellings ((VO), the Italian (voce fuori campo), (F.C.), and so on, headings without a time of day or INT./EXT. (INT./EST. in Italian), consecutive headings, long parentheticals, and V.O. for a character present in the scene.",
-      "The affected text is underlined. The **Warnings** panel (Help → Syntax check: warnings…) explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document. When you point at underlined text, the pointer changes: **right-click** it to open a small box with the explanation and the same buttons (Fix, Ignore, Explanation). Anywhere else, right-click opens the browser’s usual menu."
+      "The affected text is underlined. The **Syntax warnings** window (Edit menu, or its toolbar button) can be moved by its title bar and explains each issue. **Go to** takes you to it; **Fix** applies the correction (undo it with [[Mod+Z]]); **Ignore** hides it for this document. When you point at underlined text, the pointer changes: **right-click** it to open a small box with the explanation and the same buttons (Fix, Ignore, Explanation). Anywhere else, right-click opens the browser’s usual menu."
     ]
   }
 }

@@ -233,8 +233,8 @@ for (const [width, height, locale] of [[390,844,'it-IT'],[844,390,'en-US']]) {
     const menuBox = await t.page.locator('#phoneMenuPanel').boundingBox();
     const menuCommands = t.page.locator('.phone-menu-body>button:not([role=switch])');
     const viewFilter = t.page.locator('#phoneMenuPanel').getByRole('button', { name: locale === 'en-US' ? 'View filter' : 'Filtro della vista', exact: true });
-    t.check(`${label}: one left side menu (under ☰) contains settings and ten document commands including View filter, highlighter and eraser`,
-      Math.abs(menuBox.width - width * .85) < 1 && Math.abs(menuBox.x) < 1 && await menuCommands.count() === 10 &&
+    t.check(`${label}: one left side menu (under ☰) contains settings and the document commands, syntax check and manual included, with View filter, highlighter and eraser`,
+      Math.abs(menuBox.width - width * .85) < 1 && Math.abs(menuBox.x) < 1 && await menuCommands.count() === 12 && await t.page.locator('[data-phone-command=lintPanelBtn] svg').count() === 1 && await t.page.locator('[data-phone-command=helpManualBtn] svg').count() === 1 &&
       await viewFilter.isVisible() && await t.page.locator('#phoneSettingsBtn').count() === 0);
     t.check(`${label}: menu rows use the existing desktop icons and 17px text`, await t.page.locator('[data-phone-command=commentsBtn]').evaluate(n => getComputedStyle(n).fontSize === '17px' && n.querySelector('svg').outerHTML === document.querySelector('.editor-toolbar [data-command=commentsBtn] svg').outerHTML));
     for (const [command, kind] of [['darkModeToggle','checkbox'],['sceneNumbersToggle','checkbox'],['revisionVisibleBtn','pressed']]) {

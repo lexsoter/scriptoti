@@ -22,8 +22,8 @@ t.check('English manual explains case inference and its Undo', manual.personaggi
 t.check('the script text is never translated', (await t.src()) === script.replace(/\n+$/, '\n\n') || (await t.src()).includes('Annulla tutto.') && (await t.src()).includes('Salva il latte.'), JSON.stringify((await t.src()).slice(0, 120)));
 const pageText = await t.page.evaluate(() => document.querySelector('#stage').innerText);
 t.check('the pages show the Italian text as written', pageText.includes('Annulla tutto.') && pageText.includes('Salva il latte.'), pageText.slice(0, 160));
-await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openPanel('lint'); });
-const lintPanel = t.page.locator('.help-panel');
+await t.page.evaluate(() => { window.DraftHelp.setLint?.(true); window.DraftHelp.runLint?.(); window.DraftHelp.openLint(); });
+const lintPanel = t.page.locator('.lint-box');
 await lintPanel.getByText(/looks like a transition/).first().waitFor();
 const lint = await lintPanel.innerText();
 t.check('syntax check messages in English', /looks like a transition/.test(lint) && !/sembra una transizione/.test(lint), lint.slice(0, 200));

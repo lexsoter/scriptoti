@@ -45,7 +45,7 @@ t.check('menu: «Blocca pagine e scene» and «Togli tutte le evidenziazioni di 
 
 const labels = await page.evaluate(() => ({ menu: [...document.querySelectorAll('.menu-bar button')].map(b => b.textContent.trim()).filter(x => /uggeriment|sviluppatore|avvisi/i.test(x)),
   newPass: !!document.querySelector('#revisionNewBtn, [data-command="revisionNewBtn"]') }));
-t.check('help menu labels are distinct, no "Nuovo giro" command', labels.menu.some(x => x.startsWith('Controllo della sintassi: avvisi')) && labels.menu.includes('Scrivi allo sviluppatore…') && !labels.menu.some(x => /^Suggerimenti/.test(x)) && !labels.newPass, JSON.stringify(labels));
+t.check('help menu labels are distinct, no "Nuovo giro" command', labels.menu.some(x => x.startsWith('Avvisi di sintassi')) && labels.menu.includes('Scrivi allo sviluppatore…') && !labels.menu.some(x => /^Suggerimenti/.test(x)) && !labels.newPass, JSON.stringify(labels));
 const share = await page.evaluate(() => { const bar = document.querySelector('.editor-toolbar').getBoundingClientRect(), b = document.querySelector('.editor-toolbar .toolbar-share').getBoundingClientRect(); return { right: Math.round(bar.right - b.right), visible: b.width > 0 }; });
 t.check('share icon at the right end of the toolbar', share.visible && share.right < 40, JSON.stringify(share));
 await page.evaluate(() => document.querySelector('.editor-toolbar .toolbar-share').click()); await page.waitForTimeout(400);

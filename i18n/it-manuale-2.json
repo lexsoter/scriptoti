@@ -347,9 +347,9 @@
       "correzione automatica",
       "come tolgo un avviso"
     ],
-    "short": "Aiuto → Controllo della sintassi segnala solo gli errori veri di formato (parentetica accanto al nome, transizioni non riconosciute, «INTERNO» per esteso…): li sottolinea e il pannello Suggerimenti li spiega, con Vai, Correggi e Ignora. Ciò che è corretto non viene segnalato.",
+    "short": "Modifica → Controllo della sintassi segnala solo gli errori veri di formato (parentetica accanto al nome, transizioni non riconosciute, «INTERNO» per esteso…): li sottolinea e la finestra Avvisi di sintassi li spiega, con Vai, Correggi e Ignora. Ciò che è corretto non viene segnalato.",
     "body": [
-      "**Aiuto → Controllo della sintassi** segnala solo gli **errori veri**: testo che Fountain legge o stampa nel modo sbagliato, o che viola una regola chiara della sceneggiatura. Quello che è corretto non viene mai segnalato, anche se ScripToti lo farebbe in un altro modo.",
+      "**Modifica → Controllo della sintassi** segnala solo gli **errori veri**: testo che Fountain legge o stampa nel modo sbagliato, o che viola una regola chiara della sceneggiatura. Quello che è corretto non viene mai segnalato, anche se ScripToti lo farebbe in un altro modo.",
       "- parentetica scritta accanto al nome invece che sotto;",
       "- (V.O.) o (O.S.) scritti su una riga a sé, come se fossero una parentetica;",
       "- parentetica in fondo alla battuta;",
@@ -358,7 +358,7 @@
       "- un paragrafo che inizia con «Il giorno dopo», «Più tardi», «Nel frattempo»… dentro una scena già avviata: di solito serve una nuova intestazione;",
       "- (MORE) scritto a mano; doppio dialogo (^) senza una battuta prima.",
       "Non vengono segnalati, perché sono corretti: (CONT’D) scritto a mano, le varie grafie delle estensioni ((VO), (voce fuori campo), (F.C.)…), intestazioni senza momento della giornata o senza INT./EST., intestazioni una dopo l’altra, parentetiche lunghe, V.O. di un personaggio presente in scena.",
-      "Le parti interessate vengono sottolineate. Il pannello **Avvisi** (Aiuto → Controllo della sintassi: avvisi…) spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento. Passando il mouse su una parte sottolineata il puntatore cambia: con il **clic destro** si apre una finestrella con la spiegazione e gli stessi pulsanti (Correggi, Ignora, Spiegazione). Fuori dalle parti sottolineate il clic destro apre il solito menu del browser."
+      "Le parti interessate vengono sottolineate. La finestra **Avvisi di sintassi** (menu Modifica, anche dal pulsante nella barra degli strumenti) si sposta trascinando la barra del titolo e spiega ogni problema: **Vai** porta al punto, **Correggi** applica la soluzione (si annulla con [[Mod+Z]]), **Ignora** lo nasconde per questo documento. Passando il mouse su una parte sottolineata il puntatore cambia: con il **clic destro** si apre una finestrella con la spiegazione e gli stessi pulsanti (Correggi, Ignora, Spiegazione). Fuori dalle parti sottolineate il clic destro apre il solito menu del browser."
     ]
   }
 }

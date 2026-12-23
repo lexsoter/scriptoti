@@ -26,7 +26,7 @@
       "## Where to start",
       "- Open **Help → Fountain guide** to see how to write each type of text.",
       "- Press [[Tab]] to change the type of the current paragraph.",
-      "- Turn on **Help → Syntax check** to get suggestions as you write.",
+      "- Turn on **Edit → Syntax check** to get suggestions as you write.",
       "- Ask any question in **Help → Ask ScripToti**."
     ]
   },
@@ -66,7 +66,7 @@
   },
   "installare": {
     "title": "Installing ScripToti as an app",
-    "keys": "install app pwa icon desktop dock double click offline no internet update version",
+    "keys": "install app pwa progressive web app iphone ipad android safari home screen icon desktop dock double click offline no internet update version",
     "q": [
       "how do I install ScripToti",
       "can I use it without internet",
@@ -75,7 +75,10 @@
     ],
     "short": "In Chrome or Edge, use File → Install ScripToti. You get an app icon and a separate window. It also works offline and opens .fountain files with a double click.",
     "body": [
-      "In Chrome or Edge, choose **File → Install ScripToti** (or use the install icon in the address bar). Once installed, ScripToti has its own icon and window, and works without an internet connection.",
+      "In **Chrome or Edge** on a computer, choose **File → Install ScripToti**, or click the install icon at the end of the address bar. Once installed, ScripToti has its own icon and window, and works without an internet connection.",
+      "- In **Safari on a Mac** (macOS Sonoma or later): Share → **Add to Dock**.",
+      "- On **iPhone and iPad**: Share → **Add to Home Screen**.",
+      "- On **Android**, in Chrome: the menu with the three dots → **Install app** or **Add to Home screen**.",
       "When a new version is available, a bar appears saying “A new version of ScripToti is available,” with an **Update** button. Updating keeps your open projects. You can check at any time with **File → Check for updates**. This is useful if you leave the installed app open for a long time.",
       "Do not clear the browser's site data to update the app: that is where your recovery copies are stored."
     ]

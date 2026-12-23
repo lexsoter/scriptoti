@@ -804,7 +804,7 @@
       "- ogni cambio di luogo o tempo con la sua intestazione;",
       "- le prime dieci pagine senza un refuso: sono quelle che decidono se si continua;",
       "- commenti ed evidenziazioni di lavoro fuori dal PDF.",
-      "In ScripToti aiutano **Aiuto → Controllo della sintassi**, **Vista → Ortografia** e **File → Esporta PDF**."
+      "In ScripToti aiutano **Modifica → Controllo della sintassi**, **Vista → Ortografia** e **File → Esporta PDF**."
     ]
   },
   "g-spoglio": {
@@ -1181,6 +1181,52 @@
       "**Regola**: fai pronunciare presto i nomi, e non mettere nella stessa scena più di tre o quattro voci simili.",
       "**Evita** la battuta che descrive («Vedo che hai in mano una pistola»): trova un suono, o fai reagire l’altro.",
       "**Dove vale**: la BBC ha una lunga tradizione e modelli propri; per i podcast non c’è uno standard e molti usano il formato cinema. Mezz’ora corrisponde in genere a circa 5.000 parole in inglese."
+    ]
+  },
+  "legenda": {
+    "title": "Legenda Fountain",
+    "keys": "legenda simboli segni riassunto tabella promemoria fountain",
+    "q": [
+      "legenda fountain",
+      "tabella dei simboli",
+      "riassunto della sintassi"
+    ],
+    "short": "Tutti i tipi di testo in una tabella: come si scrivono e un esempio.",
+    "body": [
+      "- **Intestazione di scena**: una riga che inizia con INT., EST., EXT. o I/E, con MONTAGE o MONTAGGIO, oppure con un punto davanti → `INT. CUCINA - NOTTE`",
+      "- **Azione**: testo normale; «!» davanti per forzarla → `Anna apre la finestra.`",
+      "- **Personaggio**: il nome in MAIUSCOLO su una riga, poi [[Invio]]; «@» davanti per forzarlo → `MARCO`",
+      "- **Parentetica**: sotto il nome scrivi «(»: la chiusa compare da sola e [[Invio]] torna al dialogo → `(sottovoce)`",
+      "- **Dialogo**: sotto il nome o la parentetica; due volte [[Invio]] per uscire → `Non ho tempo.`",
+      "- **Estensione**: accanto al nome: (V.O.) voce da altrove, (O.S.) presente ma non inquadrato → `MARCO (V.O.)`",
+      "- **Transizione**: su una riga da sola, anche in minuscolo, poi [[Invio]]; oppure «>» davanti → `STACCO SU:`",
+      "- **Inquadratura**: un’azione che inizia con ANGLE ON, CLOSE ON o SU e un nome; [[Invio]] mette in maiuscolo la parola chiave → `ANGLE ON Tim`",
+      "- **Testo centrato**: tra «>» e «<» → `> FINE <`",
+      "- **Doppio dialogo**: «^» dopo il secondo nome → `MARCO ^`",
+      "- **Versi**: «~» all’inizio della riga → `~Volare, oh oh`",
+      "- **Nota invisibile**: tra doppie parentesi quadre: resta nel file, non si stampa → `[[da controllare]]`",
+      "- **Nuova pagina**: tre segni uguale su una riga, oppure [[Mod+Invio]] → `===`",
+      "- **Grassetto, corsivo, sottolineato**: due asterischi, un asterisco, un trattino basso prima e dopo; oppure [[Mod+B]], [[Mod+I]], [[Mod+U]] → `**BANG** *forse* _mai_`",
+      "[[Tab]] cambia il tipo del paragrafo e propone prima quello più probabile; [[Shift+Tab]] torna indietro. I simboli all’inizio della riga restano nel file ma non si vedono in pagina."
+    ]
+  },
+  "manuale": {
+    "title": "Il manuale e «Chiedi a ScripToti»",
+    "keys": "manuale guida aiuto scheda browser sito pagina chiedi domanda chat leggere studiare offline",
+    "q": [
+      "dove si trova il manuale",
+      "come leggo il manuale",
+      "come cerco nel manuale",
+      "come funziona chiedi a scriptoti"
+    ],
+    "short": "Il manuale è una pagina a sé e si apre in un’altra scheda del browser. Per una domanda veloce mentre scrivi c’è **Aiuto → Chiedi a ScripToti** ([[F1]]).",
+    "body": [
+      "**Aiuto → Manuale** apre la pagina in una nuova scheda: il copione resta dov’è. Le volte dopo ScripToti riusa la stessa scheda. **Torna a ScripToti**, in alto nel manuale, la chiude.",
+      "- L’**indice** raccoglie i capitoli in due parti: l’uso del programma e la guida alla sceneggiatura. Su telefono si apre con **Indice**.",
+      "- **Cerca nel manuale** trova le voci anche con parole tue. Il tasto `/` porta subito alla ricerca.",
+      "- Ogni voce ha un indirizzo: clicca sul titolo e copia quello del browser per mandarla a qualcuno.",
+      "**Aiuto → Chiedi a ScripToti** ([[F1]]) risponde senza lasciare la pagina: **Leggi tutto** apre la voce intera nella finestra, **Apri nel manuale** la mostra nella sua pagina.",
+      "Tutti e due funzionano anche senza internet."
     ]
   }
 }

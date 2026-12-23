@@ -26,7 +26,7 @@
       "## Da dove partire",
       "- Apri il menu **Aiuto → Legenda Fountain** per vedere come si scrive ogni tipo di testo.",
       "- Premi [[Tab]] per cambiare il tipo del paragrafo in cui ti trovi.",
-      "- Accendi **Aiuto → Controllo della sintassi** per ricevere suggerimenti mentre scrivi.",
+      "- Accendi **Modifica → Controllo della sintassi** per ricevere suggerimenti mentre scrivi.",
       "- Chiedi qualunque cosa a **Aiuto → Chiedi a ScripToti**."
     ]
   },
@@ -66,7 +66,7 @@
   },
   "installare": {
     "title": "Installare ScripToti come app",
-    "keys": "installa app pwa icona desktop dock doppio clic offline senza internet aggiorna aggiornamento versione",
+    "keys": "installa app pwa web app progressiva iphone ipad android safari schermata home icona desktop dock doppio clic offline senza internet aggiorna aggiornamento versione",
     "q": [
       "come installo scriptoti",
       "posso usarlo senza internet",
@@ -75,7 +75,10 @@
     ],
     "short": "In Chrome o Edge usa File → Installa ScripToti: avrai un’icona e una finestra propria, funziona anche offline e apre i .fountain con un doppio clic.",
     "body": [
-      "In Chrome o Edge compare **File → Installa ScripToti** (o l’icona di installazione nella barra degli indirizzi). Dopo l’installazione ScripToti ha la sua icona, una finestra propria e funziona anche senza internet.",
+      "In **Chrome o Edge** su computer scegli **File → Installa ScripToti**, oppure clicca l’icona di installazione in fondo alla barra degli indirizzi. Dopo l’installazione ScripToti ha la sua icona, una finestra propria e funziona anche senza internet.",
+      "- In **Safari su Mac** (macOS Sonoma o successivo): Condividi → **Aggiungi al Dock**.",
+      "- Su **iPhone e iPad**: Condividi → **Aggiungi alla schermata Home**.",
+      "- Su **Android**, in Chrome: menu con i tre puntini → **Installa app** o **Aggiungi a schermata Home**.",
       "Quando esce una nuova versione compare la barra «È disponibile una nuova versione di ScripToti» con **Aggiorna**. L’aggiornamento conserva i progetti aperti. Puoi controllare in ogni momento con **File → Controlla aggiornamenti**: utile se l’app installata resta aperta a lungo.",
       "Non cancellare i dati del sito dal browser per aggiornare: lì ci sono le copie di recupero."
     ]

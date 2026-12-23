@@ -195,15 +195,17 @@ for (const lang of ['it', 'en']) {
   await ask(lang === 'it' ? 'ricetta della carbonara' : 'best pasta recipe');
   t.check(`${lang}: it says it does not know`, (lang === 'it' ? /Non lo so/ : /I don’t know: the guide/).test(await log.innerText()), (await log.innerText()).slice(-300));
   await ask('qwerty zxcvbn');
+  // A topic opens the manual, in a tab of its own, at that chapter.
   const topic = log.locator('.help-chip', { hasText: lang === 'it' ? 'Guida: formati, storia e Paesi' : 'Guide: formats, history and countries' }).last();
-  await topic.click();
-  const seen = await page.evaluate(() => { const h = document.querySelector('[data-section="mondo"]'), p = h?.closest('.help-panel')?.getBoundingClientRect(), b = h?.getBoundingClientRect(); return Boolean(b && b.top >= p.top && b.bottom <= p.bottom); });
-  t.check(`${lang}: a topic opens the manual at its section`, seen);
-  if (process.env.SHOT) { await page.screenshot({ path: `${process.env.SHOT}/guide-${lang}.png` }); await page.evaluate(() => window.DraftHelp.openPanel('manual', 'g-telefonata')); await page.screenshot({ path: `${process.env.SHOT}/guide-entry-${lang}.png` }); }
-  await page.setViewportSize({ width: 800, height: 900 });
+  const [tab] = await Promise.all([page.waitForEvent('popup'), topic.click()]);
+  await tab.locator('#cap-mondo h1').waitFor();
+  t.check(`${lang}: a topic opens the manual at its chapter`, tab.url().endsWith((lang === 'en' ? '/manuale/en/' : '/manuale/') + '#cap-mondo'), tab.url());
+  await tab.close();
+  // The whole entry opens inside the chat.
   await page.evaluate(() => { window.DraftHelp.openChat(); window.DraftHelp.answer('INTERCUT'); });
-  await log.locator('.help-chip', { hasText: lang === 'it' ? 'Leggi tutto nel manuale' : /Read .*manual/i }).last().click();
-  t.check(`${lang}: on a narrow screen the chat leaves room for the entry`, await page.locator('.help-chat').isHidden() && /INTERCUT/.test(await page.locator('.help-title').innerText()));
+  const short = (await log.innerText()).length;
+  await log.locator('.help-chip', { hasText: lang === 'it' ? /^Leggi tutto$/ : /^Read it all$/ }).last().click();
+  t.check(`${lang}: the chat shows the whole entry`, (await log.innerText()).length > short + 400 && await page.locator('.help-chat').isVisible());
   t.check(`${lang}: no page errors`, !t.errors.length, JSON.stringify(t.errors));
   t.report(); await t.close();
 }
