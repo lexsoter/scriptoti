@@ -1,9 +1,9 @@
-const CACHE = 'scriptoti-0.48.0';
-const BUILD = 'a07ed1d889cc4f617b384e50868f3cb7333cba6604d1f83ccfaf82b1dc3f255f';
-const SHELL = '02b01cafca93be5bb7b9e588667758ac8f95aaaf06ee1cce0a5a8b5b64ae0a49';
+const CACHE = 'scriptoti-0.49.0';
+const BUILD = 'cb1ccba22c27d706e51f68a2750d616d90a44db0c99a364b7a6a77ef433ac706';
+const SHELL = '044a123d1eef5d2d7b68d04dcf73e6c9cd898e69968b204d477865b44db0a4f4';
 const RELEASE = CACHE + '-' + BUILD;
-const VERSION = 'name="scriptoti-version" content="0.48.0"';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './icon-v021-192.png', './icon-v021-512.png', './icon-v021.svg', './icon-s2-32.png', './icon-s2-180.png', './icon-s2-192.png', './icon-s2-512.png', './icon-s2-mark.png', './logo-esteso-bianco.png', './logo-esteso-nero.png'];
+const VERSION = 'name="scriptoti-version" content="0.49.0"';
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg', './icon-v021-192.png', './icon-v021-512.png', './icon-v021.svg', './icon-s2-32.png', './icon-s2-180.png', './icon-s2-192.png', './icon-s2-512.png', './icon-s2-mark.png', './logo-esteso-bianco.png', './logo-esteso-nero.png', './manuale/', './manuale/en/'];
 const allowed = new Set(ASSETS.map(path => new URL(path, self.location.href).href));
 const digest = async response => [...new Uint8Array(await crypto.subtle.digest('SHA-256', await response.arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join('');
 
@@ -28,6 +28,11 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   const url = new URL(event.request.url); url.search = ''; url.hash = '';
   if (!allowed.has(url.href)) return;
+  // The manual: the newest one online, the stored one without a connection.
+  if (url.pathname.includes('/manuale/')) {
+    event.respondWith(fetch(event.request).then(response => response.ok ? response : Promise.reject(new Error('Manual not available'))).catch(async () => (await caches.open(RELEASE)).match(url.href)));
+    return;
+  }
   if (event.request.mode === 'navigate') {
     event.respondWith((async () => {
       try {

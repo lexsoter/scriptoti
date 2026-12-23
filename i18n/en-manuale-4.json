@@ -809,7 +809,7 @@
       "- every change of place or time with its heading;",
       "- the first ten pages without a typo: they decide whether people read on;",
       "- working comments and highlights kept out of the PDF.",
-      "In ScripToti, **Help → Syntax check**, **View → Spellcheck** and **File → Export PDF** can help."
+      "In ScripToti, **Edit → Syntax check**, **View → Spellcheck** and **File → Export PDF** can help."
     ]
   },
   "g-spoglio": {
@@ -1186,6 +1186,52 @@
       "**Rule**: get names spoken early, and do not put more than three or four similar voices in one scene.",
       "**Avoid** the descriptive line (“I see you are holding a gun”): find a sound, or let the other person react.",
       "**Where it applies**: the BBC has a long tradition and its own templates; podcasts have no standard, and many use film format. Half an hour is usually about 5,000 words in English."
+    ]
+  },
+  "legenda": {
+    "title": "Fountain guide",
+    "keys": "legend symbols signs summary table cheat sheet fountain",
+    "q": [
+      "fountain cheat sheet",
+      "table of symbols",
+      "syntax summary"
+    ],
+    "short": "Every kind of text in one table: how to write it, and an example.",
+    "body": [
+      "- **Scene heading**: a line starting with INT., EXT., EST. or I/E, with MONTAGE, or with a period in front → `INT. KITCHEN - NIGHT`",
+      "- **Action**: plain text; put “!” in front to force it → `Anna opens the window.`",
+      "- **Character**: the name in CAPITALS on its own line, then [[Invio]]; put “@” in front to force it → `MARCO`",
+      "- **Parenthetical**: type “(” under the name: the closing one appears by itself and [[Invio]] returns to the dialogue → `(under his breath)`",
+      "- **Dialogue**: under the name or the parenthetical; press [[Invio]] twice to leave it → `I don’t have time.`",
+      "- **Extension**: next to the name: (V.O.) a voice from elsewhere, (O.S.) present but not on screen → `MARCO (V.O.)`",
+      "- **Transition**: on its own line, lowercase too, then [[Invio]]; or put “>” in front → `CUT TO:`",
+      "- **Shot**: an action line starting with ANGLE ON or CLOSE ON; [[Invio]] capitalizes the keyword → `ANGLE ON Tim`",
+      "- **Centered text**: between “>” and “<” → `> THE END <`",
+      "- **Dual dialogue**: “^” after the second name → `MARCO ^`",
+      "- **Lyrics**: “~” at the start of the line → `~Row, row, row your boat`",
+      "- **Hidden note**: between double square brackets: it stays in the file and is never printed → `[[to check]]`",
+      "- **New page**: three equals signs on a line, or [[Mod+Invio]] → `===`",
+      "- **Bold, italic, underlined**: two asterisks, one asterisk, one underscore before and after; or [[Mod+B]], [[Mod+I]], [[Mod+U]] → `**BANG** *maybe* _never_`",
+      "[[Tab]] changes the kind of paragraph and offers the most likely one first; [[Shift+Tab]] goes back. The signs at the start of a line stay in the file but do not show on the page."
+    ]
+  },
+  "manuale": {
+    "title": "The manual and “Ask ScripToti”",
+    "keys": "manual guide help tab browser site page ask question chat read study offline",
+    "q": [
+      "where is the manual",
+      "how do I read the manual",
+      "how do I search the manual",
+      "how does ask scriptoti work"
+    ],
+    "short": "The manual is a page of its own and opens in another browser tab. For a quick question while you write there is **Help → Ask ScripToti** ([[F1]]).",
+    "body": [
+      "**Help → Manual** opens the page in a new tab: your script stays where it is. After that ScripToti uses the same tab again. **Back to ScripToti**, at the top of the manual, closes it.",
+      "- The **contents** list the chapters in two parts: using the program, and the guide to screenwriting. On a phone, open them with **Contents**.",
+      "- **Search the manual** finds entries in your own words too. The `/` key takes you straight to the search.",
+      "- Every entry has an address: click its title and copy the one in the browser to send it to someone.",
+      "**Help → Ask ScripToti** ([[F1]]) answers without leaving the page: **Read it all** opens the whole entry in the window, **Open in the manual** shows it on its own page.",
+      "Both work offline too."
     ]
   }
 }
