@@ -9,7 +9,7 @@ second.on('dialog', dialog => dialog.accept());
 const original = '!Il cielo è chiaro.\n';
 
 function current(page) { return page.evaluate(() => DraftEditor.state().source); }
-function status(page, text) { return page.locator('#saveStatus').filter({ hasText: text }).waitFor({ state: 'attached' }); }
+async function status(page, text) { await page.waitForFunction(() => window.DraftSafe); return page.locator('#saveStatus').filter({ hasText: text }).waitFor({ state: 'attached' }); }
 async function write(page, text) {
   await page.evaluate(() => {
     const at = DraftEditor.state().source.length - 1;

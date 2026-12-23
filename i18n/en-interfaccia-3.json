@@ -218,5 +218,9 @@
   "Pagine e scene sbloccate. Le evidenziazioni restano; Annulla le blocca di nuovo.": "Pages and scenes unlocked. The highlights stay; Undo locks them again.",
   "Evidenziazioni tolte. Pagine e scene restano bloccate e da qui si segnano solo le nuove modifiche. Annulla le rimette.": "Highlights removed. Pages and scenes stay locked, and from here only new changes are marked. Undo puts them back.",
   "Evidenziazioni tolte. Annulla le rimette.": "Highlights removed. Undo puts them back.",
-  "Il blocco di pagine e scene e le revisioni non sono ancora disponibili nei documenti condivisi.": "Locked pages and scenes and revisions are not yet available in shared documents."
+  "Il blocco di pagine e scene e le revisioni non sono ancora disponibili nei documenti condivisi.": "Locked pages and scenes and revisions are not yet available in shared documents.",
+  "Non mostrare più questo messaggio": "Do not show this message again",
+  "Revisioni": "Revisions",
+  "Parti evidenziate": "Highlighted parts",
+  "Questa copia è diversa dal file. In File → Confronta versioni… scegli quale tenere: fino ad allora il file non cambia.": "This copy is different from the file. In File → Compare versions… choose which one to keep: until then the file does not change."
 }
